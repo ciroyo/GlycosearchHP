@@ -118,7 +118,8 @@ top of the script. It does not judge layout, real pointer or touch input, or ext
   reported picture; whether the visitor's normal Safari gets the same refusal is not proven, because an automated
   session can itself trigger YouTube's bot check. When YouTube refuses, the page now says so below the film, with the
   error number, and points to the link to YouTube. A refusal by YouTube cannot be repaired from this page; only a
-  film file hosted on this site would play everywhere.
+  film file hosted on this site would play everywhere. Live since 2 Dec 2026: built from commit `a14219e` in a clean clone,
+  63 changed files uploaded over SFTP, then all 862 files of `dist/` compared with the live domain (identical).
 - **Cache version**: `styles.css` and `app.js` are linked with `?v=<hash of the file>`, so a changed file gets a new
   address and Safari does not keep serving an older stored copy.
 - **Home video**: still the YouTube video (no film file was supplied), now without YouTube's control bar; own
