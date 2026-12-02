@@ -101,6 +101,19 @@ top of the script. It does not judge layout, real pointer or touch input, or ext
     `additions/learning/derived/*-light.png` and `*-dark.png` (background connected to the border and enclosed
     paper-white pockets become transparent; tinted highlights stay; in the dark variant black lettering and lines
     become light). Statistics in `derived/report.json`. The originals stay served and are linked next to each figure.
+- **Home video on iPhone and iPad (fix of 2 Dec 2026)**: reported was that the film neither started by itself nor by
+  tapping in Safari on iPhone and iPad, while it worked on a Mac. In the iOS Simulator the old code played, so the
+  failure needs a condition the Simulator does not have (for example Low Power Mode, a blocked or slow player). Two
+  defects were found in the code and fixed: the Play and Sound buttons were visible before the player was ready and
+  after a failure but did nothing (`.icon-btn` overrode the `hidden` attribute), and a start that did not happen
+  left the page waiting for ever. Now (`src/app.js`, section "home video"): every start is watched; if the picture
+  does not move, or YouTube reports a blocked autoplay, the player goes back to its start picture with YouTube's own
+  play button and a hint appears below the film. A tap inside the player is the start Safari always accepts. Touch
+  devices keep YouTube's own control bar (`controls: 1`); with a mouse it stays hidden. States on the frame
+  (`data-yt-state`): loading, waiting, starting, playing, paused, ended, failed. `?video=manual` switches the
+  automatic start off, to try the manual start on any device. Not tested on a real iPhone or iPad.
+- **Cache version**: `styles.css` and `app.js` are linked with `?v=<hash of the file>`, so a changed file gets a new
+  address and Safari does not keep serving an older stored copy.
 - **Home video**: still the YouTube video (no film file was supplied), now without YouTube's control bar; own
   play/pause, sound and replay buttons; after the end the player is taken out of view and a poster with Replay is
   shown. YouTube's own title and logo inside its frame cannot be controlled. When a film file arrives, replace the

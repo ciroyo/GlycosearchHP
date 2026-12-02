@@ -394,6 +394,9 @@ dialog::backdrop { background: var(--scrim); }
 .yt-replay svg { width: 18px; height: 18px; }
 .yt-replay:hover, .yt-replay:focus-visible, .hero-video:hover .yt-replay { opacity: 1; }
 /* own controls: quiet until the figure is hovered or focused; always fully visible on touch screens */
+.yt-tools button[hidden] { display: none; } /* .icon-btn sets display, so the hidden attribute needs its own rule: no control is shown before it works */
+.yt-hint { margin: var(--s2) 0 0; font: 500 0.86rem/1.4 var(--sans); color: var(--ink); }
+.yt-hint[hidden] { display: none; }
 .yt-tools button { opacity: .55; transition: opacity .15s; }
 .hero-video:hover .yt-tools button, .hero-video:focus-within .yt-tools button { opacity: 1; }
 @media (hover: none) { .yt-tools button, .yt-replay { opacity: 1; } }

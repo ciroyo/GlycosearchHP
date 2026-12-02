@@ -225,6 +225,9 @@ const pubMeta = (p) => (p.bib.year ? ` · <span class="meta">${p.bib.listLabel |
 // One definition for every page type (home, nested pages, 404, redirect stubs). Order and types matter:
 // Safari takes the PNG/ICO entries (it shows the first character of the host name, "1" for 127.0.0.1, when it has
 // no usable icon), Chromium and Firefox prefer the SVG. The version query forces browsers to drop icons cached earlier.
+// Cache version of the stylesheet and the script: the address changes whenever the file changes, so browsers
+// (Safari on iOS keeps them for a long time) fetch the new file instead of an older stored copy.
+const ASSET_V = (f) => crypto.createHash("sha256").update(fs.readFileSync(path.join(SITE, "src", f))).digest("hex").slice(0, 10);
 const ICON_V = "5";
 const FAVICON_LINKS = `<link rel="icon" href="/favicon.ico?v=${ICON_V}" sizes="48x48">
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/site/favicon-32.png?v=${ICON_V}">
@@ -255,7 +258,7 @@ ${THEME_BOOT}
 <meta property="og:image" content="${C.site.origin}/media/home-figure.jpg">
 ${FAVICON_LINKS}
 <meta name="theme-color" content="#faf9f6">
-<link rel="stylesheet" href="/assets/site/styles.css">
+<link rel="stylesheet" href="/assets/site/styles.css?v=${ASSET_V("styles.css")}">
 ${head}
 </head>
 <body>
@@ -318,7 +321,7 @@ ${body}
 </dialog>
 
 <script id="site-config" type="application/json">${JSON.stringify(cfg).replace(/</g, "\\u003c")}</script>
-<script type="module" src="/assets/site/app.js"></script>
+<script type="module" src="/assets/site/app.js?v=${ASSET_V("app.js")}"></script>
 </body>
 </html>
 `;
@@ -414,6 +417,7 @@ page("/", {
         <a class="yt-fallback" href="${HV.watch}" target="_blank" rel="noopener noreferrer">${I.play}<span>Watch “${esc(HV.title)}” on YouTube</span></a>
         <button type="button" class="yt-replay" data-yt-replay hidden aria-label="Replay the video">${I.replay}<span>Replay</span></button>
       </div>
+      <p class="yt-hint" data-yt-hint role="status" hidden></p>
       <figcaption><span>${esc(HV.caption)}</span><span class="tools yt-tools"><button type="button" class="icon-btn sm" data-yt-play hidden aria-label="Pause video" data-tip="Pause video">${I.pause}</button><button type="button" class="icon-btn sm" data-yt-sound hidden aria-label="Turn sound on" data-tip="Turn sound on">${I.soundOff}</button>${ico(HV.watch, `Open “${HV.title}” on YouTube`)}</span></figcaption>
     </figure>
   </div>
@@ -676,7 +680,7 @@ page("/404.html", { title: "Page not found", body: `<div class="wrap page-head">
 const redirects = [["papers.html", "/publications/"], ["projects.html", "/projects/"], ["about.html", "/about/"], ["links.html", "/learning/"], ["presentations.html", "/publications/"], ["resources/index.html", "/learning/"]];
 for (const p of papers) if (p.legacyDetail) redirects.push([p.legacyDetail, p.url]);
 for (const p of projects) { redirects.push([p.legacyDetail, p.url]); redirects.push([`software/${p.slug}/index.html`, p.url]); }
-const stub = (to) => `<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Moved · Glycosearch</title><meta name="robots" content="noindex">${FAVICON_LINKS}<link rel="canonical" href="${C.site.origin}${to.split("#")[0]}"><meta http-equiv="refresh" content="0; url=${to}"><link rel="stylesheet" href="/assets/site/styles.css">${THEME_BOOT}<script>location.replace(${JSON.stringify(to)})</script></head><body><div class="stub"><h1>This page has moved</h1><p><a href="${to}">Continue to the new page</a></p></div></body></html>`;
+const stub = (to) => `<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Moved · Glycosearch</title><meta name="robots" content="noindex">${FAVICON_LINKS}<link rel="canonical" href="${C.site.origin}${to.split("#")[0]}"><meta http-equiv="refresh" content="0; url=${to}"><link rel="stylesheet" href="/assets/site/styles.css?v=${ASSET_V("styles.css")}">${THEME_BOOT}<script>location.replace(${JSON.stringify(to)})</script></head><body><div class="stub"><h1>This page has moved</h1><p><a href="${to}">Continue to the new page</a></p></div></body></html>`;
 
 // ---------- search index ----------
 const entries = [];
