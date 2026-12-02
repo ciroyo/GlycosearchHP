@@ -181,22 +181,31 @@ for (const frame of $$("[data-yt]")) {
   // no automatic start with "reduce motion"; the address parameter ?video=manual does the same (to try the manual start on any device)
   const reduce = (window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches) || new URLSearchParams(location.search).get("video") === "manual";
   const touch =(navigator.maxTouchPoints || 0) > 0 || (window.matchMedia && matchMedia("(hover: none), (pointer: coarse)").matches);
-  let player = null, timer = null, failed = false, ready = false, want = null;
+  let player = null, timer = null, failed = false, ready = false, want = null, blocked = false;
   const set = (btn, icon, label) => { if (btn.dataset.state !== label) { btn.dataset.state = label; btn.innerHTML = CFG.icons[icon]; btn.setAttribute("aria-label", label); btn.dataset.tip = label; } };
   const state = (name) => { if (frame.dataset.ytState !== name) frame.dataset.ytState = name; };
   const tools = (on) => { snd.hidden = playBtn.hidden = !on; };
   const needTap = (on) => {
     if (frame.classList.contains("needs-tap") === on) return;
     frame.classList.toggle("needs-tap", on);
-    if (hint) { hint.textContent = on ? (touch ? "Tap the play button in the video to start it." : "Press play in the video to start it.") : ""; hint.hidden = !on; }
+    if (hint) { hint.textContent = on ? (touch ? "Tap the play button in the video to start it." : "Press play to start the video.") : ""; hint.hidden = !on; }
   };
   const now = () => { try { return +player.getCurrentTime() || 0; } catch { return 0; } };
-  const fail = () => { failed = true; want = null; clearInterval(timer); frame.classList.remove("ready", "ended"); const f = $("iframe", frame); if (f) f.hidden = true; tools(false); replay.hidden = true; needTap(false); state("failed"); };
+  // code: YouTube's error number when the player itself refused (for example 150/101: playback inside other pages
+  // not allowed for this visitor, which is also what YouTube reports when it asks to "sign in to confirm you're not
+  // a bot"); undefined when the player never loaded. The plain link in the picture stays the way out, and we say so.
+  const fail = (code) => {
+    failed = true; want = null; clearInterval(timer); frame.classList.remove("ready", "ended");
+    const f = $("iframe", frame); if (f) f.hidden = true;
+    tools(false); replay.hidden = true; needTap(false); state("failed");
+    if (hint) { hint.textContent = (typeof code === "number" ? `YouTube did not allow playback inside this page (error ${code}).` : "The video player could not be loaded.") + " Use the link in the picture to watch the film on YouTube."; hint.hidden = false; }
+  };
   // a start was requested: remember when, and from which position the picture has to move
   const expect = (wait) => { want = { since: Date.now(), wait, from: now() }; needTap(false); };
   // the requested start did not happen: back to the start picture with YouTube's own play button, and say so
   const stalled = () => {
     want = null;
+    if (!ready) { blocked = true; return; } // reported before the player is ready: onReady shows the hint
     if (!player || failed) return;
     const st = player.getPlayerState();
     if (st === 1 || st === 3) { try { player.cueVideoById(frame.dataset.yt); player.mute(); } catch { /* keep the player as it is */ } }
@@ -208,7 +217,11 @@ for (const frame of $$("[data-yt]")) {
     const st = player.getPlayerState(), moving = st === 1 && (!want || now() > want.from + 0.05);
     if (want) {
       if (moving || (st === 2 && now() > want.from + 0.05)) want = null; // it ran (and may have been paused inside the player since)
-      else if (Date.now() - want.since > want.wait) return stalled();
+      else if (Date.now() - want.since > want.wait) {
+        // still loading data on a slow connection is not a blocked start: wait once more before resetting the player
+        if (st === 3 && !want.again && player.getVideoLoadedFraction?.() > 0) { want.again = true; want.since = Date.now(); }
+        else return stalled();
+      }
     }
     if (st === 1 && !want) needTap(false);
     const asked = frame.classList.contains("needs-tap"), running = !asked && (st === 1 || st === 3);
@@ -242,27 +255,30 @@ for (const frame of $$("[data-yt]")) {
         playerVars: { autoplay: reduce ? 0 : 1, mute: 1, playsinline: 1, controls: touch ? 1 : 0, rel: 0, iv_load_policy: 3, origin: location.origin },
         events: {
           onReady: (ev) => {
+            if (failed) { failed = false; const f = $("iframe", frame); if (f) f.hidden = false; if (hint) hint.hidden = true; } // a late player after the waiting time is still welcome
             ready = true; ev.target.mute(); ev.target.getIframe().title = frame.dataset.ytTitle || "Video";
             frame.classList.add("ready"); tools(true); timer = setInterval(sync, 500);
-            if (reduce) needTap(true);
+            if (reduce || blocked) needTap(true);
             else { expect(6000); if (!touch) ev.target.playVideo(); } // touch devices: the autoplay parameter alone, no second command
             sync();
           },
           onStateChange: sync,
           onAutoplayBlocked: stalled,
-          onError: fail,
+          onError: (ev) => fail(typeof ev?.data === "number" ? ev.data : undefined),
         },
       });
     } catch { fail(); }
   };
   state("loading");
   // a slow connection must not discard a player that is still loading: give up only if the API never arrived
-  setTimeout(() => { if (!ready && !failed && !(window.YT && window.YT.Player)) fail(); }, 15000);
+  setTimeout(() => { if (!ready && !failed && !(window.YT && window.YT.Player)) fail(); }, 15000); // fail() without a code
+  // the API is there but the player never reported ready: say "failed" (the plain link is on top anyway)
+  setTimeout(() => { if (!ready && !failed) fail(); }, 30000);
   if (window.YT?.Player) start();
   else {
     const prev = window.onYouTubeIframeAPIReady;
     window.onYouTubeIframeAPIReady = () => { prev?.(); start(); };
-    const sc = document.createElement("script"); sc.src = "https://www.youtube.com/iframe_api"; sc.async = true; sc.onerror = fail;
+    const sc = document.createElement("script"); sc.src = "https://www.youtube.com/iframe_api"; sc.async = true; sc.onerror = () => fail();
     document.head.append(sc);
   }
 }
