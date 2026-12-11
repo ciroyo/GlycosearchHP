@@ -578,7 +578,7 @@ section("Round 2: home video, footer, brand, patent, chapter, CV, profile, filte
   const cv = rj("content/cv.json");
   for (const [name, t] of [["PDF source", src], ["DOCX", docx]]) {
     ok(t.includes("an AI and blockchain development and data science company") && t.includes("Co-Founder, CFO, Product Lead and Data Scientist") && t.includes("2020 – present") && t.includes("samuel@vaionex.com") && !/biotech|cornell\.edu|Datascience and biotech/i.test(t), `CV ${name}: Vaionex description, roles, period and contact are current`);
-    for (const k of ["journal", "chapter", "preprints", "datascience"]) for (const e of cv.publications[k].items) ok(t.includes(e.title.replace(/\.$/, "")) && t.includes(e.doi), `CV ${name}: ${e.id} listed with DOI under "${cv.publications[k].heading}"`);
+    for (const k of ["journal", "chapter", "preprints", "datascience"]) for (const e of cv.publications[k].items) ok(t.includes(e.title.replace(/\.$/, "")) && (e.doi ? t.includes(e.doi) : !t.includes("doi:undefined")), `CV ${name}: ${e.id} listed with DOI under "${cv.publications[k].heading}"`);
     const pos = (h) => t.indexOf(h), J = pos("Peer-reviewed journal articles"), B = pos("Book chapter"), Pp = pos("Preprints (not peer-reviewed)"), D = pos("Data science preprints (not peer-reviewed)"), Pa = Math.max(t.indexOf("PATENT"), t.indexOf("Patent\n"), t.lastIndexOf("Patent "));
     const within = (title, a, b) => { const i = t.indexOf(title); return i > a && (b < 0 || i < b); };
     ok(J > -1 && B > J && Pp > B && D > Pp, `CV ${name}: rubrics journal articles, book chapter, preprints, data science preprints in this order`);
@@ -590,7 +590,7 @@ section("Round 2: home video, footer, brand, patent, chapter, CV, profile, filte
     ok(t.includes("German (native), English (professional), Swedish (basic)") && t.includes("KIC Postdoctoral Fellow") && t.includes("2018 – 2022"), `CV ${name}: languages and KIC fellowship 2018–2022`);
   }
   const n = ["journal", "chapter", "preprints", "datascience"].reduce((a, k) => a + cv.publications[k].items.length, 0);
-  ok(n === 17 && new Set(["journal", "chapter", "preprints", "datascience"].flatMap((k) => cv.publications[k].items.map((e) => e.id))).size === 17, "CV lists 17 works once each (of the website entries, minus the Synfacts highlight, cited under its paper, and the abstract without bibliographic data)");
+  ok(n === 22 && new Set(["journal", "chapter", "preprints", "datascience"].flatMap((k) => cv.publications[k].items.map((e) => e.id))).size === 22, "CV lists 22 works once each (of the website entries, minus the Synfacts highlight, cited under its paper, and the abstract without bibliographic data)");
   ok(about.includes('href="/assets/CV.pdf"') && learn.includes('href="/assets/CV.pdf"'), "CV button and downloads list point to the updated file");
 }
 { // Thr/Ser on the general core button, everywhere the widget is used

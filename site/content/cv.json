@@ -1,6 +1,6 @@
 {
  "_about": "Content of the curriculum vitae offered on /about/ (edition 2026-11-25). scripts/build-cv.py renders it to additions/cv/CV.docx (editable) and additions/cv/CV.pdf. Bibliographic data: Crossref records of each DOI (DSH job j-mww6ky3etjgi, 2026-11-25, spot-checked), bioRxiv API, the EPO patent specification EP 3 360 891 B1 and the Springer book page for the book chapter. Personal data: owner statements of 2026-11-25 and the historical CV (assets/CV.docx, kept unchanged).",
- "edition": "November 2026",
+ "edition": "December 2026",
  "name": "Dr. Samuel Schmidt",
  "degrees": "Ph.D., M.Sc.",
  "role": "Co-Founder, CFO, Product Lead and Data Scientist, Vaionex Corporation",
@@ -353,6 +353,56 @@
   "datascience": {
    "heading": "Data science preprints (not peer-reviewed)",
    "items": [
+    {
+     "id": "paper-21",
+     "authors": [
+      "Gounder, R.",
+      "Schmidt, S."
+     ],
+     "title": "Distinguishing internal splice choice from RNA end usage in developmental transcript switching",
+     "venue": "SSRN preprint, 2026 (abstract 7808822); manuscript dated 10 December 2026.",
+     "code": "github.com/Kohze/developmental-terminal-exon-dtu"
+    },
+    {
+     "id": "paper-24",
+     "authors": [
+      "Gounder, R.",
+      "Schmidt, S."
+     ],
+     "title": "Do CpG measurements improve developmental exon-inclusion predictions beyond earlier RNA?",
+     "venue": "SSRN preprint, 2026 (abstract 7808821); manuscript dated 10 December 2026.",
+     "code": "github.com/Kohze/developmental-cpg-exon-prediction"
+    },
+    {
+     "id": "paper-20",
+     "authors": [
+      "Gounder, R.",
+      "Schmidt, S."
+     ],
+     "title": "Transcript-end annotation can reverse the inferred ranking of two splice acceptors at mouse Dlk1",
+     "venue": "SSRN preprint, 2026 (abstract 7796899); manuscript dated 5 December 2026.",
+     "code": "github.com/Kohze/dlk1-transcript-ends"
+    },
+    {
+     "id": "paper-22",
+     "authors": [
+      "Gounder, R.",
+      "Schmidt, S."
+     ],
+     "title": "The upstream Dlk1 splice donor preferentially joins the distal acceptor pair in fetal mouse liver RNA",
+     "venue": "SSRN preprint, 2026 (abstract 7796866); manuscript dated 5 December 2026.",
+     "code": "github.com/Kohze/dlk1-donor-acceptor"
+    },
+    {
+     "id": "paper-23",
+     "authors": [
+      "Gounder, R.",
+      "Schmidt, S."
+     ],
+     "title": "Fn1 EDB inclusion falls after PRC2 disruption and recovers after EZH2 reconstitution in mouse embryonic stem cells",
+     "venue": "SSRN preprint, 2026 (abstract 7796900); manuscript dated 5 December 2026.",
+     "code": "github.com/Kohze/fn1-edb-prc2"
+    },
     {
      "id": "paper-19",
      "authors": [

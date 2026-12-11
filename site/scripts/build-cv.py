@@ -28,12 +28,13 @@ def cite(e):
     for i, a in enumerate(e["authors"]):
         runs.append((a, "b" if a.rstrip("*") == ME else ""))
         runs.append(("; " if i < len(e["authors"]) - 1 else " ", ""))
-    runs.append((e["title"].rstrip(".") + ". ", ""))
+    t = e["title"].rstrip(".")
+    runs.append((t + (" " if t.endswith(("?", "!")) else ". "), ""))  # a title that is a question keeps its question mark
     runs.append((e["venue"], "i" if False else ""))
     if e.get("doi"):
         runs.append((" doi:" + e["doi"], ""))
     if e.get("code"):
-        runs.append((". Code: " + e["code"], ""))
+        runs.append((("" if runs[-1][0].rstrip().endswith(".") else ".") + " Code: " + e["code"], ""))  # no second full stop after a venue that already ends with one
     if e.get("note"):
         runs.append((" " + e["note"], "i"))
     return runs
