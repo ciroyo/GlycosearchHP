@@ -103,11 +103,16 @@
   },
   {
    "id": "datascience",
-   "title": "Data science for functional genomics",
-   "text": "Retrospective re-analyses of published data: how guide selection carries over between noncanonical ORF screens, and when microprotein sequence scores transfer between assays.",
+   "title": "Data science for functional genomics and transcriptomics",
+   "text": "Analyses of published data: how guide selection carries over between noncanonical ORF screens, when microprotein sequence scores transfer between assays, and how alternative splicing and transcript-end usage are estimated in mouse development (Dlk1, Fn1, G3bp2, CpG-based exon prediction).",
    "items": [
     "paper-18",
-    "paper-19"
+    "paper-19",
+    "paper-20",
+    "paper-21",
+    "paper-22",
+    "paper-23",
+    "paper-24"
    ]
   },
   {
@@ -511,6 +516,31 @@
    "slug": "microprotein-sequence-score-transfer",
    "shortTitle": "Transfer of microprotein sequence scores",
    "keywords": "datascience data science microproteins noncanonical open reading frames protein stability sequence predictors reporter assays cross-assay transfer reproducibility SSRN preprint microprotein-score-transfer"
+  },
+  "paper-20": {
+   "slug": "transcript-end-annotation-dlk1-splice-acceptors",
+   "shortTitle": "Transcript-end annotation and Dlk1 splice acceptors",
+   "keywords": "datascience data science transcriptomics Dlk1 DLK1 alternative splicing splice acceptor transcript ends alternative polyadenylation transcript annotation GENCODE RNA-seq quantification RSEM long reads mouse development SSRN preprint dlk1-transcript-ends"
+  },
+  "paper-21": {
+   "slug": "splice-choice-rna-end-usage-transcript-switching",
+   "shortTitle": "Splice choice and RNA end usage in transcript switching",
+   "keywords": "datascience data science transcriptomics differential transcript usage DTU alternative splicing alternative polyadenylation terminal exon long-read RNA sequencing G3bp2 mouse development ENCODE GTEx SSRN preprint developmental-terminal-exon-dtu"
+  },
+  "paper-22": {
+   "slug": "dlk1-splice-donor-acceptor-pairing",
+   "shortTitle": "Dlk1 splice donor and acceptor pairing",
+   "keywords": "datascience data science transcriptomics Dlk1 DLK1 alternative splicing splice donor splice acceptor splice-site pairing fetal liver single-cell RNA sequencing ribosome footprints mouse development SSRN preprint dlk1-donor-acceptor"
+  },
+  "paper-23": {
+   "slug": "fn1-edb-inclusion-prc2-disruption",
+   "shortTitle": "Fn1 EDB inclusion after PRC2 disruption",
+   "keywords": "datascience data science transcriptomics Fn1 FN1 fibronectin EDB EDA alternative splicing cassette exon PRC2 Polycomb EZH2 EZH1 SUZ12 Enah ENAH RBFOX2 embryonic stem cells SSRN preprint fn1-edb-prc2"
+  },
+  "paper-24": {
+   "slug": "cpg-measurements-exon-inclusion-prediction",
+   "shortTitle": "CpG measurements and exon-inclusion prediction",
+   "keywords": "datascience data science transcriptomics epigenomics DNA methylation CpG alternative splicing exon inclusion cassette exon prediction error mouse development ENCODE replicate sampling SSRN preprint developmental-cpg-exon-prediction"
   }
  },
  "projects": {

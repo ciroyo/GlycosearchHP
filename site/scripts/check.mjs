@@ -28,9 +28,11 @@ const rj = (rel) => JSON.parse(fs.readFileSync(path.join(SITE, rel), "utf8"));
 const legacy = rj("content/legacy-extract.json"), C = rj("content/site.json"), additions = rj("content/additions.json"), G = rj("content/glycans.json"), notes = rj("content/link-notes.json");
 const inv = arg("inventory") ? JSON.parse(fs.readFileSync(arg("inventory"), "utf8")) : null;
 const manifest = arg("manifest") ? JSON.parse(fs.readFileSync(arg("manifest"), "utf8")) : null;
+// the five SSRN preprints of 2026-12-11 have their own manifest in the repository (file name, SSRN id, sha256 of the download)
+if (manifest) manifest.files.push(...JSON.parse(fs.readFileSync(path.join(SITE, "check-data/ssrn-manifest-2026-12-11.json"), "utf8")).files);
 
 const pagesMeta = JSON.parse(fs.readFileSync(path.join(ADD, "pages/pages.json"), "utf8"));
-const EXPECTED_PAGES = { "paper-15": 37, "paper-16": 13, "paper-17": 18, "paper-18": 28, "paper-19": 26 }; // owner order, checked against the PDFs
+const EXPECTED_PAGES = { "paper-15": 37, "paper-16": 13, "paper-17": 18, "paper-18": 28, "paper-19": 26, "paper-20": 55, "paper-21": 16, "paper-22": 22, "paper-23": 42, "paper-24": 15 }; // owner order, checked against the PDFs
 let pass = 0; const fails = [];
 const ok = (cond, name, detail = "") => { if (cond) pass++; else fails.push(name + (detail ? " — " + detail : "")); };
 const read = (rel) => fs.readFileSync(path.join(DIST, rel), "utf8");
@@ -53,9 +55,9 @@ const added = additions.papers;
 const biblio = rj("content/bibliography.json");
 const items = [...legacy.papers.map((p) => ["paper", p, C.papers[p.id], "/publications/", true]), ...added.map((p) => ["paper", p, C.papers[p.id], "/publications/", false]), ...legacy.projects.map((p) => ["project", p, C.projects[p.id], "/projects/", true])];
 ok(legacy.papers.length === 14, "14 papers preserved from the live site", String(legacy.papers.length));
-ok(added.length === 5, "5 papers added on 2026-11-25", String(added.length));
+ok(added.length === 10, "10 added papers (5 on 2026-11-25, 5 SSRN preprints on 2026-12-11)", String(added.length));
 ok(legacy.projects.length === 4, "4 projects in content base", String(legacy.projects.length));
-ok(new Set(items.map((i) => i[1].id)).size === 23 && new Set(items.map((i) => i[2].slug)).size === 23, "23 entries with unique ids and slugs");
+ok(new Set(items.map((i) => i[1].id)).size === 28 && new Set(items.map((i) => i[2].slug)).size === 28, "28 entries with unique ids and slugs");
 let actionCount = 0, projectActionCount = 0;
 const pages = {};
 for (const [kind, it, over, base, isLegacy] of items) {
@@ -108,7 +110,9 @@ for (const [kind, it, over, base, isLegacy] of items) {
     for (const f of it.figures) ok(fs.existsSync(path.join(DIST, f.file)), `${it.id} earlier figure derivative kept`, f.file);
     for (const l of it.links) ok(html.includes(`href="${esc(l.url)}"`) && html.includes(`aria-label="${esc(l.aria)}"`), `${it.id} link "${l.row}" present with its name`, l.url);
     const b = biblio[it.id];
-    ok(html.includes(esc(b.doi)) && html.includes(`href="https://doi.org/${esc(b.doi)}"`), `${it.id} DOI shown and linked`, b.doi);
+    // the SSRN preprints of December 2026 had no registered DOI when they were added (doi.org answered 404): no DOI row, no dead link
+    if (b.doi) ok(html.includes(esc(b.doi)) && html.includes(`href="https://doi.org/${esc(b.doi)}"`), `${it.id} DOI shown and linked`, b.doi);
+    else ok(!html.includes("doi.org/") && !/>DOI</.test(html) && !html.includes("undefined"), `${it.id} has no DOI yet: no DOI row and no doi.org link`);
     const pre = it.categories.includes("preprint");
     ok(pre === !!b.preprint && html.includes(`<p class="kicker">${pre ? "Preprint" : "Publication"}`), `${it.id} status ${pre ? "preprint" : "journal article"} shown`);
     if (it.statusNote) ok(html.includes(esc(it.statusNote)), `${it.id} status note shown`);
@@ -122,7 +126,7 @@ if (manifest) for (const f of ["Glycome.jpg", "Glycomics.jpg", "Text nomenclatur
 }
 { // the two Datascience papers and the category
   const ds = added.filter((p) => p.categories.includes("datascience"));
-  ok(ds.length === 2 && ds.every((p) => p.authors === "Robin Gounder, Samuel Schmidt"), "exactly two Datascience papers, authors Robin Gounder and Samuel Schmidt");
+  ok(ds.length === 7 && ds.every((p) => p.authors === "Robin Gounder, Samuel Schmidt"), "seven Datascience papers, authors Robin Gounder and Samuel Schmidt");
   ok(ds.some((p) => p.links.some((l) => l.url === "https://github.com/Kohze/norf-guide-selection") && /^Guide selection/.test(p.title)) && ds.some((p) => p.links.some((l) => l.url === "https://github.com/Kohze/microprotein-score-transfer") && /^Experimental context/.test(p.title)), "each Datascience paper carries its own repository");
 }
 
@@ -171,9 +175,9 @@ section("Overview pages and navigation");
 const pubs = read("publications/index.html"), soft = read("software/index.html"), proj = read("projects/index.html"), learn = read("learning/index.html"), home = read("index.html"), about = read("about/index.html"), research = read("research/index.html");
 for (const p of [...legacy.papers, ...added]) ok(pubs.includes(esc(p.title)), `publications lists ${p.id}`);
 { const list = pubs.slice(pubs.indexOf('id="pubs"'), pubs.indexOf('id="patents"')), pat = pubs.slice(pubs.indexOf('id="patents"'));
-  ok((list.match(/class="pub"/g) || []).length === 19 && (pat.match(/class="pub"/g) || []).length === 1, "publications: 19 scientific rows and, separately, 1 patent row"); }
-ok(pubs.includes('data-filter="topic" data-value="datascience">Datascience</button>') && (pubs.match(/data-cats="[^"]*\bdatascience\b/g) || []).length === 2, "Datascience is its own filter and matches two rows");
-ok(pubs.includes('data-value="preprint">Preprint</button>') && (pubs.match(/data-cats="[^"]*\bpreprint\b/g) || []).length === 4, "Preprint filter matches the four preprints");
+  ok((list.match(/class="pub"/g) || []).length === 24 && (pat.match(/class="pub"/g) || []).length === 1, "publications: 24 scientific rows and, separately, 1 patent row"); }
+ok(pubs.includes('data-filter="topic" data-value="datascience">Datascience</button>') && (pubs.match(/data-cats="[^"]*\bdatascience\b/g) || []).length === 7, "Datascience is its own filter and matches seven rows");
+ok(pubs.includes('data-value="preprint">Preprint</button>') && (pubs.match(/data-cats="[^"]*\bpreprint\b/g) || []).length === 9, "Preprint filter matches the nine preprints");
 for (const p of legacy.projects) { ok(proj.includes(esc(p.title)), `projects page lists ${p.id}`); for (const a of p.actions) ok(proj.includes(`href="${esc(a.url)}"`), `projects page: ${p.id} ${a.legacyLabel}`); ok(proj.includes(`href="${fileUrl(p.pdf.path)}"`), `projects page: ${p.id} PDF`); ok(!soft.includes(esc(p.title) + "</a></h3>"), `software page has no project card for ${p.id}`); }
 for (const u of ["http://frapbot.kohze.com", "https://github.com/Kohze/Frapbot", "https://frapbotbeta.shinyapps.io/peptify/", "https://github.com/Kohze/Peptify.git", "https://github.com/Kohze/norf-guide-selection", "https://github.com/Kohze/microprotein-score-transfer"]) ok(soft.includes(`href="${esc(u)}"`), "software page: " + u);
 for (const [f, t] of [["papers.html", "/publications/"], ["projects.html", "/projects/"], ["about.html", "/about/"], ["links.html", "/learning/"], ["presentations.html", "/publications/"], ["resources/index.html", "/learning/"]]) ok(read(f).includes("url=" + t), `old page /${f} redirects to ${t}`);
@@ -205,7 +209,7 @@ ok(learn.includes(esc(C.nomenclatureText.combined)) && /^Examples of symbol nome
 ok(learn.includes('data-zoom="/media/home-figure.jpg"'), "in vivo image visible on Learning");
 ok((learn.match(/class="nomen-map"/g) || []).length === 1 && (learn.match(/data-rgb=/g) || []).length === 18, "symbol chart: 18 interactive symbols");
 ok(learn.includes('href="https://web.archive.org/web/20200214171222/http://www.functionalglycomics.org:80/static/consortium/Nomenclature.shtml"'), "nomenclature reference links the archived page as a normal link");
-{ const d = learn.slice(learn.indexOf('id="downloads"')); ok((d.match(/ download /g) || []).length === 25, "downloads: 23 entry PDFs + manual + CV", String((d.match(/ download /g) || []).length)); }
+{ const d = learn.slice(learn.indexOf('id="downloads"')); ok((d.match(/ download /g) || []).length === 30, "downloads: 28 entry PDFs + manual + CV", String((d.match(/ download /g) || []).length)); }
 
 // 6. Glycan model and its rendering
 section("N-/O-glycan model");
@@ -396,7 +400,7 @@ for (const [q, want, acts] of Q) {
 { const r = search(index, "ETH Zurich FRAP and FLIP resource"); const kinds = r.hits.map((h) => byId[h.id].kind); ok(kinds.includes("resource") && kinds.includes("paper"), "ETH question distinguishes reference from paper", kinds.join(",")); }
 { const r = search(index, "curriculum vitae contact"); ok(r.hits[0]?.id === "page-about", "CV/contact → about page", r.hits[0]?.id); ok(/samuel@vaionex\.com/.test(byId["page-about"].keywords) && !JSON.stringify(idx).includes("samuel@glycosearch.com"), "index carries the current contact address only"); }
 for (const e of idx.entries) { ok(["paper", "project", "resource", "profile", "tool", "patent"].includes(e.kind), "index kind valid " + e.id); for (const a of [...e.actions, ...((e.applied && e.applied.actions) || [])]) ok(typeof a.aria === "string" && a.aria.length > 8 && !/web\.archive\.org|https?:/.test(a.aria + a.label), `index action named without URL text: ${e.id} ${a.type}`); }
-ok(idx.entries.filter((e) => e.kind === "paper").length === 19 && idx.entries.filter((e) => e.kind === "project").length === 4 && idx.entries.filter((e) => e.kind === "tool").length === 1, "index has 19 papers + 4 projects + 1 applied application");
+ok(idx.entries.filter((e) => e.kind === "paper").length === 24 && idx.entries.filter((e) => e.kind === "project").length === 4 && idx.entries.filter((e) => e.kind === "tool").length === 1, "index has 24 papers + 4 projects + 1 applied application");
 ok(Object.keys(ft).filter((k) => /^paper-1[5-9]$/.test(k)).length === 5, "full text of the five new papers is searchable");
 ok(!/Tegment|Relysia|Satolearn|TimeSeal|respora\.com/i.test(JSON.stringify(idx)), "index free of excluded products and of the Respora link");
 
@@ -411,11 +415,22 @@ section("Round 2: home video, footer, brand, patent, chapter, CV, profile, filte
   ok(!/Samuel|Schmidt/.test(C.home.lead + C.site.description + C.home.intro), "home texts and site description carry no personal name");
   const js = read("assets/site/app.js");
   // Round 3: the player runs without YouTube's control bar; own buttons; poster + Replay instead of the end screen
-  ok(/youtube\.com\/iframe_api/.test(js) && /autoplay: reduce \? 0 : 1, mute: 1, playsinline: 1, controls: 0/.test(js) && /unMute\(\)/.test(js) && /\.mute\(\)/.test(js) && /isMuted\(\)/.test(js) && /pauseVideo\(\)/.test(js) && /onAutoplayBlocked/.test(js) && /onError: fail/.test(js), "home video script: IFrame API, muted inline autoplay (off for reduced motion), own play/pause and sound from the real player state, blocked-autoplay and error handling");
+  ok(/youtube\.com\/iframe_api/.test(js) && /autoplay: reduce \? 0 : 1, mute: 1, playsinline: 1, controls: touch \? 1 : 0/.test(js) && /unMute\(\)/.test(js) && /\.mute\(\)/.test(js) && /isMuted\(\)/.test(js) && /pauseVideo\(\)/.test(js) && /onAutoplayBlocked/.test(js) && /onError: \(ev\) => fail\(/.test(js) && /YouTube did not allow playback inside this page \(error \$\{code\}\)/.test(js), "home video script: IFrame API, muted inline autoplay (off for reduced motion), own play/pause and sound from the real player state, blocked-autoplay and error handling");
+  // Fix of 2 Dec 2026 (Safari on iPhone and iPad): a start that does not happen must never leave a dead surface
+  ok(/onAutoplayBlocked: stalled/.test(js) && /const stalled = \(\) =>/.test(js) && /cueVideoById\(frame\.dataset\.yt\)/.test(js) && /want\.since > want\.wait\) \{/.test(js) && /else return stalled\(\);/.test(js) && /expect\(3500\); want\.from = 0; player\.seekTo\(0, true\)/.test(js), "home video: every start is watched; a blocked or stalled start returns the player to YouTube's own play button");
+  ok(/const play = \(\) => \{ expect\(3500\); player\.playVideo\(\); \};/.test(js) && !/await[^;]*playVideo|setTimeout\([^)]*playVideo/.test(js), "home video: manual start is issued directly in the click handler (no timer, no await)");
+  ok(/if \(reduce \|\| blocked\) needTap\(true\);/.test(js) && /if \(!touch\) ev\.target\.playVideo\(\)/.test(js), "home video: reduced motion waits for the visitor; touch devices rely on the autoplay parameter alone");
+  ok(/state\("loading"\)/.test(js) && /state\("failed"\)/.test(js) && /"ended" : st === 2 \? "paused" : st === 1 && !want \? "playing" : want \|\| \(st === 3 && !asked\) \? "starting" : "waiting"/.test(js), "home video: loading, waiting, starting, playing, paused, ended and failed are separate states");
+  { const css2 = read("assets/site/styles.css");
+    ok(/\.yt-tools button\[hidden\] \{ display: none; \}/.test(css2) && /tools\(false\)/.test(js) && /tools\(true\)/.test(js), "home video: our buttons are hidden until the player is ready and again after a failure");
+    ok(/\.video-frame\.yt\.ready \.yt-fallback \{ display: none; \}/.test(css2) && /\.video-frame\.yt\.ready:not\(\.ended\) \.yt-poster \{ display: none; \}/.test(css2) && !/\.yt-hint[^{]*\{[^}]*position: absolute/.test(css2), "home video: nothing of ours lies over the ready player (poster and link hidden, hint below the film)");
+    ok(/<p class="yt-hint" data-yt-hint role="status" hidden><\/p>/.test(hero) && hero.includes('class="yt-fallback" href="https://www.youtube.com/watch?v=3NX8KXaOdgk"'), "home video: hint element and the plain YouTube link exist in the page"); }
+  { const pages = htmlFiles.filter((f) => !read(f).includes('http-equiv="refresh"'));
+    ok(pages.every((f) => /\/assets\/site\/styles\.css\?v=[0-9a-f]{10}"/.test(read(f)) && /\/assets\/site\/app\.js\?v=[0-9a-f]{10}"/.test(read(f))), "stylesheet and script carry a cache version on every page"); }
   ok(/const ended = st === 0;/.test(js) && /classList\.toggle\("ended", ended\)/.test(js) && /seekTo\(0, true\)/.test(js) && /\.video-frame\.yt\.ended iframe \{ visibility: hidden; \}/.test(read("assets/site/styles.css")) && hero.includes('class="yt-poster"'), "home video: after the end the player is taken out of view, a poster with Replay is shown; replay only on request");
   ok(!/loop: 1|setInterval\([^)]*playVideo/.test(js), "home video script: no forced restart");
   const facts = home.slice(home.indexOf('class="facts"'), home.indexOf("</div>", home.indexOf('class="facts"')));
-  ok(/<a href="\/publications\/ep3360891b1-cell-penetrating-peptides-of-human-origin\/"><b>1<\/b><span>patent<\/span><\/a>/.test(facts) && !/glycan symbols/.test(facts) && /<b>19<\/b><span>publications/.test(facts), "home facts: '1 patent' links to the patent entry; 19 publications counted separately; '18 glycan symbols' gone");
+  ok(/<a href="\/publications\/ep3360891b1-cell-penetrating-peptides-of-human-origin\/"><b>1<\/b><span>patent<\/span><\/a>/.test(facts) && !/glycan symbols/.test(facts) && /<b>24<\/b><span>publications/.test(facts), "home facts: '1 patent' links to the patent entry; 24 publications counted separately; '18 glycan symbols' gone");
   ok((home.match(/data-rgb=/g) || []).length === 18, "home playground keeps all 18 symbols of the chart");
 }
 { // footer, brand, favicon, theme on every page
@@ -473,7 +488,7 @@ section("Round 2: home video, footer, brand, patent, chapter, CV, profile, filte
   ok(ph.includes("<h1>Cell penetrating peptides of human origin</h1>") && t.includes("EP 3 360 891 B1") && t.includes("Karlsruher Institut für Technologie") && t.includes("18156770.2") && t.includes("14 February 2017 (EP 17156097)") && t.includes("14 February 2018") && t.includes("30 March 2022 (Bulletin 2022/13)"), "patent page: number, title, proprietor, application, priority, filing and grant dates");
   ok(t.includes("The patent describes dermcidin-derived cell-penetrating peptides of human origin for transporting cargo molecules into cells.") && t.includes("no statement about the current legal status") && !/sole owner|in force|safe|effective treatment|clinical/i.test(t), "patent page: factual description, no legal-status, efficacy or safety claim");
   ok(ph.includes('href="https://worldwide.espacenet.com/patent/search/family/058056980/publication/EP3360891B1?q=EP3360891B1"') && ph.includes('aria-label="Open patent EP3360891B1 on Espacenet"') && ph.includes('href="https://patentimages.storage.googleapis.com/f2/42/a6/014998e9fedb1a/EP3360891B1.pdf"'), "patent page: Espacenet and specification as icon links");
-  ok(pubs.includes('id="patents"') && pubs.includes(">Patents</h2>") && pubs.includes('data-cats="patent"') && pubs.includes(`href="/publications/${P1.slug}/"`) && /19 publications and 1 patent/.test(text(pubs)), "publications page: own Patents list, counted apart from the 19 publications");
+  ok(pubs.includes('id="patents"') && pubs.includes(">Patents</h2>") && pubs.includes('data-cats="patent"') && pubs.includes(`href="/publications/${P1.slug}/"`) && /24 publications and 1 patent/.test(text(pubs)), "publications page: own Patents list, counted apart from the 24 publications");
   ok(idx.entries.filter((e) => e.kind === "patent").length === 1 && !idx.entries.some((e) => e.kind === "paper" && /EP3360891/.test(JSON.stringify(e))), "search index: one patent entry, not counted as a paper");
   for (const q of ["patent", "EP3360891B1", "dermcidin cell-penetrating peptides patent", "espacenet"]) { const r = search(index, q); ok(r.hits[0]?.id === "patent-01", `"${q}" → patent-01`, r.hits[0]?.id || "no hit"); }
   { const r = search(index, "patent"), d = describe(r, byId); ok(/the patent “Cell penetrating peptides of human origin”/.test(d.say), "research chat names it as a patent", d.say); }
@@ -563,7 +578,7 @@ section("Round 2: home video, footer, brand, patent, chapter, CV, profile, filte
   const cv = rj("content/cv.json");
   for (const [name, t] of [["PDF source", src], ["DOCX", docx]]) {
     ok(t.includes("an AI and blockchain development and data science company") && t.includes("Co-Founder, CFO, Product Lead and Data Scientist") && t.includes("2020 – present") && t.includes("samuel@vaionex.com") && !/biotech|cornell\.edu|Datascience and biotech/i.test(t), `CV ${name}: Vaionex description, roles, period and contact are current`);
-    for (const k of ["journal", "chapter", "preprints", "datascience"]) for (const e of cv.publications[k].items) ok(t.includes(e.title.replace(/\.$/, "")) && t.includes(e.doi), `CV ${name}: ${e.id} listed with DOI under "${cv.publications[k].heading}"`);
+    for (const k of ["journal", "chapter", "preprints", "datascience"]) for (const e of cv.publications[k].items) ok(t.includes(e.title.replace(/\.$/, "")) && (e.doi ? t.includes(e.doi) : !t.includes("doi:undefined")), `CV ${name}: ${e.id} listed with DOI under "${cv.publications[k].heading}"`);
     const pos = (h) => t.indexOf(h), J = pos("Peer-reviewed journal articles"), B = pos("Book chapter"), Pp = pos("Preprints (not peer-reviewed)"), D = pos("Data science preprints (not peer-reviewed)"), Pa = Math.max(t.indexOf("PATENT"), t.indexOf("Patent\n"), t.lastIndexOf("Patent "));
     const within = (title, a, b) => { const i = t.indexOf(title); return i > a && (b < 0 || i < b); };
     ok(J > -1 && B > J && Pp > B && D > Pp, `CV ${name}: rubrics journal articles, book chapter, preprints, data science preprints in this order`);
@@ -575,7 +590,7 @@ section("Round 2: home video, footer, brand, patent, chapter, CV, profile, filte
     ok(t.includes("German (native), English (professional), Swedish (basic)") && t.includes("KIC Postdoctoral Fellow") && t.includes("2018 – 2022"), `CV ${name}: languages and KIC fellowship 2018–2022`);
   }
   const n = ["journal", "chapter", "preprints", "datascience"].reduce((a, k) => a + cv.publications[k].items.length, 0);
-  ok(n === 17 && new Set(["journal", "chapter", "preprints", "datascience"].flatMap((k) => cv.publications[k].items.map((e) => e.id))).size === 17, "CV lists 17 works once each (19 website entries minus the Synfacts highlight, cited under its paper, and the abstract without bibliographic data)");
+  ok(n === 22 && new Set(["journal", "chapter", "preprints", "datascience"].flatMap((k) => cv.publications[k].items.map((e) => e.id))).size === 22, "CV lists 22 works once each (of the website entries, minus the Synfacts highlight, cited under its paper, and the abstract without bibliographic data)");
   ok(about.includes('href="/assets/CV.pdf"') && learn.includes('href="/assets/CV.pdf"'), "CV button and downloads list point to the updated file");
 }
 { // Thr/Ser on the general core button, everywhere the widget is used

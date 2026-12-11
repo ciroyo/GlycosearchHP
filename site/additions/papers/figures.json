@@ -520,5 +520,527 @@
    "file": "p16-fig5.png",
    "caption": "Fig. 5. Silicone stimulates foreign body–like responses. (A) Kinetics of fibronectin adsorption onto silicone droplets. Inset: Confocal images of adsorbed ATTO  488-fibronectin on the surface of silicone droplets. Scale bar, 10 m. (B) A schematic workflow for silicone-collagen overlay assays with PBMCs. Silicone oil was spread on the  bottom of 96-well plates and incubated as indicated. Subsequently, PBMCs were seeded on top of the silicone and allowed to adhere before covering the cells with bovine  collagen I solution. After polymerization of the collagen, samples were placed in an incubator and cultured for 7 days at 37°C, 5% CO2. MEM, minimal essential Eagle’s  medium; BIC, sodium bicarbonate. (C) Representative images of the cells on glass and silicone substrates overlaid with collagen and treated with dimethyl sulfoxide  (DMSO) control, 5 M PF-573228 (FAK inhibitor), and 0.1 M dasatinib (Src inhibitor). Dashed red squares in the first column panels designate regions of interest (Phalloidin  ROI). Scale bars, 8 m. PBMCs from two independent horse donors were tested in triplicate. (D) Ratio of the number of nuclei from the fused multinucleated foreign  body–like giant cells over total number of nuclei. Cells from two different horse donors were analyzed. More than 110 nuclei were analyzed for each horse per condition.  ***P < 0.001 and **P < 0.01, t test. Error bars show SEMs. (E) Schematic depicting the interaction of multinucleated foreign body–like giant cells with silicone droplets. (F) 3D recon- struction of PBMCs on the spherical silicone droplet. Blue, multinucleated foreign body giant cell; gray, silicone droplet. Left: side view; middle: front view; right: immu- nofluorescence images of filamentous actin stained with phalloidin and major histocompatibility complex II (MHCII) in PBMC clusters on the silicone droplet and a  z projection of cell nuclei in the cluster. PBMCs from two independent horse donors were tested in triplicate. Scale bar, 5 m."
   }
+ ],
+ "p20": [
+  {
+   "num": "1",
+   "page": 3,
+   "clip": [
+    69.7,
+    78.4,
+    525.6,
+    493.8
+   ],
+   "px": [
+    1368,
+    1247
+   ],
+   "file": "p20-fig1.png",
+   "caption": "Figure 1: Dlk1 splice choice, transcript ends and developmental CpG protection. (a) M21 transcripts above and embryonic liver cDNAs below, on the same mm10 scale. Boxes are exons. The six-base acceptor difference is below plotting resolution. Parentheses give the number of pre-capture PacBio reads matching each complete reference sequence plus eight terminal adenines. The dotted line marks the shared liver end. (b) Matched estimates for all 132 prenatal ENCODE poly(A) RNA specimens in the catalog. Filled circles show the 110 with at least 20 informative reads, open circles the other 22, and the cross the marginal medians of the 110. (c) Absolute disagreement with diagnostic junctions for native M21 or M39, or after adding a C2 model with the observed brain end or the short annotated end. At Six CLS, the same six proximal C/C2 transcript models from capture long-read sequencing of embryonic liver are added separately to M21 and M39. Each variant is fitted separately. Dashed lines connect results for each library. Solid lines connect the means (circles, M21; squares, M39), giving each of the eight libraries equal weight. (d) Distal-to-proximal mean coverage in individual postnatal libraries from ERP108893. Lines connect stage medians. Stage spacing is ordinal. (e) Mean bisulfite protection at mm10 chr12:109459771 (zero-based). (f) Mean percentage of junction reads leaving the shared donor that use the C acceptor. Each point in e and f is the mean of two ENCODE specimens. Lines connect consecutive daily means from E10.5 through E16.5. Open symbols at E14.5 indicate that RNA and WGBS came from different biosample accessions in all three tissues. The intervals discussed in the text are E12.5 to E13.5 for midbrain and heart and E15.5 to E16.5 for hindbrain. Supplementary Figures S12 and S13 show specimen and local CpG comparisons."
+  },
+  {
+   "num": "2",
+   "page": 5,
+   "clip": [
+    77.3,
+    107.2,
+    518.0,
+    559.7
+   ],
+   "px": [
+    1324,
+    1359
+   ],
+   "file": "p20-fig2.png",
+   "caption": "Figure 2: Acceptor usage under alternative transcript-end models. (a)Annotated terminal exons of the C and C2 transcripts; labels give their one-based mm10 end positions. The six-base acceptor separation is below the horizontal plotting resolution. (b) Each line follows one fetal library through four catalogues and ends at its observed junction fraction. The dotted line marks equal use. (c) Points show absolute errors per library. Black ticks give equal-library means. The long-C and short-C2 additions each add one transcript. (d) Points show fitted fractions after removing all route-spanning reads, with identical data under both catalogues. Each point averages three initialization settings per library and vertical segments span their range. (e) Points show direct fractions in external specimens. Row labels give the number of libraries per tissue. The solid vertical line marks the fixed crossed-catalogue forecast and the dashed vertical line marks the mean direct-count forecast trained on the same eight libraries. (f) Errors for three forecasts in the opposite-tissue and external tests. Each target library receives equal weight. Supplementary Data S3 contains the source measurements."
+  },
+  {
+   "num": "3",
+   "page": 6,
+   "clip": [
+    69.7,
+    136.1,
+    525.6,
+    546.6
+   ],
+   "px": [
+    1368,
+    1232
+   ],
+   "file": "p20-fig3.png",
+   "caption": "Figure 3: Physical evidence for junction and end combinations at Dlk1. (a) Four informative archived cDNAs from pancreas, craniofacial tissue, Rathke’s pouch and brain, in bottom-to-top order. Lines show the aligned terminal sequence after C (orange) or C2 (teal). Filled circles indicate a run of at least 18 unaligned adenines immediately after the alignment. Vertical ticks indicate the end of aligned sequence. (b) Plus-strand cleavage clusters within the displayed region. Position indicates the representative site. Height represents mean tags per million across atlas samples and point area increases with the number of supporting protocols. Dotted lines in (a,b) mark mm10 chromosome 12 position 109,460,381. (c) Absolute error against held-out junction usage after adding one C2 transcript to M21 at each indicated end. Gray lines connect measurements from the same fetal library and teal squares show equal-library means. Supplementary Data S3 includes primary accession records, genomic alignments and fold-level results."
+  },
+  {
+   "num": "4",
+   "page": 8,
+   "clip": [
+    82.1,
+    98.5,
+    513.2,
+    542.4
+   ],
+   "px": [
+    1294,
+    1333
+   ],
+   "file": "p20-fig4.png",
+   "caption": "Figure 4: Transfer of fetal terminal profiles and developmental redistribution of distal Dlk1 RNA. (a) Points are eight held-out libraries and lines join equal-library means. Models use frozen source-library weights. Empirical predictions average the source read-position profiles. (b) Distal-to-proximal mean base coverage in the 198 fetal libraries in ERP108893. Each point is a library and the horizontal axis is logarithmic. Row labels give the number of libraries with mean proximal coverage of at least five. Whole brain was collected before forebrain and hindbrain were dissected separately. (c) Median forebrain coverage across all five sampled postnatal stages (P0, P3, P14, P28 and P63; four libraries per stage), normalized to each library’s proximal mean before aggregation. Shading marks the 264-base denominator and the dotted line marks the start of the distal window. (d) Ratio of P14 and P0 median distal-to-proximal coverage for Dlk1 (diamonds) and eligible length-matched terminal exons (circles). (e) Proximal and distal cleavage representatives and the start of the published miR-329 reporter core, on the same nucleotide scale from each stop codon. Supplementary Data S3 supplies the intervals, track accessions and per-library values for panels a–d. The source package also includes the Figure 4e sequence and read-count check."
+  },
+  {
+   "num": "5",
+   "page": 11,
+   "clip": [
+    81.5,
+    80.5,
+    513.8,
+    505.2
+   ],
+   "px": [
+    1298,
+    1275
+   ],
+   "file": "p20-fig5.png",
+   "caption": "Figure 5: Direct linkage of Dlk1 splice choice and neural RNA ends. (a) Row labels in (a,b) count reads. One point per embryonic brain PacBio sequence with an assigned A, B, C or C2 form. Teal marks eight or more immediately following adenosines and grey marks the remaining reads. Dotted lines locate the M21 short end (rust) and the proximal embryonic clone end (teal). Points are offset vertically to show repeated measurements. (b) C2 ends in the embryonic PacBio and Oxford Nanopore libraries from the same biosample and in the independent P7 PacBio chain files. The vertical line marks the embryonic clone boundary. The P7 measurements use deposited alignment ends. (c) Estimated versus generating C2 share after enumerating 100-base fragments from 158 observed P7 exon chains. Solid lines use the deposited chain boundaries. The dashed curve extends only the generating C2 chains to the annotated distal end before fitting M21. Points mark the original 14 of 18 C2 fraction. The dotted diagonal indicates perfect recovery. (d) Two PacBio A-form reads in one P14 cerebral cortex specimen. Lines indicate terminal-exon extent and points mark exact CAST-supporting sequence tags. The two reads had distinct sequencing identifiers. (e) Terminal exons for two distinct molecular identifiers in each of two barcodes, from P21 hippocampus (HIPP) and P56 striatum (STRI). Boxes mark exons and a line spans the excised C2 segment. The dotted line marks 109460622. The striatal A chain ends three bases earlier. (f) Difference between estimated and input C2 share in reconstructions at four read lengths. Lines give pooled estimates and bands span the four leave-one-library-out results, each relative to its own input. Supplementary Data S3 includes sequences, read identifiers and source records."
+  },
+  {
+   "num": "6",
+   "page": 12,
+   "clip": [
+    86.0,
+    75.0,
+    509.2,
+    485.8
+   ],
+   "px": [
+    1270,
+    1234
+   ],
+   "file": "p20-fig6.png",
+   "caption": "Figure 6: Splice choice and terminal sequence in adrenal long reads. (a) Positions of C and C2 read ends near the two P7 endpoints (dotted lines). Vertical ticks scale to the most frequent end in each series. P7 uses deposited processed alignments, whereas the embryonic brain PacBio and adrenal series use the last supported exact sequence match. (b) Counts and fractions of eligible adrenal C (circles) and C2 (squares) reads within 30 bp of the later end among reads in either window. Each row represents one ENCODE specimen, labeled with its age and file accession suffix. Counts are later-window reads over both windows, with C on the left. (c) Library-conditioned common odds ratio and central exact 95 percent confidence interval for the later window, comparing C with C2. Radius varies around both P7 coordinates. The dotted line marks equal odds. (d) Collinear runs of unique exact matches for three adrenal reads with distal sequence and an independently supported A or C2 route. Genomic distance is measured from the zero-based mm10 chr12 anchor at 109460161. The vertical axis measures distance along the read from its aligned anchor. Breaks indicate gaps between supported blocks. The near-diagonal adult A read spans the intervening region. The two P4 reads have large internal gaps. (e) Difference between the percentages of C and C2 reads ending at or before each mapped position. Grey lines show eight adrenal specimens and the colored line their equal-weight mean. Positive values indicate more C reads ending by the indicated position. (f) Probability that a randomly selected C read ends later than a C2 read from the same specimen after subtracting the indicated displacement from all C ends. Ties count one half and specimens have equal weight. The horizontal line marks 50 percent. Symbols distinguish all strict reads and the subset matching the reference through the final sequenced base."
+  },
+  {
+   "num": "7",
+   "page": 13,
+   "clip": [
+    69.7,
+    403.5,
+    525.6,
+    587.4
+   ],
+   "px": [
+    1368,
+    553
+   ],
+   "file": "p20-fig7.png",
+   "caption": "Figure 7: Local and upstream-normalized DLK1 junction usage in adult human glands. (a) Lines join adrenal gland and pituitary from each donor with at least ten reads across the three local junctions in each tissue. The numerator is the 303-nt route. Teal, rust and gray indicate a higher, lower or equal share in pituitary, respectively. (b) Pituitary minus adrenal differences for the same donors after dividing each route count by the mean count of the four upstream introns of the reference transcript and multiplying by 100. (c) The same comparison after requiring at least twenty reads at every upstream intron in both tissues, independently of local counts. Points show medians and bars give conservative, distribution-free 95 percent intervals for the paired median from binomial order statistics. The two donor sets overlap."
+  },
+  {
+   "num": "8",
+   "page": 14,
+   "clip": [
+    69.7,
+    194.9,
+    525.6,
+    505.2
+   ],
+   "px": [
+    1368,
+    932
+   ],
+   "file": "p20-fig8.png",
+   "caption": "Figure 8: Experimental and predicted geometry near the human DLK1 splice junction. (a) Receptorbound native structure (PDB 9D20, chain B). (b) AlphaFold DB model of the 219-base product. (c) Local ColabFold AlphaFold2-pTM prediction for the same 310-residue sequence. Of three parameter sets run with a common seed, the model shown had the median Cys217-Cys306 sulfur separation. Labels under the traces give three-dimensional sulfur separation and, for predictions, mean bidirectional predicted aligned error (PAE) for the residue pair. PAE describes relative residue placement and is not an uncertainty interval on the sulfur distance. Backbone traces are superimposed on retained residues 208 to 228 and shown at a common scale and orientation. Teal begins at the splice boundary. Gold marks the sulfurs of Cys217 and its native (Cys233) or candidate (canonical Cys306) partner. Dotted lines join these atoms in projection. (d) Three-dimensional sulfur distances to Cys233 in the reference, Cys306 in the 219- and 225-base products and Cys330 in the 303-base product. The line marks the native crystal distance. (e) Mean bidirectional predicted aligned error between each pair. (f) Root-mean-square deviation of EGF5 alpha carbons after alignment to the crystal. Each local point denotes one parameter set. The spread among predictions describes model dependence. Establishing a disulfide bond in a splice product requires experimental evidence. Supplementary Figure S39 gives the residue numbering and model comparisons."
+  }
+ ],
+ "p21": [
+  {
+   "num": "1",
+   "page": 3,
+   "clip": [
+    69.7,
+    206.0,
+    525.6,
+    542.3
+   ],
+   "px": [
+    1368,
+    1010
+   ],
+   "file": "p21-fig1.png",
+   "caption": "Figure 1: Splice routes, sample mixture and coding sequence at G3bp2. a, schematic routes through the 99-nt cassette to the two aligned ends (lengths schematic). b, the diamond pools 5,102 reads. Circles are file-stratified odds ratios with conditional 95% read-level intervals. The dashed line marks equal inclusion odds. c, exact start-to-stop cDNA matches among hippocampal reads resolving both cassettes in two experiments. End columns count exact matches within 50 nt of an atlas representative or within its PolyASite v3 interval. Some reads ended elsewhere. Amino-acid lengths are sequence predictions."
+  },
+  {
+   "num": "2",
+   "page": 4,
+   "clip": [
+    69.7,
+    337.9,
+    525.6,
+    582.8
+   ],
+   "px": [
+    1368,
+    736
+   ],
+   "file": "p21-fig2.png",
+   "caption": "Figure 2: Coding sequence and end position on individual G3bp2 RNAs. a, visual-cortex library–ba rcode–UMI tags resolving both exons. Amino-acid lengths under each count use the annotated start. b, hippocampal ENCODE reads with exact start-through-stop sequence matches (filled) among reads resolving both cassettes (total at right). c, aligned ends of hippocampal reads with the complete 382or 349-amino-acid coding sequence. Symbol area represents reads with the same aligned end. Vertical rules mark the proximal, middle and distal PolyASite v3 representatives. An aligned end records the sequenced RNA boundary."
+  },
+  {
+   "num": "3",
+   "page": 6,
+   "clip": [
+    69.7,
+    197.6,
+    525.6,
+    537.1
+   ],
+   "px": [
+    1368,
+    1020
+   ],
+   "file": "p21-fig3.png",
+   "caption": "Figure 3: Aligned ends of 5,763 qualifying G3bp2 reads across 12 ENCODE files. a, counts in 10-nt bins, plotted in transcript orientation with a logarithmic scale above two reads. Dotted lines mark the three bulk PolyASite v2 intervals with both routes in at least 11 files. b, counts for the same ENCODE reads classified by the bulk v2 and single-cell v3 intervals. The final column counts files with both routes in the bulk interval. c, middle-versus-proximal inclusion odds ratios after pooling reads or stratifying by file. Bars show conditional read-level 95% intervals for the Mantel–Haenszel estimates. Both atlas definitions classify the same ENCODE reads."
+  },
+  {
+   "num": "4",
+   "page": 7,
+   "clip": [
+    69.7,
+    419.2,
+    525.6,
+    636.2
+   ],
+   "px": [
+    1368,
+    652
+   ],
+   "file": "p21-fig4.png",
+   "caption": "Figure 4: Cortical G3bp2 inclusion and sampling. a, each segment connects neuronal and glial inclusion at the same proximal end in one library. b, exact decomposition of the pooled P56-minus-P14 difference, averaging all orders of replacing barcode proportions, qualifying tags per barcode and within-class inclusion. Pairs reuse the four endpoint specimens. Components are descriptive percentage-point contributions."
+  },
+  {
+   "num": "5",
+   "page": 9,
+   "clip": [
+    69.7,
+    202.4,
+    525.6,
+    532.4
+   ],
+   "px": [
+    1368,
+    991
+   ],
+   "file": "p21-fig5.png",
+   "caption": "Figure 5: Cross-species coding consequences and independent RNA evidence. a, UniProt P97379 mouse reference positions. The 30-residue replacement tail begins at position 353 when the 99-nt exon is retained. b, counts of exact start-to-stop CDS matches from the E14.5 cortical archive and ENCODE, conditional on resolving three splice choices. The two-amino-acid offsets reflect the alternative acceptor. Counts describe recovered RNA records. c, full-length assignments summed across the two eligible 381-aa models in individual human frontal-cortex libraries. Counts over bars include all 115 sample libraries. A zero is a reported count in an eligible model."
+  },
+  {
+   "num": "6",
+   "page": 11,
+   "clip": [
+    79.3,
+    172.1,
+    515.9,
+    576.1
+   ],
+   "px": [
+    1310,
+    1213
+   ],
+   "file": "p21-fig6.png",
+   "caption": "Figure 6: Configurations recovered in individual mouse brains and human donors. a, an individual is positive in the first three rows if the 99-nt exon has both routes in each of two terminal intervals. The last row requires the direct 119-nt bypass and exact eight-base junction flanks. Group codes denote France, Germany, Iran, Kazakhstan, Taiwan, Slovakia and Spain in order. The first five groups are house mice. Values at right count animals. b, counts show donors with at least two direct 119-nt bypass reads over the region-specific eligible donor total in recount3. Donors can contribute to multiple anatomical regions."
+  }
+ ],
+ "p22": [
+  {
+   "num": "1",
+   "page": 3,
+   "clip": [
+    69.7,
+    189.0,
+    525.6,
+    518.7
+   ],
+   "px": [
+    1368,
+    991
+   ],
+   "file": "p22-fig1.png",
+   "caption": "Figure 1: Two scales of acceptor choice at mouse Dlk1. (a) Solid arcs start at donor D (109459833) and dashed arcs at donor C (109459893). Acceptor labels give the last three digits of the mm10 chromosome 12 intron-end coordinates 109460042, 109460045, 109460111 and 109460117. Coordinates are onebased and inclusive. Spacing is schematic. (b) Contributions to the difference between donors in the use of the last acceptor. Each point represents a liver library; the diagonal denotes equal contributions. Above it, the difference in reaching the farther pair contributes more to the last-acceptor contrast than the difference within that pair. (c) Pre-capture Oxford Nanopore and PacBio reads from one embryonic liver preparation. Labels give farther-pair reads over all eight-route reads for the indicated donor. The stricter estimate requires an exact 40-base junction sequence in addition to the aligned gap."
+  },
+  {
+   "num": "2",
+   "page": 4,
+   "clip": [
+    69.7,
+    264.9,
+    525.6,
+    496.8
+   ],
+   "px": [
+    1368,
+    697
+   ],
+   "file": "p22-fig2.png",
+   "caption": "Figure 2: Donor-associated acceptor usage in fetal liver. (a) Each point represents one eligible library. The vertical axis gives the percentage of D-donor reads joining the farther pair minus the corresponding percentage of C-donor reads. Bars mark cohort medians. (b) Points and horizontal lines give within-cell conditional odds ratios and exact 95% intervals. The first two estimates compare reaching the farther pair for D versus C. The third compares use of the downstream acceptor among reads already reaching that pair. Row labels give the numbers of informative cells in each test. The dotted line marks equal odds."
+  },
+  {
+   "num": "3",
+   "page": 5,
+   "clip": [
+    69.7,
+    298.2,
+    525.6,
+    606.9
+   ],
+   "px": [
+    1368,
+    927
+   ],
+   "file": "p22-fig3.png",
+   "caption": "Figure 3: Coverage selection changes the expected difference between donors. Histograms show 50,000 random allocations preserving donor abundance and acceptor counts within each cell. The dashed line marks the null median and the solid line the observed equal-cell mean. (a) D-minus-C difference in the fraction of all routes reaching the farther pair, across all 76 cells with both donors observed. (b) The same outcome after requiring farther-pair coverage at both donors, with 69 observed cells and eligibility recalculated in every draw. (c) D-minus-C difference in last-acceptor usage within the farther pair in the cells selected in b. (d) Paired difference between the measures in b and c. The histograms describe variation under within-cell independence, conditional on the sequenced reads."
+  },
+  {
+   "num": "4",
+   "page": 6,
+   "clip": [
+    69.7,
+    400.4,
+    525.6,
+    619.7
+   ],
+   "px": [
+    1368,
+    659
+   ],
+   "file": "p22-fig4.png",
+   "caption": "Figure 4: External developmental series from E12.5 to E18.5. (a) Farther-pair reads as a percentage of all four acceptors at each donor in each GSE132034 prenatal library. Each stage has one library. Circles denote donor D and squares donor C. (b) Within-library differences in percentage points for reaching the farther pair and for choosing the last acceptor among reads reaching that pair. Circles denote the between-pair contrast and squares the within-pair contrast. Points are offset horizontally for visibility. Bars show 95% Newcombe intervals based on the two donor-specific read counts. Biological uncertainty across livers of the same age cannot be estimated from this series."
+  },
+  {
+   "num": "5",
+   "page": 9,
+   "clip": [
+    69.7,
+    186.8,
+    525.6,
+    507.3
+   ],
+   "px": [
+    1368,
+    962
+   ],
+   "file": "p22-fig5.png",
+   "caption": "Figure 5: Donor association among geometrically comparable junction sets. (a) Median withinembryo differences in farther-pair usage for sequence-screened configurations at three minimum counts per donor. Teal marks Dlk1; gray points represent other configurations. Labels give the observed rank of Dlk1 and number eligible. (b) Differences across sorted-liver libraries for four configurations with adequate expression. Bars mark medians. (c) Simulated placements of a 150-base junction-spanning read. Colored points indicate that the proposed splice sequence also occurs in continuous genomic DNA. The tandem repeat at Ubb illustrates an ambiguous gap. (d) For the six configurations with the largest observed median contrasts, open diamonds show the original estimates. Filled points give the median and intervals the 2.5th and 97.5th percentiles across 20,000 draws of ten reads per donor and eligible embryo. The ranking changes under depth matching."
+  },
+  {
+   "num": "6",
+   "page": 11,
+   "clip": [
+    69.7,
+    194.8,
+    525.6,
+    499.3
+   ],
+   "px": [
+    1368,
+    914
+   ],
+   "file": "p22-fig6.png",
+   "caption": "Figure 6: Donor-specific use of the last acceptor across fetal liver development. (a) Each point represents a library with at least 20 informative reads at each donor within the farther acceptor pair. The contrast is 100[D2/(D + D2) −C2/(C + C2)]. Lines join means at consecutive eligible stages within each series. Open diamonds denote individual C57BL/6J ENCODE libraries at E14, E14.5 and E18. (b) Each point shows the same library’s donor contrast and the difference between its four-route downstream-acceptor share and its C-donor downstream-acceptor share, both in percentage points (pp). The dashed line shows the expected relationship when 10% of farther-pair reads use donor D. Symbols and colors follow panel a. (c) Each cell gives the number of libraries passing both donor cutoffs over the number assayed. A dash indicates an unsampled stage. A zero numerator indicates that all libraries at that stage had insufficient depth."
+  }
+ ],
+ "p23": [
+  {
+   "num": "1",
+   "page": 2,
+   "clip": [
+    69.7,
+    330.2,
+    525.6,
+    524.2
+   ],
+   "px": [
+    1368,
+    583
+   ],
+   "file": "p23-fig1.png",
+   "caption": "Figure 1: Fn1 EDB and EDA inclusion after two independent PRC2 perturbations. (a) Wild type, Ezh1/Ezh2 double knockout and wild-type EZH2 addback (SRP117246). (b) An independent SUZ12 degron line before treatment, after 96 hours of depletion and 4.5 hours after auxin washout (GSE305055). Each symbol shows one library, with three libraries per condition. Horizontal bars give the exon means. For each library, inclusion is the average of the two splice-boundary inclusion fractions calculated from exact counts of the canonical inclusion and skipping junctions. Supplementary Data S14 and S15 provide the counts for panels a and b, respectively."
+  },
+  {
+   "num": "2",
+   "page": 6,
+   "clip": [
+    73.0,
+    107.2,
+    522.3,
+    559.7
+   ],
+   "px": [
+    1348,
+    1359
+   ],
+   "file": "p23-fig2.png",
+   "caption": "Figure 2: Opposing exon responses in the expanded cassette screen. (a) Each point gives the doubleknockout effect and the residual difference after addback for one of 1,254 eligible cassettes. Axes average the two boundaries. Selection used each boundary separately and required replicate separation. (b) Distribution of qualifying events across all 1,680 label assignments, including the observed assignment. Counts above bars give the number of assignments. (c) Individual libraries (open points) and condition means (filled points) for Enah and Fn1 in the three-arm EZH2 experiment. (d) The same two events after Suz12 loss in a separate study, including three biological libraries per condition. Lines connect condition means. Supplementary Data S14 supplies the per-library counts and permutation results. (e) Mean knockout minus wild type (open circles) and addback minus knockout (filled circles) at each genomic boundary. Lines indicate two-sided 90 percent Welch intervals across biological libraries. (f) Addback minus wild type on an expanded scale. Shading marks the original five-point screen tolerance on either side of zero. Three libraries contributed per group. The boundaries share reads."
+  },
+  {
+   "num": "3",
+   "page": 7,
+   "clip": [
+    88.5,
+    107.2,
+    506.8,
+    559.7
+   ],
+   "px": [
+    1256,
+    1359
+   ],
+   "file": "p23-fig3.png",
+   "caption": "Figure 3: Tests of local chromatin and regulator-dependent splicing. (a,b) H3K27me1 coverage per million aligned fly reads in consecutive 100-base bins around Fn1 EDB (a) and Enah 11a (b), from one chromatin library per condition. The dotted line marks the cassette midpoint. Shading marks the contiguous 500 bases with the highest mean addback signal. Coordinates increase along the reference genome. (c) Regulator RNA in the same three stem-cell conditions, normalized to the corresponding wild-type gene mean. (d) Fn1 and Enah usage in an independent mouse embryonic stem-cell experiment using two control hairpins and two Rbfox2-targeting hairpins (two libraries each). (e) Enah usage across four epidermal genotypes, with Esrp1 and Esrp2 alleles given in that order (two, three, two and two specimens). In (c–e), open symbols are libraries and connected filled symbols are condition means. (f) Paired exon usage during development. Open symbols indicate the earliest jointly supported stage in each tissue. Lines link adjacent sampled stages with two qualifying specimens; P0 follows E16.5. Individual measurements, stages and track accessions are supplied in Supplementary Data S14."
+  },
+  {
+   "num": "4",
+   "page": 9,
+   "clip": [
+    69.7,
+    101.9,
+    525.6,
+    551.5
+   ],
+   "px": [
+    1368,
+    1350
+   ],
+   "file": "p23-fig4.png",
+   "caption": "Figure 4: Robustness of exon recovery and divergence under PRC2 subunit loss. (a) Number of threshold combinations that admitted each cassette from the annotation-wide screen. The 48 settings share the same nine libraries. (b) Paired exon usage in GSE127804. Small points represent samples and larger points their genotype means. Gray points in addition to the labeled groups represent the five other accessory-subunit knockout genotypes. (c,d) Genotype means of normalized Rbfox2 or Esrp1 RNA plotted against Fn1 EDB or Enah 11a usage, respectively. Each genotype contributes three RNA samples. Colors follow (b). Usage averages left- and right-boundary percentages within each sample. (e,f) Tagged RBFOX2 and untagged-control iCLIP signal near Fn1 EDB and Enah 11a, summed in 25-base bins. Yellow shading marks the exon. Orange segments mark strand-specific enriched clusters in the original GSE54794 analysis. Purple segments mark the 500 bases with the highest H3K27me1 addback signal in the four-kilobase windows in Figure 3a,b, displayed here in transcript orientation. Coordinates increase downstream along each transcript. The two panels have separate vertical scales. Supplementary Data S14 supplies the per-sample counts, thresholds and label-assignment results."
+  },
+  {
+   "num": "5",
+   "page": 11,
+   "clip": [
+    69.7,
+    156.8,
+    525.6,
+    496.6
+   ],
+   "px": [
+    1368,
+    1020
+   ],
+   "file": "p23-fig5.png",
+   "caption": "Figure 5: Transfer of regulator-based exon predictions between PRC2 perturbation series. (a,b) Fn1 EDB and Enah exon 11a changes relative to the wild-type mean of each study, plotted against Rbfox2 and Esrp1 expression, respectively. Blue-grey circles are the eight GSE127804 genotype means. The fitted line is restricted to their expression range. Colored open circles give predictions for the separate double knockout and wild-type EZH2 addback, and diamonds give the observed changes. Vertical segments connect each prediction and observation. (c) Correlations between regulator abundance and exon inclusion across eight genotype means, within the eight library triplets, or within triplets after removal of common replicate-number effects. Three RNA libraries contribute to each condition mean. Supplementary Data S14 supplies the per-library values and sensitivity analyses. (d,e) Cumulative fraction of matched genes achieving each mean absolute external error for the Rbfox2 and Esrp1 forecasts, respectively. Curves include all matched genes or the subset fitting the training series at least as accurately as the nominated regulator. The vertical line gives the nominated regulator. Lower errors indicate better predictions."
+  },
+  {
+   "num": "6",
+   "page": 13,
+   "clip": [
+    69.7,
+    155.2,
+    525.6,
+    511.8
+   ],
+   "px": [
+    1368,
+    1071
+   ],
+   "file": "p23-fig6.png",
+   "caption": "Figure 6: RBFOX2 depletion sensitivity and transfer to PRC2 loss. (a) Each point represents one cassette with at least 20 reads at each boundary in every depletion library. For each hairpin, the response is the larger of the weakest gain and weakest loss over both boundaries and both controls. Negative scores indicate inconsistent directions. (b) Specimen inclusion at Fn1 EDB and Enah 11a. Luc and GFP are the two control hairpins and KD1 and KD2 target Rbfox2. The divider separates the depletion experiment from the independent wild-type, Ezh1/Ezh2 double-knockout and EZH2 addback series. Horizontal bars give group means. (c) Double knockout and addback relative to wild type for each exon passing the ten-point depletion threshold on common coverage. The Tpm1 labels distinguish cassette starts by their final four mm10 coordinate digits. (d) Specimen scores for the four remaining cassettes after excluding Fn1 and Enah. The sign of each exon change was fixed by the independent depletion experiment. The two Tpm1 exons contribute one gene average. Higher scores indicate closer agreement with the direction of RBFOX2 depletion. Bars and group labels follow panel b."
+  }
+ ],
+ "p24": [
+  {
+   "num": "1",
+   "page": 3,
+   "clip": [
+    69.7,
+    222.6,
+    525.6,
+    525.7
+   ],
+   "px": [
+    1368,
+    911
+   ],
+   "file": "p24-fig1.png",
+   "caption": "Figure 1: The developmental tissue-contrast benchmark. a, an interval spans two measured ages. Earlier RNA comes from ENCODE. Target-interval RNA in GSE100685 supplies the scoring outcome. b, errors on the same 654 contrasts, with equal gene weights. Fitted earlier RNA uses an ENCODEtrained coefficient. The combined rule adds the contemporaneous local CpG feature and refits the RNA coefficient. The dotted line marks the equal-change rule. c, each point is the combined-minus-RNA change in MAE for one held gene. Negative values favor adding local CpG. pp, percentage points."
+  },
+  {
+   "num": "2",
+   "page": 4,
+   "clip": [
+    69.7,
+    393.1,
+    525.6,
+    641.3
+   ],
+   "px": [
+    1368,
+    745
+   ],
+   "file": "p24-fig2.png",
+   "caption": "Figure 2: Specimen assignment and RNA-only prediction. a, pairings in one tissue. Each interval has four possible choices across the two tissues. Reuse pairs each choice with itself. Choosing the other specimen takes its complement. Independent choice averages all 16 pairings. Earlier and final training ages and all scoring inputs use two-specimen means. b, median and range of RNA weights across 97 held genes. c, error in the opposite RNA series."
+  },
+  {
+   "num": "3",
+   "page": 6,
+   "clip": [
+    69.7,
+    69.7,
+    525.6,
+    249.9
+   ],
+   "px": [
+    1368,
+    541
+   ],
+   "file": "p24-fig3.png",
+   "caption": "Figure 3: Which accuracy gains transfer across developmental ages? Each point is a paired difference in gene-balanced mean absolute error. a, different versus reused middle specimens for RNA-only training. b, RNAtrained with different middle specimens versus the equal-change rule. c, adding CpG to the RNA rule trained with different specimens. Blue circles use all eligible training ages. Orange squares exclude any training observation sharing one of the three scored ages. The scored gene is held out throughout. Each row names the training series and uses the other series for scoring. Intervals refit the coefficients in 2,000 paired gene resamples. Negative differences favor the first rule in each comparison. Axis ranges differ by panel."
+  },
+  {
+   "num": "4",
+   "page": 7,
+   "clip": [
+    69.7,
+    95.0,
+    525.6,
+    416.7
+   ],
+   "px": [
+    1368,
+    966
+   ],
+   "file": "p24-fig4.png",
+   "caption": "Figure 4: Frozen ENCODE predictions scored against CD-1 atlas RNA. a, counts of eligible exon contrasts. The column at E12.5–E13.5 includes the transition from whole brain to cerebral hemispheres. The hindbrain label refers to prepontine hindbrain-enriched tissue through E15.5 and cerebellum thereafter. b, paired differences in gene-balanced mean absolute error across 50 genes, for all ENCODE training ages or training excluding all three scored ages. Pairing compares separate versus reused middle specimens for RNA-only training. RNA vs equal compares the separate-specimen RNA fit against equal tissue changes. Add CpG compares the combined fit against the RNA fit with separate specimens. c, the pairing comparison by tissue pair and across all 75 contrasts with stable target-endpoint dissections, using all eligible training ages. Negative differences favor the first rule. Intervals resample the scored genes with the externally fixed predictions. Scales differ between b and c."
+  },
+  {
+   "num": "5",
+   "page": 9,
+   "clip": [
+    69.7,
+    232.0,
+    525.6,
+    463.9
+   ],
+   "px": [
+    1368,
+    697
+   ],
+   "file": "p24-fig5.png",
+   "caption": "Figure 5: Two calendar-separated tests of developmental prediction. a, an E10.5–E12.5 CD-1 brain–liver calibration predicts GSE100685 brain–liver contrasts at E14.5–E15.5 and E15.5–E16.5. Each tissue contributed four middle specimens per retained event. The dashed line marks equal tissue changes. b, an independent E11.5–E12.5 nomination used fetal RNA and DNA. Both local and distant combined rules refit the RNA weight. The independent atlas supplies scoring RNA. Circles use DNA ending at the target start (105 genes). Squares use target-interval DNA (108 genes). The x-axes show percentage points of error on the respective panels."
+  },
+  {
+   "num": "6",
+   "page": 10,
+   "clip": [
+    69.7,
+    245.8,
+    525.6,
+    455.7
+   ],
+   "px": [
+    1368,
+    630
+   ],
+   "file": "p24-fig6.png",
+   "caption": "Figure 6: Transfer from fetal calibration to independent lens DNA and RNA. a, measured RNA and unscaled local DNA estimates for the 38 genes with complete reference-cytosine data. The dashed segment marks equality. b, each difference subtracts the comparator’s mean absolute error from that of the first named rule. Equal refers to equal changes in the two compartments. Refitted weights use fetal data only. Bars are 95% matched-pair bootstrap intervals. The reference-cytosine and dyad panels differ in eligibility."
+  }
  ]
 }

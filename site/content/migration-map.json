@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-26T10:21:10.703Z",
+ "generated": "2026-12-11T06:54:24.143Z",
  "source": "http://glycosearch.com/ (mirror 2026-11-24) + additions of 2026-11-25",
  "entries": [
   {
@@ -356,6 +356,126 @@
      "legacyLabel": "(new)",
      "newLabel": "Preprint on SSRN",
      "url": "https://www.ssrn.com/abstract=7688762",
+     "check": null
+    }
+   ]
+  },
+  {
+   "id": "paper-20",
+   "title": "Transcript-end annotation can reverse the inferred ranking of two splice acceptors at mouse Dlk1",
+   "oldUrl": "(new entry, 2026-11-25)",
+   "newUrl": "/publications/transcript-end-annotation-dlk1-splice-acceptors/",
+   "pdf": "/papers_pdfs/20/Transcript-End Annotation Can Reverse the Inferred Ranking of Two Splice Acceptors at Mouse Dlk1.pdf",
+   "pdfBytes": 934485,
+   "pdfSha256": "3ca0f96f4f469de69267775fd67cf1593f755b7d8df7a74b809cc33e96712481",
+   "images": 55,
+   "actions": [
+    {
+     "legacyLabel": "(new)",
+     "newLabel": "Data and analysis code (GitHub)",
+     "url": "https://github.com/Kohze/dlk1-transcript-ends",
+     "check": null
+    },
+    {
+     "legacyLabel": "(new)",
+     "newLabel": "Preprint on SSRN",
+     "url": "https://www.ssrn.com/abstract=7796899",
+     "check": null
+    }
+   ]
+  },
+  {
+   "id": "paper-21",
+   "title": "Distinguishing internal splice choice from RNA end usage in developmental transcript switching",
+   "oldUrl": "(new entry, 2026-11-25)",
+   "newUrl": "/publications/splice-choice-rna-end-usage-transcript-switching/",
+   "pdf": "/papers_pdfs/21/Distinguishing Internal Splice Choice from RNA End Usage in Developmental Transcript Switching.pdf",
+   "pdfBytes": 384020,
+   "pdfSha256": "be9c5a191a2b0e33359a8eaa1097fcadeffe17ee7264d610b8a99f4c2cff45c7",
+   "images": 16,
+   "actions": [
+    {
+     "legacyLabel": "(new)",
+     "newLabel": "Data and analysis code (GitHub)",
+     "url": "https://github.com/Kohze/developmental-terminal-exon-dtu",
+     "check": null
+    },
+    {
+     "legacyLabel": "(new)",
+     "newLabel": "Preprint on SSRN",
+     "url": "https://www.ssrn.com/abstract=7808822",
+     "check": null
+    }
+   ]
+  },
+  {
+   "id": "paper-22",
+   "title": "The upstream Dlk1 splice donor preferentially joins the distal acceptor pair in fetal mouse liver RNA",
+   "oldUrl": "(new entry, 2026-11-25)",
+   "newUrl": "/publications/dlk1-splice-donor-acceptor-pairing/",
+   "pdf": "/papers_pdfs/22/The Upstream Dlk1 Splice Donor Preferentially Joins the Distal Acceptor Pair in Fetal Mouse Liver RNA.pdf",
+   "pdfBytes": 472125,
+   "pdfSha256": "69745f7096d0165da8698ab53df3f797088f648d12d1499437d5323dcd155d24",
+   "images": 22,
+   "actions": [
+    {
+     "legacyLabel": "(new)",
+     "newLabel": "Data and analysis code (GitHub)",
+     "url": "https://github.com/Kohze/dlk1-donor-acceptor",
+     "check": null
+    },
+    {
+     "legacyLabel": "(new)",
+     "newLabel": "Preprint on SSRN",
+     "url": "https://www.ssrn.com/abstract=7796866",
+     "check": null
+    }
+   ]
+  },
+  {
+   "id": "paper-23",
+   "title": "Fn1 EDB inclusion falls after PRC2 disruption and recovers after EZH2 reconstitution in mouse embryonic stem cells",
+   "oldUrl": "(new entry, 2026-11-25)",
+   "newUrl": "/publications/fn1-edb-inclusion-prc2-disruption/",
+   "pdf": "/papers_pdfs/23/Fn1 EDB Inclusion Falls after PRC2 Disruption and Recovers after EZH2 Reconstitution in Mouse Embryonic Stem Cells.pdf",
+   "pdfBytes": 766679,
+   "pdfSha256": "e3936712ac71864d3ba0db49401230bd21b3d1377d14e6b99fd2abf4777d879f",
+   "images": 42,
+   "actions": [
+    {
+     "legacyLabel": "(new)",
+     "newLabel": "Data and analysis code (GitHub)",
+     "url": "https://github.com/Kohze/fn1-edb-prc2",
+     "check": null
+    },
+    {
+     "legacyLabel": "(new)",
+     "newLabel": "Preprint on SSRN",
+     "url": "https://www.ssrn.com/abstract=7796900",
+     "check": null
+    }
+   ]
+  },
+  {
+   "id": "paper-24",
+   "title": "Do CpG measurements improve developmental exon-inclusion predictions beyond earlier RNA?",
+   "oldUrl": "(new entry, 2026-11-25)",
+   "newUrl": "/publications/cpg-measurements-exon-inclusion-prediction/",
+   "pdf": "/papers_pdfs/24/Do CpG Measurements Improve Developmental Exon-Inclusion Predictions beyond Earlier RNA.pdf",
+   "pdfBytes": 362141,
+   "pdfSha256": "f5fc93b80f2d476f2a233509d6c218b662799a5d2e3f2edd97827aa09b069d5c",
+   "images": 15,
+   "actions": [
+    {
+     "legacyLabel": "(new)",
+     "newLabel": "Data and analysis code (GitHub)",
+     "url": "https://github.com/Kohze/developmental-cpg-exon-prediction",
+     "check": null
+    },
+    {
+     "legacyLabel": "(new)",
+     "newLabel": "Preprint on SSRN",
+     "url": "https://www.ssrn.com/abstract=7808821",
      "check": null
     }
    ]

@@ -1,0 +1,42 @@
+{
+ "checked_on": "2026-12-11",
+ "source": "Downloaded from the owner's SSRN author page (per_id=13836088) in the owner's Chrome on 2026-12-11; originals in the Brain under raw/quellen/website-ssrn-papers-2026-12-11",
+ "file_count": 5,
+ "files": [
+  {
+   "name": "Transcript-End Annotation Can Reverse the Inferred Ranking of Two Splice Acceptors at Mouse Dlk1.pdf",
+   "ssrn_abstract_id": "7796899",
+   "downloaded_as": "ssrn-7796899.pdf",
+   "bytes": 934485,
+   "sha256": "3ca0f96f4f469de69267775fd67cf1593f755b7d8df7a74b809cc33e96712481"
+  },
+  {
+   "name": "Distinguishing Internal Splice Choice from RNA End Usage in Developmental Transcript Switching.pdf",
+   "ssrn_abstract_id": "7808822",
+   "downloaded_as": "ssrn-7808822.pdf",
+   "bytes": 384020,
+   "sha256": "be9c5a191a2b0e33359a8eaa1097fcadeffe17ee7264d610b8a99f4c2cff45c7"
+  },
+  {
+   "name": "The Upstream Dlk1 Splice Donor Preferentially Joins the Distal Acceptor Pair in Fetal Mouse Liver RNA.pdf",
+   "ssrn_abstract_id": "7796866",
+   "downloaded_as": "ssrn-7796866.pdf",
+   "bytes": 472125,
+   "sha256": "69745f7096d0165da8698ab53df3f797088f648d12d1499437d5323dcd155d24"
+  },
+  {
+   "name": "Fn1 EDB Inclusion Falls after PRC2 Disruption and Recovers after EZH2 Reconstitution in Mouse Embryonic Stem Cells.pdf",
+   "ssrn_abstract_id": "7796900",
+   "downloaded_as": "ssrn-7796900.pdf",
+   "bytes": 766679,
+   "sha256": "e3936712ac71864d3ba0db49401230bd21b3d1377d14e6b99fd2abf4777d879f"
+  },
+  {
+   "name": "Do CpG Measurements Improve Developmental Exon-Inclusion Predictions beyond Earlier RNA.pdf",
+   "ssrn_abstract_id": "7808821",
+   "downloaded_as": "ssrn-7808821.pdf",
+   "bytes": 362141,
+   "sha256": "f5fc93b80f2d476f2a233509d6c218b662799a5d2e3f2edd97827aa09b069d5c"
+  }
+ ]
+}
