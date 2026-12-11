@@ -196,5 +196,50 @@
   "doi": "10.2139/ssrn.7688762",
   "document_type": "preprint",
   "pages": 26
+ },
+ "paper-20": {
+  "journal": "SSRN",
+  "preprint": true,
+  "year": 2026,
+  "dateText": "5 December 2026",
+  "yearLabel": "Manuscript date",
+  "document_type": "preprint",
+  "pages": 55
+ },
+ "paper-21": {
+  "journal": "SSRN",
+  "preprint": true,
+  "year": 2026,
+  "dateText": "10 December 2026",
+  "yearLabel": "Manuscript date",
+  "document_type": "preprint",
+  "pages": 16
+ },
+ "paper-22": {
+  "journal": "SSRN",
+  "preprint": true,
+  "year": 2026,
+  "dateText": "5 December 2026",
+  "yearLabel": "Manuscript date",
+  "document_type": "preprint",
+  "pages": 22
+ },
+ "paper-23": {
+  "journal": "SSRN",
+  "preprint": true,
+  "year": 2026,
+  "dateText": "5 December 2026",
+  "yearLabel": "Manuscript date",
+  "document_type": "preprint",
+  "pages": 42
+ },
+ "paper-24": {
+  "journal": "SSRN",
+  "preprint": true,
+  "year": 2026,
+  "dateText": "10 December 2026",
+  "yearLabel": "Manuscript date",
+  "document_type": "preprint",
+  "pages": 15
  }
 }

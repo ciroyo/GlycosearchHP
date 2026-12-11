@@ -648,5 +648,795 @@
     "h": 1871
    }
   ]
+ },
+ "paper-20": {
+  "pdf": "papers_pdfs/20/Transcript-End Annotation Can Reverse the Inferred Ranking of Two Splice Acceptors at Mouse Dlk1.pdf",
+  "pdfSha256": "3ca0f96f4f469de69267775fd67cf1593f755b7d8df7a74b809cc33e96712481",
+  "dpi": 160,
+  "count": 55,
+  "pages": [
+   {
+    "file": "pages/paper-20/p-001.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-20/p-002.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-20/p-003.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-20/p-004.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-20/p-005.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-20/p-006.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-20/p-007.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-20/p-008.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-20/p-009.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-20/p-010.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-20/p-011.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-20/p-012.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-20/p-013.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-20/p-014.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-20/p-015.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-20/p-016.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-20/p-017.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-20/p-018.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-20/p-019.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-20/p-020.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-20/p-021.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-20/p-022.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-20/p-023.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-20/p-024.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-20/p-025.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-20/p-026.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-20/p-027.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-20/p-028.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-20/p-029.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-20/p-030.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-20/p-031.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-20/p-032.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-20/p-033.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-20/p-034.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-20/p-035.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-20/p-036.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-20/p-037.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-20/p-038.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-20/p-039.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-20/p-040.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-20/p-041.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-20/p-042.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-20/p-043.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-20/p-044.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-20/p-045.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-20/p-046.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-20/p-047.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-20/p-048.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-20/p-049.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-20/p-050.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-20/p-051.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-20/p-052.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-20/p-053.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-20/p-054.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-20/p-055.png",
+    "w": 1323,
+    "h": 1871
+   }
+  ]
+ },
+ "paper-21": {
+  "pdf": "papers_pdfs/21/Distinguishing Internal Splice Choice from RNA End Usage in Developmental Transcript Switching.pdf",
+  "pdfSha256": "be9c5a191a2b0e33359a8eaa1097fcadeffe17ee7264d610b8a99f4c2cff45c7",
+  "dpi": 160,
+  "count": 16,
+  "pages": [
+   {
+    "file": "pages/paper-21/p-001.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-21/p-002.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-21/p-003.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-21/p-004.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-21/p-005.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-21/p-006.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-21/p-007.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-21/p-008.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-21/p-009.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-21/p-010.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-21/p-011.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-21/p-012.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-21/p-013.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-21/p-014.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-21/p-015.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-21/p-016.png",
+    "w": 1323,
+    "h": 1871
+   }
+  ]
+ },
+ "paper-22": {
+  "pdf": "papers_pdfs/22/The Upstream Dlk1 Splice Donor Preferentially Joins the Distal Acceptor Pair in Fetal Mouse Liver RNA.pdf",
+  "pdfSha256": "69745f7096d0165da8698ab53df3f797088f648d12d1499437d5323dcd155d24",
+  "dpi": 160,
+  "count": 22,
+  "pages": [
+   {
+    "file": "pages/paper-22/p-001.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-22/p-002.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-22/p-003.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-22/p-004.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-22/p-005.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-22/p-006.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-22/p-007.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-22/p-008.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-22/p-009.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-22/p-010.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-22/p-011.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-22/p-012.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-22/p-013.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-22/p-014.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-22/p-015.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-22/p-016.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-22/p-017.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-22/p-018.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-22/p-019.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-22/p-020.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-22/p-021.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-22/p-022.png",
+    "w": 1323,
+    "h": 1871
+   }
+  ]
+ },
+ "paper-23": {
+  "pdf": "papers_pdfs/23/Fn1 EDB Inclusion Falls after PRC2 Disruption and Recovers after EZH2 Reconstitution in Mouse Embryonic Stem Cells.pdf",
+  "pdfSha256": "e3936712ac71864d3ba0db49401230bd21b3d1377d14e6b99fd2abf4777d879f",
+  "dpi": 160,
+  "count": 42,
+  "pages": [
+   {
+    "file": "pages/paper-23/p-001.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-23/p-002.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-23/p-003.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-23/p-004.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-23/p-005.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-23/p-006.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-23/p-007.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-23/p-008.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-23/p-009.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-23/p-010.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-23/p-011.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-23/p-012.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-23/p-013.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-23/p-014.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-23/p-015.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-23/p-016.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-23/p-017.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-23/p-018.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-23/p-019.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-23/p-020.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-23/p-021.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-23/p-022.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-23/p-023.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-23/p-024.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-23/p-025.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-23/p-026.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-23/p-027.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-23/p-028.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-23/p-029.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-23/p-030.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-23/p-031.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-23/p-032.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-23/p-033.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-23/p-034.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-23/p-035.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-23/p-036.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-23/p-037.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-23/p-038.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-23/p-039.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-23/p-040.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-23/p-041.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-23/p-042.png",
+    "w": 1323,
+    "h": 1871
+   }
+  ]
+ },
+ "paper-24": {
+  "pdf": "papers_pdfs/24/Do CpG Measurements Improve Developmental Exon-Inclusion Predictions beyond Earlier RNA.pdf",
+  "pdfSha256": "f5fc93b80f2d476f2a233509d6c218b662799a5d2e3f2edd97827aa09b069d5c",
+  "dpi": 160,
+  "count": 15,
+  "pages": [
+   {
+    "file": "pages/paper-24/p-001.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-24/p-002.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-24/p-003.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-24/p-004.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-24/p-005.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-24/p-006.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-24/p-007.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-24/p-008.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-24/p-009.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-24/p-010.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-24/p-011.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-24/p-012.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-24/p-013.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-24/p-014.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-24/p-015.png",
+    "w": 1323,
+    "h": 1871
+   }
+  ]
  }
 }

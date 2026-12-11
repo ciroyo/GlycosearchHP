@@ -1,5 +1,5 @@
 {
- "_about": "Entries added on 2026-11-25 from PDFs supplied by the site owner (originals: Brain raw/inbox/website-feedback-2026-11-25, copies in site/additions/). Title, authors and abstract are verbatim from the PDF (ligatures and line-break hyphens repaired). Figures were cut from the PDF pages at 216 dpi; captions are the first sentence of each printed legend.",
+ "_about": "Entries added on 2026-11-25 from PDFs supplied by the site owner (originals: Brain raw/inbox/website-feedback-2026-11-25, copies in site/additions/). Title, authors and abstract are verbatim from the PDF (ligatures and line-break hyphens repaired). Figures were cut from the PDF pages at 216 dpi; captions are the first sentence of each printed legend. Entries paper-20 to paper-24 were added 2026-12-11 from the PDFs downloaded from the site owner's SSRN author page (originals: Brain raw/quellen/website-ssrn-papers-2026-12-11); same rules. Repaired there: missing spaces after RNA/DNA and one line-break hyphen (single-CpG) in the extracted text.",
  "papers": [
   {
    "id": "paper-15",
@@ -312,6 +312,341 @@
      "row": "Preprint on SSRN",
      "url": "https://www.ssrn.com/abstract=7688762",
      "aria": "Open the SSRN preprint: Transfer of microprotein sequence scores"
+    }
+   ]
+  },
+  {
+   "id": "paper-20",
+   "legacyNumber": 20,
+   "title": "Transcript-end annotation can reverse the inferred ranking of two splice acceptors at mouse Dlk1",
+   "authors": "Robin Gounder, Samuel Schmidt",
+   "authorsShort": "Gounder, R. & Schmidt, S.",
+   "shortTitle": "Transcript-end annotation and Dlk1 splice acceptors",
+   "abstract": "Alternative splicing allows a gene to produce RNAs that differ by a few nucleotides. Their relative abundance is often inferred by matching short reads to reference transcripts. When that catalog assigns different ends to two splice forms, reads far from the splice site can influence which form appears more abundant. Here we show that transcript-end annotation can reverse the inferred ranking of two forms of mouse Dlk1 that use splice acceptors six nucleotides apart. In all 110 prenatal specimens with sufficient junction coverage, reads spanning the splice favored C2 over C, whereas estimates based on GENCODE M21 favored C. The median C2 share was 85.7% by junction counts and 9.0% by transcript estimates. Long reads from embryonic liver showed that both forms can share the same end. In a reconstruction containing 77.8% C2, M21 yielded an estimate of 27.3%. Allowing the observed combinations of splice sites and transcript ends recovered 77.7%. Across eight fetal forebrain and liver libraries, adding six published embryonic liver transcript models to GENCODE M39 reduced mean absolute disagreement with held-out junction counts from 70.3 to 2.4 percentage points. At Dlk1, accurate estimation of a local splice choice depends on which distant transcript ends the reference permits.",
+   "abstractSource": "pdf",
+   "categories": [
+    "preprint",
+    "datascience"
+   ],
+   "statusNote": "Preprint on SSRN; manuscript dated 5 December 2026. Computational analysis of public sequencing data; data and code are in the linked repository.",
+   "pdf": "papers_pdfs/20/Transcript-End Annotation Can Reverse the Inferred Ranking of Two Splice Acceptors at Mouse Dlk1.pdf",
+   "figures": [
+    {
+     "file": "papers/paper-20/fig1.png",
+     "caption": "Figure 1: Dlk1 splice choice, transcript ends and developmental CpG protection.",
+     "page": 3
+    },
+    {
+     "file": "papers/paper-20/fig2.png",
+     "caption": "Figure 2: Acceptor usage under alternative transcript-end models.",
+     "page": 5
+    },
+    {
+     "file": "papers/paper-20/fig3.png",
+     "caption": "Figure 3: Physical evidence for junction and end combinations at Dlk1.",
+     "page": 6
+    },
+    {
+     "file": "papers/paper-20/fig4.png",
+     "caption": "Figure 4: Transfer of fetal terminal profiles and developmental redistribution of distal Dlk1 RNA.",
+     "page": 8
+    },
+    {
+     "file": "papers/paper-20/fig5.png",
+     "caption": "Figure 5: Direct linkage of Dlk1 splice choice and neural RNA ends.",
+     "page": 11
+    },
+    {
+     "file": "papers/paper-20/fig6.png",
+     "caption": "Figure 6: Splice choice and terminal sequence in adrenal long reads.",
+     "page": 12
+    },
+    {
+     "file": "papers/paper-20/fig7.png",
+     "caption": "Figure 7: Local and upstream-normalized DLK1 junction usage in adult human glands.",
+     "page": 13
+    },
+    {
+     "file": "papers/paper-20/fig8.png",
+     "caption": "Figure 8: Experimental and predicted geometry near the human DLK1 splice junction.",
+     "page": 14
+    }
+   ],
+   "thumb": 0,
+   "links": [
+    {
+     "type": "code",
+     "label": "GitHub",
+     "row": "Data and analysis code (GitHub)",
+     "url": "https://github.com/Kohze/dlk1-transcript-ends",
+     "aria": "Open dlk1-transcript-ends on GitHub"
+    },
+    {
+     "type": "ssrn",
+     "label": "SSRN",
+     "row": "Preprint on SSRN",
+     "url": "https://www.ssrn.com/abstract=7796899",
+     "aria": "Open the SSRN preprint: Transcript-end annotation and Dlk1 splice acceptors"
+    }
+   ]
+  },
+  {
+   "id": "paper-21",
+   "legacyNumber": 21,
+   "title": "Distinguishing internal splice choice from RNA end usage in developmental transcript switching",
+   "authors": "Robin Gounder, Samuel Schmidt",
+   "authorsShort": "Gounder, R. & Schmidt, S.",
+   "shortTitle": "Splice choice and RNA end usage in transcript switching",
+   "abstract": "When transcript models differ at both an internal exon and their RNA ends, a change in relative abundance leaves the underlying splice choice ambiguous. Among 137 exact event and transcript-pair configurations from a developmental screen, 17 combined an internal splice difference with nested last-exon ends at least 500 nt apart. Six had both splice routes at both aligned ends in pooled ENCODE reads. At G3bp2, the inclusion odds ratio for the 99-nt cassette at the distal versus proximal end changed from 0.50 across pooled reads to 0.91 after stratification by file. An independent whole-brain survey recovered all four combinations within 21 of 48 mice using the original end windows and seven using narrower cleavage-cluster intervals. Bypass of a second, 119-nt exon changes the predicted coding sequence. Hippocampal cDNA reads exactly matched the complete coding sequences for 382- and 349-amino-acid forms. In human frontal cortex, 17 of 115 long-read libraries supported a bypass model, and 77 of 188 eligible GTEx BA9 donors had at least two direct bypass reads in an independent short-read analysis. A search of public mass spectra recovered the retained-sequence comparator but yielded no accepted match for the human bypass peptide. The data establish recurrent splice configurations, with end assignments sensitive to the cleavage interval and translation of the shortened products unresolved.",
+   "abstractSource": "pdf",
+   "categories": [
+    "preprint",
+    "datascience"
+   ],
+   "statusNote": "Preprint on SSRN; manuscript dated 10 December 2026. Computational analysis of public sequencing data; data and code are in the linked repository.",
+   "pdf": "papers_pdfs/21/Distinguishing Internal Splice Choice from RNA End Usage in Developmental Transcript Switching.pdf",
+   "figures": [
+    {
+     "file": "papers/paper-21/fig1.png",
+     "caption": "Figure 1: Splice routes, sample mixture and coding sequence at G3bp2.",
+     "page": 3
+    },
+    {
+     "file": "papers/paper-21/fig2.png",
+     "caption": "Figure 2: Coding sequence and end position on individual G3bp2 RNAs.",
+     "page": 4
+    },
+    {
+     "file": "papers/paper-21/fig3.png",
+     "caption": "Figure 3: Aligned ends of 5,763 qualifying G3bp2 reads across 12 ENCODE files.",
+     "page": 6
+    },
+    {
+     "file": "papers/paper-21/fig4.png",
+     "caption": "Figure 4: Cortical G3bp2 inclusion and sampling.",
+     "page": 7
+    },
+    {
+     "file": "papers/paper-21/fig5.png",
+     "caption": "Figure 5: Cross-species coding consequences and independent RNA evidence.",
+     "page": 9
+    },
+    {
+     "file": "papers/paper-21/fig6.png",
+     "caption": "Figure 6: Configurations recovered in individual mouse brains and human donors.",
+     "page": 11
+    }
+   ],
+   "thumb": 0,
+   "links": [
+    {
+     "type": "code",
+     "label": "GitHub",
+     "row": "Data and analysis code (GitHub)",
+     "url": "https://github.com/Kohze/developmental-terminal-exon-dtu",
+     "aria": "Open developmental-terminal-exon-dtu on GitHub"
+    },
+    {
+     "type": "ssrn",
+     "label": "SSRN",
+     "row": "Preprint on SSRN",
+     "url": "https://www.ssrn.com/abstract=7808822",
+     "aria": "Open the SSRN preprint: Splice choice and RNA end usage in transcript switching"
+    }
+   ]
+  },
+  {
+   "id": "paper-22",
+   "legacyNumber": 22,
+   "title": "The upstream Dlk1 splice donor preferentially joins the distal acceptor pair in fetal mouse liver RNA",
+   "authors": "Robin Gounder, Samuel Schmidt",
+   "authorsShort": "Gounder, R. & Schmidt, S.",
+   "shortTitle": "Dlk1 splice donor and acceptor pairing",
+   "abstract": "A splice donor and acceptor can appear to pair preferentially in tissue RNA when different cell types use different splice sites. We asked whether donor and acceptor choice remain associated within individual cells of the developing mouse liver. At Dlk1, two donors can each join four acceptors arranged in two pairs. In all 48 fetal liver libraries with sufficient coverage across three collections, the upstream donor joined the distal pair more frequently than the downstream donor did. Median differences ranged from 17.5 to 28.4 percentage points across collections. The association was also evident within cells isolated by two sorting gates in the same study. The odds ratio was 3.81 in 65 informative DLK-positive cells and 3.07 in 45 informative EpCAM-positive cells. Across all 110 cells, the common within-cell odds ratio was 3.47 (95% confidence interval 1.98–6.51). Among 77 cells informative about the choice between the two distal acceptors, which lie six nucleotides apart, the corresponding estimate was 1.33 (0.73–2.56) for use of the last acceptor. An independent liver series showed the distal-pair preference from E12.5 through E17.5, with nearly equal distal-pair usage by the two donors in its single E18.5 library. In two E15.5 liver preparations, ribosome footprints spanned the junction from each donor to the last acceptor (C2 and D2). Donor identity thus predicts distal-pair usage in mature Dlk1 RNA within fetal liver cells. The contributions of splice-site recognition and RNA survival remain unresolved.",
+   "abstractSource": "pdf",
+   "categories": [
+    "preprint",
+    "datascience"
+   ],
+   "statusNote": "Preprint on SSRN; manuscript dated 5 December 2026. Computational analysis of public sequencing data; data and code are in the linked repository.",
+   "pdf": "papers_pdfs/22/The Upstream Dlk1 Splice Donor Preferentially Joins the Distal Acceptor Pair in Fetal Mouse Liver RNA.pdf",
+   "figures": [
+    {
+     "file": "papers/paper-22/fig1.png",
+     "caption": "Figure 1: Two scales of acceptor choice at mouse Dlk1.",
+     "page": 3
+    },
+    {
+     "file": "papers/paper-22/fig2.png",
+     "caption": "Figure 2: Donor-associated acceptor usage in fetal liver.",
+     "page": 4
+    },
+    {
+     "file": "papers/paper-22/fig3.png",
+     "caption": "Figure 3: Coverage selection changes the expected difference between donors.",
+     "page": 5
+    },
+    {
+     "file": "papers/paper-22/fig4.png",
+     "caption": "Figure 4: External developmental series from E12.5 to E18.5.",
+     "page": 6
+    },
+    {
+     "file": "papers/paper-22/fig5.png",
+     "caption": "Figure 5: Donor association among geometrically comparable junction sets.",
+     "page": 9
+    },
+    {
+     "file": "papers/paper-22/fig6.png",
+     "caption": "Figure 6: Donor-specific use of the last acceptor across fetal liver development.",
+     "page": 11
+    }
+   ],
+   "thumb": 0,
+   "links": [
+    {
+     "type": "code",
+     "label": "GitHub",
+     "row": "Data and analysis code (GitHub)",
+     "url": "https://github.com/Kohze/dlk1-donor-acceptor",
+     "aria": "Open dlk1-donor-acceptor on GitHub"
+    },
+    {
+     "type": "ssrn",
+     "label": "SSRN",
+     "row": "Preprint on SSRN",
+     "url": "https://www.ssrn.com/abstract=7796866",
+     "aria": "Open the SSRN preprint: Dlk1 splice donor and acceptor pairing"
+    }
+   ]
+  },
+  {
+   "id": "paper-23",
+   "legacyNumber": 23,
+   "title": "Fn1 EDB inclusion falls after PRC2 disruption and recovers after EZH2 reconstitution in mouse embryonic stem cells",
+   "authors": "Robin Gounder, Samuel Schmidt",
+   "authorsShort": "Gounder, R. & Schmidt, S.",
+   "shortTitle": "Fn1 EDB inclusion after PRC2 disruption",
+   "abstract": "How does disruption of Polycomb repressive complex 2 (PRC2) change inclusion of the fibronectin extra domain B (EDB) exon? We screened 1,254 adequately covered cassette exons in mouse embryonic stem cells after Ezh1/Ezh2 double knockout and EZH2 reconstitution. In aligned junction counts, Fn1 EDB inclusion fell by 24–25 percentage points across its two splice boundaries, whereas Enah exon 11a inclusion rose by 19–22 points. After EZH2 addback, all four boundary means were within two points of wild type. In overlapping splits of the same nine libraries, EDB met the held-out criteria in 24 of 27 comparisons and exon 11a in 9 of the 24 comparisons in which it was selected. Direct counts of canonical junctions showed that EDB inclusion fell 14.9 points more than extra domain A (EDA) inclusion after double knockout. In an independent SUZ12-depletion experiment, the corresponding difference was 45.6 points. EDB inclusion fell from 59.2% to 14.9% during depletion and rose to 26.3% at 4.5 hours after washout. Enah exon 11a inclusion also varied with genotype and culture conditions. These experiments establish a reproducible EDB response to PRC2 disruption in mouse embryonic stem cells. The molecular link to exon recognition remains unresolved.",
+   "abstractSource": "pdf",
+   "categories": [
+    "preprint",
+    "datascience"
+   ],
+   "statusNote": "Preprint on SSRN; manuscript dated 5 December 2026. Computational analysis of public sequencing data; data and code are in the linked repository.",
+   "pdf": "papers_pdfs/23/Fn1 EDB Inclusion Falls after PRC2 Disruption and Recovers after EZH2 Reconstitution in Mouse Embryonic Stem Cells.pdf",
+   "figures": [
+    {
+     "file": "papers/paper-23/fig1.png",
+     "caption": "Figure 1: Fn1 EDB and EDA inclusion after two independent PRC2 perturbations.",
+     "page": 2
+    },
+    {
+     "file": "papers/paper-23/fig2.png",
+     "caption": "Figure 2: Opposing exon responses in the expanded cassette screen.",
+     "page": 6
+    },
+    {
+     "file": "papers/paper-23/fig3.png",
+     "caption": "Figure 3: Tests of local chromatin and regulator-dependent splicing.",
+     "page": 7
+    },
+    {
+     "file": "papers/paper-23/fig4.png",
+     "caption": "Figure 4: Robustness of exon recovery and divergence under PRC2 subunit loss.",
+     "page": 9
+    },
+    {
+     "file": "papers/paper-23/fig5.png",
+     "caption": "Figure 5: Transfer of regulator-based exon predictions between PRC2 perturbation series.",
+     "page": 11
+    },
+    {
+     "file": "papers/paper-23/fig6.png",
+     "caption": "Figure 6: RBFOX2 depletion sensitivity and transfer to PRC2 loss.",
+     "page": 13
+    }
+   ],
+   "thumb": 0,
+   "links": [
+    {
+     "type": "code",
+     "label": "GitHub",
+     "row": "Data and analysis code (GitHub)",
+     "url": "https://github.com/Kohze/fn1-edb-prc2",
+     "aria": "Open fn1-edb-prc2 on GitHub"
+    },
+    {
+     "type": "ssrn",
+     "label": "SSRN",
+     "row": "Preprint on SSRN",
+     "url": "https://www.ssrn.com/abstract=7796900",
+     "aria": "Open the SSRN preprint: Fn1 EDB inclusion after PRC2 disruption"
+    }
+   ]
+  },
+  {
+   "id": "paper-24",
+   "legacyNumber": 24,
+   "title": "Do CpG measurements improve developmental exon-inclusion predictions beyond earlier RNA?",
+   "authors": "Robin Gounder, Samuel Schmidt",
+   "authorsShort": "Gounder, R. & Schmidt, S.",
+   "shortTitle": "CpG measurements and exon-inclusion prediction",
+   "abstract": "Can a change in DNA methylation predict which of two developing tissues changes more in cassette-exon inclusion? In 654 contrasts from 97 genes, earlier RNA gave a mean absolute error of 7.260 percentage points in a second fetal RNA series. Adding target-interval methylation gave 7.322. Training on adjacent changes that reused a specimen favored reversal. With four middle-age specimens per organ in an independent atlas, using different specimens reduced subsequent error from 2.865 to 2.017 points across 1,771 genes. Predicting equal changes gave 1.842. We then selected CpGs and exons using only E11.5–E12.5 data. In 223 later contrasts from 105 genes, only two selected sites lay within 1 kb of the cassette. Adding earlier CpG to fitted RNA reduced error by 0.170 points, of which 0.163 came from reweighting RNA. Carrying earlier RNA forward at full strength gave the lowest error, 6.297. In an independent mouse lens series, the frozen CpG estimates gave 10.859 points of error across 38 genes, versus 4.328 for equal changes. Specimen reuse altered temporal calibration across projects. The single-CpG rules tested here gave little improvement over the RNA and equal-change benchmarks.",
+   "abstractSource": "pdf",
+   "categories": [
+    "preprint",
+    "datascience"
+   ],
+   "statusNote": "Preprint on SSRN; manuscript dated 10 December 2026. Computational analysis of public sequencing data; data and code are in the linked repository.",
+   "pdf": "papers_pdfs/24/Do CpG Measurements Improve Developmental Exon-Inclusion Predictions beyond Earlier RNA.pdf",
+   "figures": [
+    {
+     "file": "papers/paper-24/fig1.png",
+     "caption": "Figure 1: The developmental tissue-contrast benchmark.",
+     "page": 3
+    },
+    {
+     "file": "papers/paper-24/fig2.png",
+     "caption": "Figure 2: Specimen assignment and RNA-only prediction.",
+     "page": 4
+    },
+    {
+     "file": "papers/paper-24/fig3.png",
+     "caption": "Figure 3: Which accuracy gains transfer across developmental ages?",
+     "page": 6
+    },
+    {
+     "file": "papers/paper-24/fig4.png",
+     "caption": "Figure 4: Frozen ENCODE predictions scored against CD-1 atlas RNA.",
+     "page": 7
+    },
+    {
+     "file": "papers/paper-24/fig5.png",
+     "caption": "Figure 5: Two calendar-separated tests of developmental prediction.",
+     "page": 9
+    },
+    {
+     "file": "papers/paper-24/fig6.png",
+     "caption": "Figure 6: Transfer from fetal calibration to independent lens DNA and RNA.",
+     "page": 10
+    }
+   ],
+   "thumb": 0,
+   "links": [
+    {
+     "type": "code",
+     "label": "GitHub",
+     "row": "Data and analysis code (GitHub)",
+     "url": "https://github.com/Kohze/developmental-cpg-exon-prediction",
+     "aria": "Open developmental-cpg-exon-prediction on GitHub"
+    },
+    {
+     "type": "ssrn",
+     "label": "SSRN",
+     "row": "Preprint on SSRN",
+     "url": "https://www.ssrn.com/abstract=7808821",
+     "aria": "Open the SSRN preprint: CpG measurements and exon-inclusion prediction"
     }
    ]
   }
