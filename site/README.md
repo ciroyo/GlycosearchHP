@@ -38,6 +38,7 @@ Owner request. The 20 joint preprints of Robin Gounder and Samuel Schmidt on Zen
 - `dist/publications.bib`: 39 publications and the patent, written by `build.mjs`. Reference data of papers 1 to 19 in
   `content/references.json` (Crossref), of the Zenodo preprints in `additions.json` and `bibliography.json`. A new paper
   that is not on Zenodo needs an entry in `references.json`, otherwise the build stops. Keys do not change when papers are added.
+- Title of `paper-07` corrected ("efficiency") through `title` in `content/site.json`; the extract of the old site is unchanged.
 - About: Google Scholar after ResearchGate. CV regenerated: 37 works, mathematics as its own heading.
 
 ## Five more SSRN preprints (11 Dec 2026)
