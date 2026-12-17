@@ -131,7 +131,8 @@ function model(kind, it) {
   const b = biblio[it.id] || {};
   return {
     id: it.id, kind, n: it.legacyNumber, slug: over.slug, url: base + over.slug + "/", root: it.root || LEGACY,
-    title: it.title, shortTitle: short, authors: it.authors, authorsShort: it.authorsShort,
+    title: over.title || it.title, shortTitle: short, // over.title: corrected spelling; the extract of the old site stays as it was
+    authors: it.authors, authorsShort: it.authorsShort,
     abstract: it.abstract.replace(/\u00ad/g, ""), categories: cats, abstractSource: it.abstractSource || "site",
     roles: kind === "paper" ? pick(C.labels.role) : [], types: kind === "paper" ? pick(C.labels.type) : [],
     topics: pick(kind === "paper" ? C.labels.topic : C.labels.project),

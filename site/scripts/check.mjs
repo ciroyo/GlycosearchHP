@@ -26,6 +26,8 @@ const DIST = path.join(SITE, "dist"), ADD = path.join(SITE, "additions");
 const arg = (n) => { const i = process.argv.indexOf("--" + n); return i > -1 ? process.argv[i + 1] : null; };
 const rj = (rel) => JSON.parse(fs.readFileSync(path.join(SITE, rel), "utf8"));
 const legacy = rj("content/legacy-extract.json"), C = rj("content/site.json"), additions = rj("content/additions.json"), G = rj("content/glycans.json"), notes = rj("content/link-notes.json");
+// owner order of 2026-12-17: the misspelling "effiency" in the old title of paper-07 is corrected on the site (the extract of the old site is unchanged)
+{ const p = legacy.papers.find((x) => x.id === "paper-07"); p.title = p.title.replace("effiency", "efficiency"); }
 const inv = arg("inventory") ? JSON.parse(fs.readFileSync(arg("inventory"), "utf8")) : null;
 const manifest = arg("manifest") ? JSON.parse(fs.readFileSync(arg("manifest"), "utf8")) : null;
 // the 20 Zenodo preprints (2026-12-17) have their own manifest in the repository (file name, record, sha256 of the download)
@@ -605,6 +607,8 @@ section("Round 2: home video, footer, brand, patent, chapter, CV, profile, filte
   }
   const n = ["journal", "chapter", "preprints", "datascience", "mathematics"].reduce((a, k) => a + cv.publications[k].items.length, 0);
   ok(n === 37 && new Set(["journal", "chapter", "preprints", "datascience", "mathematics"].flatMap((k) => cv.publications[k].items.map((e) => e.id))).size === 37, "CV lists 37 works once each (of the website entries, minus the Synfacts highlight, cited under its paper, and the abstract without bibliographic data)");
+  ok(/^Researcher in Biochemistry and Molecular Biology, and Co-Founder/.test(cv.profile) && src.includes("Researcher in Biochemistry and Molecular Biology") && docx.includes("Researcher in Biochemistry and Molecular Biology") && !/Biochemist\b/.test(src + docx), "CV profile uses the same job title as the website");
+  ok(htmlFiles.every((f) => !read(f).includes("effiency")) && !read("assets/site/index.json").includes("effiency"), "corrected title of paper-07 everywhere");
   ok(about.includes('href="/assets/CV.pdf"') && learn.includes('href="/assets/CV.pdf"'), "CV button and downloads list point to the updated file");
 }
 { // Thr/Ser on the general core button, everywhere the widget is used
