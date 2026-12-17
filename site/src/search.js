@@ -16,6 +16,7 @@ const INTENTS = [
   { type: "gsoc", words: ["gsoc"], phrases: ["summer of code", "google summer"], label: "Google Summer of Code page" },
   { type: "preprint", words: ["biorxiv"], label: "bioRxiv preprint" },
   { type: "ssrn", words: ["ssrn"], label: "SSRN preprint" },
+  { type: "zenodo", words: ["zenodo"], label: "Zenodo record" },
   { type: "patent", words: ["espacenet"], label: "Espacenet record" },
 ];
 

@@ -1,0 +1,371 @@
+{
+ "_about": "Reference data of publications.bib for the publications before Zenodo. Authors, volume, issue and pages from the Crossref record of each DOI (2026-12-17); titles as on this site; years as in bibliography.json. The Zenodo preprints are written from additions.json and bibliography.json.",
+ "paper-01": {
+  "title": "Readily Accessible Bicyclononynes for Bioorthogonal Labeling and Three-Dimensional Imaging of Living Cells",
+  "authors": [
+   "Dommerholt, Jan",
+   "Schmidt, Samuel",
+   "Temming, Rinske",
+   "Hendriks, Linda J. A.",
+   "Rutjes, Floris P. J. T.",
+   "van Hest, Jan C. M.",
+   "Lefeber, Dirk J.",
+   "Friedl, Peter",
+   "van Delft, Floris L."
+  ],
+  "year": 2010,
+  "doi": "10.1002/anie.201003761",
+  "type": "article",
+  "journal": "Angewandte Chemie International Edition",
+  "volume": "49",
+  "number": "49",
+  "pages": "9422--9425"
+ },
+ "paper-02": {
+  "title": "Interstitial cell migration: integrin-dependent and alternative adhesion mechanisms",
+  "authors": [
+   "Schmidt, Samuel",
+   "Friedl, Peter"
+  ],
+  "year": 2010,
+  "doi": "10.1007/s00441-009-0892-9",
+  "type": "article",
+  "journal": "Cell and Tissue Research",
+  "volume": "339",
+  "number": "1",
+  "pages": "83--92"
+ },
+ "paper-03": {
+  "title": "Intellectual disability and bleeding diathesis due to deficient CMP–sialic acid transport",
+  "authors": [
+   "Mohamed, Miski",
+   "Ashikov, Angel",
+   "Guillard, Mailys",
+   "Robben, Joris H.",
+   "Schmidt, Samuel",
+   "van den Heuvel, B.",
+   "de Brouwer, Arjan P.M.",
+   "Gerardy-Schahn, Rita",
+   "Deen, Peter M.T.",
+   "Wevers, Ron A.",
+   "Lefeber, Dirk J.",
+   "Morava, Eva"
+  ],
+  "year": 2013,
+  "doi": "10.1212/WNL.0b013e3182a08f53",
+  "type": "article",
+  "journal": "Neurology",
+  "volume": "81",
+  "number": "7",
+  "pages": "681--687"
+ },
+ "paper-04": {
+  "title": "Identification of Short Hydrophobic Cell-Penetrating Peptides for Cytosolic Peptide Delivery by Rational Design",
+  "authors": [
+   "Schmidt, Samuel",
+   "Adjobo-Hermans, Merel J. W.",
+   "Kohze, Robin",
+   "Enderle, Thilo",
+   "Brock, Roland",
+   "Milletti, Francesca"
+  ],
+  "year": 2017,
+  "doi": "10.1021/acs.bioconjchem.6b00535",
+  "type": "article",
+  "journal": "Bioconjugate Chemistry",
+  "volume": "28",
+  "number": "2",
+  "pages": "382--389"
+ },
+ "paper-05": {
+  "title": "Detecting Cytosolic Peptide Delivery with the GFP Complementation Assay in the Low Micromolar Range",
+  "authors": [
+   "Schmidt, Samuel",
+   "Adjobo-Hermans, Merel J. W.",
+   "Wallbrecher, Rike",
+   "Verdurmen, Wouter P. R.",
+   "Bovée-Geurts, Petra H. M.",
+   "van Oostrum, Jenny",
+   "Milletti, Francesca",
+   "Enderle, Thilo",
+   "Brock, Roland"
+  ],
+  "year": 2015,
+  "doi": "10.1002/anie.201505913",
+  "type": "article",
+  "journal": "Angewandte Chemie International Edition",
+  "volume": "54",
+  "number": "50",
+  "pages": "15105--15108"
+ },
+ "paper-06": {
+  "title": "Methods to Study the Role of the Glycocalyx in the Uptake of Cell-Penetrating Peptides",
+  "authors": [
+   "Schmidt, Samuel",
+   "Wallbrecher, Rike",
+   "van Kuppevelt, Toin H.",
+   "Brock, Roland"
+  ],
+  "year": 2015,
+  "doi": "10.1007/978-1-4939-2806-4_8",
+  "type": "incollection",
+  "booktitle": "Cell-Penetrating Peptides: Methods and Protocols",
+  "editors": [
+   "Langel, Ülo"
+  ],
+  "edition": "2nd",
+  "series": "Methods in Molecular Biology",
+  "volume": "1324",
+  "pages": "123--131",
+  "publisher": "Springer",
+  "address": "New York"
+ },
+ "paper-07": {
+  "title": "The stoichiometry of peptide-heparan sulfate binding as a determinant of uptake efficiency of cell-penetrating peptides",
+  "authors": [
+   "Wallbrecher, Rike",
+   "Verdurmen, Wouter P. R.",
+   "Schmidt, Samuel",
+   "Bovee-Geurts, Petra H.",
+   "Broecker, Felix",
+   "Reinhardt, Anika",
+   "van Kuppevelt, Toin H.",
+   "Seeberger, Peter H.",
+   "Brock, Roland"
+  ],
+  "year": 2013,
+  "doi": "10.1007/s00018-013-1517-8",
+  "type": "article",
+  "journal": "Cellular and Molecular Life Sciences",
+  "note": "Published online"
+ },
+ "paper-08": {
+  "title": "The Multifaceted Role of Glycosaminoglycans in the Cellular Uptake of Cell-Penetrating Peptides",
+  "type": "misc",
+  "authors": [
+   "Wallbrecher, R.",
+   "Schmidt, S.",
+   "Verdurmen, W. P. R.",
+   "Bovée-Geurts, P. H. M.",
+   "Broecker, F.",
+   "Reinhardt, A.",
+   "van Kuppevelt, T. H.",
+   "Eilander, J.",
+   "Fanghänel, S.",
+   "Bürck, J.",
+   "Wadhwani, P.",
+   "Seeberger, P. H.",
+   "Ulrich, A. S.",
+   "Brock, R."
+  ],
+  "note": "Two-page abstract; the document carries no journal, year or DOI"
+ },
+ "paper-09": {
+  "title": "Cell surface clustering of heparan sulfate proteoglycans by amphipathic cell-penetrating peptides does not contribute to uptake",
+  "authors": [
+   "Verdurmen, Wouter P.R.",
+   "Wallbrecher, Rike",
+   "Schmidt, Samuel",
+   "Eilander, Jos",
+   "Bovee-Geurts, Petra",
+   "Fanghänel, Susanne",
+   "Bürck, Jochen",
+   "Wadhwani, Parvesh",
+   "Ulrich, Anne S.",
+   "Brock, Roland"
+  ],
+  "year": 2013,
+  "doi": "10.1016/j.jconrel.2013.05.001",
+  "type": "article",
+  "journal": "Journal of Controlled Release",
+  "volume": "170",
+  "number": "1",
+  "pages": "83--91"
+ },
+ "paper-10": {
+  "title": "Glycosaminoglycans in the cellular uptake of drug delivery vectors – Bystanders or active players?",
+  "authors": [
+   "Favretto, Marco E.",
+   "Wallbrecher, Rike",
+   "Schmidt, Samuel",
+   "van de Putte, Romy",
+   "Brock, Roland"
+  ],
+  "year": 2014,
+  "doi": "10.1016/j.jconrel.2014.02.011",
+  "type": "article",
+  "journal": "Journal of Controlled Release",
+  "volume": "180",
+  "pages": "81--90"
+ },
+ "paper-11": {
+  "title": "Primary Ovarian Carcinomas and Abdominal Metastasis Contain 4,6-Disulfated Chondroitin Sulfate Rich Regions, Which Provide Adhesive Properties to Tumour Cells",
+  "authors": [
+   "Vallen, Myrtille J. E.",
+   "Schmidt, Samuel",
+   "Oosterhof, Arie",
+   "Bulten, Johan",
+   "Massuger, Leon F. A. G.",
+   "van Kuppevelt, Toin H."
+  ],
+  "year": 2014,
+  "doi": "10.1371/journal.pone.0111806",
+  "type": "article",
+  "journal": "PLoS ONE",
+  "volume": "9",
+  "number": "11",
+  "pages": "e111806"
+ },
+ "paper-12": {
+  "title": "Frapbot: An open-source application for FRAP data",
+  "authors": [
+   "Kohze, Robin",
+   "Dieteren, Cindy E.J.",
+   "Koopman, Werner J.H.",
+   "Brock, Roland",
+   "Schmidt, Samuel"
+  ],
+  "year": 2017,
+  "doi": "10.1002/cyto.a.23172",
+  "type": "article",
+  "journal": "Cytometry Part A",
+  "volume": "91",
+  "number": "8",
+  "pages": "810--814"
+ },
+ "paper-13": {
+  "title": "Lactam-Stapled Cell-Penetrating Peptides: Cell Uptake and Membrane Binding Properties",
+  "authors": [
+   "Klein, Marco J.",
+   "Schmidt, Samuel",
+   "Wadhwani, Parvesh",
+   "Bürck, Jochen",
+   "Reichert, Johannes",
+   "Afonin, Sergii",
+   "Berditsch, Marina",
+   "Schober, Tim",
+   "Brock, Roland",
+   "Kansy, Manfred",
+   "Ulrich, Anne S."
+  ],
+  "year": 2017,
+  "doi": "10.1021/acs.jmedchem.7b00813",
+  "type": "article",
+  "journal": "Journal of Medicinal Chemistry",
+  "volume": "60",
+  "number": "19",
+  "pages": "8071--8082"
+ },
+ "paper-14": {
+  "title": "Bicyclononynes: New Ring-Strained Alkynes for Bioorthogonal Labeling",
+  "authors": [
+   "van Delft, F.",
+   "Dommerholt, J.",
+   "Schmidt, S.",
+   "Temming, R.",
+   "Hendriks, L.",
+   "Rutjes, F.",
+   "van Hest, J.",
+   "Lefeber, D.",
+   "Friedl, P."
+  ],
+  "year": 2011,
+  "doi": "10.1055/s-0030-1259250",
+  "type": "article",
+  "journal": "Synfacts",
+  "volume": "2011",
+  "number": "2",
+  "pages": "0157"
+ },
+ "paper-15": {
+  "title": "Glycocalyx-mediated Cell Adhesion and Migration",
+  "authors": [
+   "Schmidt, Samuel",
+   "Weigelin, Bettina",
+   "te Riet, Joost",
+   "te Boekhorst, Veronika",
+   "te Lindert, Mariska",
+   "Wijers-Rouw, Mietske",
+   "Lelli, Barbara",
+   "Rognoni, Lorenz",
+   "Krause-Vortmeyer, Marina",
+   "Messent, Anthea",
+   "Bracci, Luisa",
+   "Gottschalk, Kay-Eberhard",
+   "Kissler, Stephan",
+   "Humphries, Martin J.",
+   "Lefeber, Dirk J.",
+   "Fransen, Jack",
+   "Friedl, Peter"
+  ],
+  "year": 2020,
+  "doi": "10.1101/2020.06.12.149096",
+  "type": "misc",
+  "howpublished": "bioRxiv preprint"
+ },
+ "paper-16": {
+  "title": "The surface stress of biomedical silicones is a stimulant of cellular response",
+  "authors": [
+   "Cheng, Zhu",
+   "Shurer, Carolyn R.",
+   "Schmidt, Samuel",
+   "Gupta, Vivek K.",
+   "Chuang, Grace",
+   "Su, Jin",
+   "Watkins, Amanda R.",
+   "Shetty, Abhishek",
+   "Spector, Jason A.",
+   "Hui, Chung-Yuen",
+   "Reesink, Heidi L.",
+   "Paszek, Matthew J."
+  ],
+  "year": 2020,
+  "doi": "10.1126/sciadv.aay0076",
+  "type": "article",
+  "journal": "Science Advances",
+  "volume": "6",
+  "number": "15",
+  "pages": "eaay0076"
+ },
+ "paper-17": {
+  "title": "Recombinant manufacturing of multispecies biolubricants",
+  "authors": [
+   "Colville, Marshall J.",
+   "Huang, Ling-Ting",
+   "Schmidt, Samuel",
+   "Chen, Kevin",
+   "Vishwanath, Karan",
+   "Su, Jin",
+   "Williams, Rebecca M.",
+   "Bonassar, Lawrence J.",
+   "Reesink, Heidi L.",
+   "Paszek, Matthew J."
+  ],
+  "year": 2024,
+  "doi": "10.1101/2024.05.05.592580",
+  "type": "misc",
+  "howpublished": "bioRxiv preprint"
+ },
+ "paper-18": {
+  "title": "Guide Selection Transfers Depletion Effects across Noncanonical ORF Screens",
+  "authors": [
+   "Gounder, Robin",
+   "Schmidt, Samuel"
+  ],
+  "year": 2026,
+  "doi": "10.2139/ssrn.7686519",
+  "type": "misc",
+  "howpublished": "SSRN preprint"
+ },
+ "paper-19": {
+  "title": "Experimental Context Limits Transfer of Microprotein Sequence Scores",
+  "authors": [
+   "Gounder, Robin",
+   "Schmidt, Samuel"
+  ],
+  "year": 2026,
+  "doi": "10.2139/ssrn.7688762",
+  "type": "misc",
+  "howpublished": "SSRN preprint"
+ }
+}

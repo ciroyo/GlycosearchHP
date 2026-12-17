@@ -1,5 +1,5 @@
 {
- "_about": "Entries added on 2026-11-25 from PDFs supplied by the site owner (originals: Brain raw/inbox/website-feedback-2026-11-25, copies in site/additions/). Title, authors and abstract are verbatim from the PDF (ligatures and line-break hyphens repaired). Figures were cut from the PDF pages at 216 dpi; captions are the first sentence of each printed legend. Entries paper-20 to paper-24 were added 2026-12-11 from the PDFs downloaded from the site owner's SSRN author page (originals: Brain raw/quellen/website-ssrn-papers-2026-12-11); same rules. Repaired there: missing spaces after RNA/DNA and one line-break hyphen (single-CpG) in the extracted text.",
+ "_about": "Entries added on 2026-11-25 from PDFs supplied by the site owner (originals: Brain raw/inbox/website-feedback-2026-11-25, copies in site/additions/). Title, authors and abstract are verbatim from the PDF (ligatures and line-break hyphens repaired). Figures were cut from the PDF pages at 216 dpi; captions are the first sentence of each printed legend. Entries paper-20 to paper-39 (2026-12-17): the 20 joint preprints of Robin Gounder and Samuel Schmidt on Zenodo. PDFs as downloaded from the Zenodo records (md5 verified; list in check-data/zenodo-manifest-2026-12-17.json); abstracts from the records (same text as in the PDFs, without the AI-disclosure paragraph that follows there). paper-20 to paper-24 replace the earlier SSRN versions.",
  "papers": [
   {
    "id": "paper-15",
@@ -191,7 +191,8 @@
    "abstractSource": "pdf",
    "categories": [
     "preprint",
-    "datascience"
+    "datascience",
+    "biology"
    ],
    "statusNote": "Preprint on SSRN; manuscript dated 29 October 2026. Retrospective re-analysis of published CRISPR screens; no new experiments.",
    "pdf": "papers_pdfs/18/Guide Selection Transfers Depletion Effects across Noncanonical ORF Screens.pdf",
@@ -266,7 +267,8 @@
    "abstractSource": "pdf",
    "categories": [
     "preprint",
-    "datascience"
+    "datascience",
+    "biology"
    ],
    "statusNote": "Preprint on SSRN; manuscript dated 10 November 2026. Retrospective benchmark of published reporter measurements; no new experiments.",
    "pdf": "papers_pdfs/19/Experimental Context Limits Transfer of Microprotein Sequence Scores.pdf",
@@ -323,53 +325,54 @@
    "authorsShort": "Gounder, R. & Schmidt, S.",
    "shortTitle": "Transcript-end annotation and Dlk1 splice acceptors",
    "abstract": "Alternative splicing allows a gene to produce RNAs that differ by a few nucleotides. Their relative abundance is often inferred by matching short reads to reference transcripts. When that catalog assigns different ends to two splice forms, reads far from the splice site can influence which form appears more abundant. Here we show that transcript-end annotation can reverse the inferred ranking of two forms of mouse Dlk1 that use splice acceptors six nucleotides apart. In all 110 prenatal specimens with sufficient junction coverage, reads spanning the splice favored C2 over C, whereas estimates based on GENCODE M21 favored C. The median C2 share was 85.7% by junction counts and 9.0% by transcript estimates. Long reads from embryonic liver showed that both forms can share the same end. In a reconstruction containing 77.8% C2, M21 yielded an estimate of 27.3%. Allowing the observed combinations of splice sites and transcript ends recovered 77.7%. Across eight fetal forebrain and liver libraries, adding six published embryonic liver transcript models to GENCODE M39 reduced mean absolute disagreement with held-out junction counts from 70.3 to 2.4 percentage points. At Dlk1, accurate estimation of a local splice choice depends on which distant transcript ends the reference permits.",
-   "abstractSource": "pdf",
+   "abstractSource": "zenodo",
    "categories": [
     "preprint",
-    "datascience"
+    "datascience",
+    "biology"
    ],
-   "statusNote": "Preprint on SSRN; manuscript dated 5 December 2026. Computational analysis of public sequencing data; data and code are in the linked repository.",
+   "statusNote": "Preprint on Zenodo (v1, 12 December 2026, CC BY 4.0); not peer-reviewed. Data and analysis code in the linked GitHub repository; the Zenodo record also holds a supplement. The authors' statement on the use of AI tools is on the Zenodo record.",
    "pdf": "papers_pdfs/20/Transcript-End Annotation Can Reverse the Inferred Ranking of Two Splice Acceptors at Mouse Dlk1.pdf",
    "figures": [
     {
      "file": "papers/paper-20/fig1.png",
-     "caption": "Figure 1: Dlk1 splice choice, transcript ends and developmental CpG protection.",
+     "caption": "Figure 1. Dlk1 splice choice, transcript ends and developmental CpG protection.",
      "page": 3
     },
     {
      "file": "papers/paper-20/fig2.png",
-     "caption": "Figure 2: Acceptor usage under alternative transcript-end models.",
+     "caption": "Figure 2. Acceptor usage under alternative transcript-end models.",
      "page": 5
     },
     {
      "file": "papers/paper-20/fig3.png",
-     "caption": "Figure 3: Physical evidence for junction and end combinations at Dlk1.",
+     "caption": "Figure 3. Physical evidence for junction and end combinations at Dlk1.",
      "page": 6
     },
     {
      "file": "papers/paper-20/fig4.png",
-     "caption": "Figure 4: Transfer of fetal terminal profiles and developmental redistribution of distal Dlk1 RNA.",
+     "caption": "Figure 4. Transfer of fetal terminal profiles and developmental redistribution of distal Dlk1 RNA.",
      "page": 8
     },
     {
      "file": "papers/paper-20/fig5.png",
-     "caption": "Figure 5: Direct linkage of Dlk1 splice choice and neural RNA ends.",
+     "caption": "Figure 5. Direct linkage of Dlk1 splice choice and neural RNAends.",
      "page": 11
     },
     {
      "file": "papers/paper-20/fig6.png",
-     "caption": "Figure 6: Splice choice and terminal sequence in adrenal long reads.",
+     "caption": "Figure 6. Splice choice and terminal sequence in adrenal long reads.",
      "page": 12
     },
     {
      "file": "papers/paper-20/fig7.png",
-     "caption": "Figure 7: Local and upstream-normalized DLK1 junction usage in adult human glands.",
-     "page": 13
+     "caption": "Figure 7. Local and upstream-normalized DLK1 junction usage in adult human glands.",
+     "page": 14
     },
     {
      "file": "papers/paper-20/fig8.png",
-     "caption": "Figure 8: Experimental and predicted geometry near the human DLK1 splice junction.",
-     "page": 14
+     "caption": "Figure 8. Experimental and predicted geometry near the human DLK1 splice junction.",
+     "page": 15
     }
    ],
    "thumb": 0,
@@ -382,11 +385,11 @@
      "aria": "Open dlk1-transcript-ends on GitHub"
     },
     {
-     "type": "ssrn",
-     "label": "SSRN",
-     "row": "Preprint on SSRN",
-     "url": "https://www.ssrn.com/abstract=7796899",
-     "aria": "Open the SSRN preprint: Transcript-end annotation and Dlk1 splice acceptors"
+     "type": "zenodo",
+     "label": "Zenodo",
+     "row": "Preprint on Zenodo",
+     "url": "https://zenodo.org/records/25255517",
+     "aria": "Open the Zenodo record: Transcript-end annotation and Dlk1 splice acceptors"
     }
    ]
   },
@@ -397,13 +400,14 @@
    "authors": "Robin Gounder, Samuel Schmidt",
    "authorsShort": "Gounder, R. & Schmidt, S.",
    "shortTitle": "Splice choice and RNA end usage in transcript switching",
-   "abstract": "When transcript models differ at both an internal exon and their RNA ends, a change in relative abundance leaves the underlying splice choice ambiguous. Among 137 exact event and transcript-pair configurations from a developmental screen, 17 combined an internal splice difference with nested last-exon ends at least 500 nt apart. Six had both splice routes at both aligned ends in pooled ENCODE reads. At G3bp2, the inclusion odds ratio for the 99-nt cassette at the distal versus proximal end changed from 0.50 across pooled reads to 0.91 after stratification by file. An independent whole-brain survey recovered all four combinations within 21 of 48 mice using the original end windows and seven using narrower cleavage-cluster intervals. Bypass of a second, 119-nt exon changes the predicted coding sequence. Hippocampal cDNA reads exactly matched the complete coding sequences for 382- and 349-amino-acid forms. In human frontal cortex, 17 of 115 long-read libraries supported a bypass model, and 77 of 188 eligible GTEx BA9 donors had at least two direct bypass reads in an independent short-read analysis. A search of public mass spectra recovered the retained-sequence comparator but yielded no accepted match for the human bypass peptide. The data establish recurrent splice configurations, with end assignments sensitive to the cleavage interval and translation of the shortened products unresolved.",
-   "abstractSource": "pdf",
+   "abstract": "When transcript models differ at both an internal exon and their RNA ends, a change in relative abundance leaves the underlying splice choice ambiguous. Among 137 exact event and transcript-pair configurations from a developmental screen, 17 combined an internal splice difference with nested last-exon ends at least 500 nt apart. Six had both splice routes at both aligned ends in pooled ENCODE reads. At G3bp2, the inclusion odds ratio for the 99-nt cassette at the distal versus proximal end changed from 0.50 across pooled reads to 0.91 after stratification by file. An independent whole-brain survey recovered all four combinations within 21 of 48 mice using the original end windows and seven using narrower cleavage-cluster intervals. Twelve of the 14 animals that lost support had too few consensus records to recover all four combinations in the narrower intervals. Bypass of a second, 119-nt exon changes the predicted coding sequence. Hippocampal cDNA reads exactly matched the complete coding sequences for 382- and 349-amino-acid forms. In human frontal cortex, 17 of 115 long-read libraries supported a bypass model, and 77 of 188 eligible GTEx BA9 donors had at least two direct bypass reads in an independent short-read analysis. A search of public mass spectra recovered the retained-sequence comparator but yielded no accepted match for the human bypass peptide. The data establish recurrent splice configurations, with end assignments sensitive to the cleavage interval and translation of the shortened products unresolved.",
+   "abstractSource": "zenodo",
    "categories": [
     "preprint",
-    "datascience"
+    "datascience",
+    "biology"
    ],
-   "statusNote": "Preprint on SSRN; manuscript dated 10 December 2026. Computational analysis of public sequencing data; data and code are in the linked repository.",
+   "statusNote": "Preprint on Zenodo (v1, 13 December 2026, CC BY 4.0); not peer-reviewed. Data and analysis code in the linked GitHub repository. The authors' statement on the use of AI tools is on the Zenodo record.",
    "pdf": "papers_pdfs/21/Distinguishing Internal Splice Choice from RNA End Usage in Developmental Transcript Switching.pdf",
    "figures": [
     {
@@ -435,6 +439,11 @@
      "file": "papers/paper-21/fig6.png",
      "caption": "Figure 6: Configurations recovered in individual mouse brains and human donors.",
      "page": 11
+    },
+    {
+     "file": "papers/paper-21/fig7.png",
+     "caption": "Figure 7: Opportunity to observe both 99-nt cassette routes at both ends.",
+     "page": 12
     }
    ],
    "thumb": 0,
@@ -447,59 +456,80 @@
      "aria": "Open developmental-terminal-exon-dtu on GitHub"
     },
     {
-     "type": "ssrn",
-     "label": "SSRN",
-     "row": "Preprint on SSRN",
-     "url": "https://www.ssrn.com/abstract=7808822",
-     "aria": "Open the SSRN preprint: Splice choice and RNA end usage in transcript switching"
+     "type": "zenodo",
+     "label": "Zenodo",
+     "row": "Preprint on Zenodo",
+     "url": "https://zenodo.org/records/25255457",
+     "aria": "Open the Zenodo record: Splice choice and RNA end usage in transcript switching"
     }
    ]
   },
   {
    "id": "paper-22",
    "legacyNumber": 22,
-   "title": "The upstream Dlk1 splice donor preferentially joins the distal acceptor pair in fetal mouse liver RNA",
+   "title": "Donor choice predicts distal splice acceptor use within fetal liver cells and across mouse Dlk1 RNA datasets",
    "authors": "Robin Gounder, Samuel Schmidt",
    "authorsShort": "Gounder, R. & Schmidt, S.",
    "shortTitle": "Dlk1 splice donor and acceptor pairing",
-   "abstract": "A splice donor and acceptor can appear to pair preferentially in tissue RNA when different cell types use different splice sites. We asked whether donor and acceptor choice remain associated within individual cells of the developing mouse liver. At Dlk1, two donors can each join four acceptors arranged in two pairs. In all 48 fetal liver libraries with sufficient coverage across three collections, the upstream donor joined the distal pair more frequently than the downstream donor did. Median differences ranged from 17.5 to 28.4 percentage points across collections. The association was also evident within cells isolated by two sorting gates in the same study. The odds ratio was 3.81 in 65 informative DLK-positive cells and 3.07 in 45 informative EpCAM-positive cells. Across all 110 cells, the common within-cell odds ratio was 3.47 (95% confidence interval 1.98–6.51). Among 77 cells informative about the choice between the two distal acceptors, which lie six nucleotides apart, the corresponding estimate was 1.33 (0.73–2.56) for use of the last acceptor. An independent liver series showed the distal-pair preference from E12.5 through E17.5, with nearly equal distal-pair usage by the two donors in its single E18.5 library. In two E15.5 liver preparations, ribosome footprints spanned the junction from each donor to the last acceptor (C2 and D2). Donor identity thus predicts distal-pair usage in mature Dlk1 RNA within fetal liver cells. The contributions of splice-site recognition and RNA survival remain unresolved.",
-   "abstractSource": "pdf",
+   "abstract": "A preference for particular splice junctions in a tissue can arise when its constituent cells express different RNA products. We tested the association within individual fetal liver cells and then asked how much it changes overall junction composition. At mouse Dlk1, two donors can each join two pairs of acceptors. The upstream donor D used the distal pair more frequently than donor C in all 48 eligible fetal liver libraries. Across 110 informative cells from two sorting gates in one study, the conditional odds ratio was 3.47 (95% interval 1.98–6.51). For choice of the last site within that pair the estimate was 1.33 (0.73–2.56). In two broader panels, 39 of 617 projects met the depth and replication criteria. All 39 had a positive median difference in distal use between donors. The median contrast of 14.64 percentage points translated into a median contribution of only 0.74 points to the combined eight-junction fraction because D was usually rare. The association also persisted in reciprocal hybrid cortical cultures with different allelic contributions. Donor-associated junction usage is therefore evident within cells, while its influence on the measured RNA pool depends strongly on donor abundance.",
+   "abstractSource": "zenodo",
    "categories": [
     "preprint",
-    "datascience"
+    "datascience",
+    "biology"
    ],
-   "statusNote": "Preprint on SSRN; manuscript dated 5 December 2026. Computational analysis of public sequencing data; data and code are in the linked repository.",
-   "pdf": "papers_pdfs/22/The Upstream Dlk1 Splice Donor Preferentially Joins the Distal Acceptor Pair in Fetal Mouse Liver RNA.pdf",
+   "statusNote": "Preprint on Zenodo (v1, 12 December 2026, CC BY 4.0); not peer-reviewed. Data and analysis code in the linked GitHub repository. The authors' statement on the use of AI tools is on the Zenodo record.",
+   "pdf": "papers_pdfs/22/Donor choice predicts distal splice acceptor use within fetal liver cells and across mouse Dlk1 RNA datasets.pdf",
    "figures": [
     {
      "file": "papers/paper-22/fig1.png",
-     "caption": "Figure 1: Two scales of acceptor choice at mouse Dlk1.",
-     "page": 3
+     "caption": "Figure 1. Two scales of acceptor choice at mouse Dlk1.",
+     "page": 2
     },
     {
      "file": "papers/paper-22/fig2.png",
-     "caption": "Figure 2: Donor-associated acceptor usage in fetal liver.",
-     "page": 4
+     "caption": "Figure 2. Donor-associated acceptor usage in fetal liver.",
+     "page": 3
     },
     {
      "file": "papers/paper-22/fig3.png",
-     "caption": "Figure 3: Coverage selection changes the expected difference between donors.",
+     "caption": "Figure 3. Coverage selection changes the expected difference between donors.",
      "page": 5
     },
     {
      "file": "papers/paper-22/fig4.png",
-     "caption": "Figure 4: External developmental series from E12.5 to E18.5.",
+     "caption": "Figure 4. External developmental series from E12.5 to E18.5.",
      "page": 6
     },
     {
      "file": "papers/paper-22/fig5.png",
-     "caption": "Figure 5: Donor association among geometrically comparable junction sets.",
+     "caption": "Figure 5. Donor association among geometrically comparable junction sets.",
      "page": 9
     },
     {
      "file": "papers/paper-22/fig6.png",
-     "caption": "Figure 6: Donor-specific use of the last acceptor across fetal liver development.",
+     "caption": "Figure 6. Donor-specific use of the last acceptor across fetal liver development.",
      "page": 11
+    },
+    {
+     "file": "papers/paper-22/fig7.png",
+     "caption": "Figure 7. The upstream donor favours the distal pair in the title-selected panel.",
+     "page": 13
+    },
+    {
+     "file": "papers/paper-22/fig8.png",
+     "caption": "Figure 8. The donor association recurs under a second selection scheme.",
+     "page": 16
+    },
+    {
+     "file": "papers/paper-22/fig9.png",
+     "caption": "Figure 9. Depth, reversals and direct sequence recovery.",
+     "page": 17
+    },
+    {
+     "file": "papers/paper-22/fig10.png",
+     "caption": "Figure 10. Donor usage and parental mixture.",
+     "page": 19
     }
    ],
    "thumb": 0,
@@ -512,11 +542,11 @@
      "aria": "Open dlk1-donor-acceptor on GitHub"
     },
     {
-     "type": "ssrn",
-     "label": "SSRN",
-     "row": "Preprint on SSRN",
-     "url": "https://www.ssrn.com/abstract=7796866",
-     "aria": "Open the SSRN preprint: Dlk1 splice donor and acceptor pairing"
+     "type": "zenodo",
+     "label": "Zenodo",
+     "row": "Preprint on Zenodo",
+     "url": "https://zenodo.org/records/25255508",
+     "aria": "Open the Zenodo record: Dlk1 splice donor and acceptor pairing"
     }
    ]
   },
@@ -527,13 +557,14 @@
    "authors": "Robin Gounder, Samuel Schmidt",
    "authorsShort": "Gounder, R. & Schmidt, S.",
    "shortTitle": "Fn1 EDB inclusion after PRC2 disruption",
-   "abstract": "How does disruption of Polycomb repressive complex 2 (PRC2) change inclusion of the fibronectin extra domain B (EDB) exon? We screened 1,254 adequately covered cassette exons in mouse embryonic stem cells after Ezh1/Ezh2 double knockout and EZH2 reconstitution. In aligned junction counts, Fn1 EDB inclusion fell by 24–25 percentage points across its two splice boundaries, whereas Enah exon 11a inclusion rose by 19–22 points. After EZH2 addback, all four boundary means were within two points of wild type. In overlapping splits of the same nine libraries, EDB met the held-out criteria in 24 of 27 comparisons and exon 11a in 9 of the 24 comparisons in which it was selected. Direct counts of canonical junctions showed that EDB inclusion fell 14.9 points more than extra domain A (EDA) inclusion after double knockout. In an independent SUZ12-depletion experiment, the corresponding difference was 45.6 points. EDB inclusion fell from 59.2% to 14.9% during depletion and rose to 26.3% at 4.5 hours after washout. Enah exon 11a inclusion also varied with genotype and culture conditions. These experiments establish a reproducible EDB response to PRC2 disruption in mouse embryonic stem cells. The molecular link to exon recognition remains unresolved.",
-   "abstractSource": "pdf",
+   "abstract": "How does disruption of Polycomb repressive complex 2 (PRC2) change inclusion of the fibronectin extra domain B (EDB) exon? We screened 1,254 adequately covered cassette exons in mouse embryonic stem cells after Ezh1/Ezh2 double knockout and EZH2 reconstitution. In aligned junction counts, Fn1 EDB inclusion fell by 24–25 percentage points across its two splice boundaries, whereas Enah exon 11a inclusion rose by 19–22 points. After EZH2 addback, all four boundary means were within two points of wild type. In overlapping splits of the same nine libraries, EDB met the held-out criteria in 24 of 27 comparisons and exon 11a in 9 of the 24 comparisons in which it was selected. Direct counts of canonical junctions showed that EDB inclusion fell 14.9 points more than extra domain A (EDA) inclusion after double knockout. In an independent SUZ12-depletion experiment, the corresponding difference was 45.6 points. EDB inclusion fell from 59.2% to 14.9% during depletion and rose to 26.3% at 4.5 hours after washout. Direct junction counts indicated recovery of 95.9% of the EDB loss after EZH2 addback and 25.7% at early SUZ12 washout. Enah exon 11a inclusion also varied with genotype and culture conditions. These experiments establish a reproducible EDB response to PRC2 disruption in mouse embryonic stem cells. The molecular link to exon recognition remains unresolved.",
+   "abstractSource": "zenodo",
    "categories": [
     "preprint",
-    "datascience"
+    "datascience",
+    "biology"
    ],
-   "statusNote": "Preprint on SSRN; manuscript dated 5 December 2026. Computational analysis of public sequencing data; data and code are in the linked repository.",
+   "statusNote": "Preprint on Zenodo (v1, 13 December 2026, CC BY 4.0); not peer-reviewed. Data and analysis code in the linked GitHub repository. The authors' statement on the use of AI tools is on the Zenodo record.",
    "pdf": "papers_pdfs/23/Fn1 EDB Inclusion Falls after PRC2 Disruption and Recovers after EZH2 Reconstitution in Mouse Embryonic Stem Cells.pdf",
    "figures": [
     {
@@ -577,11 +608,11 @@
      "aria": "Open fn1-edb-prc2 on GitHub"
     },
     {
-     "type": "ssrn",
-     "label": "SSRN",
-     "row": "Preprint on SSRN",
-     "url": "https://www.ssrn.com/abstract=7796900",
-     "aria": "Open the SSRN preprint: Fn1 EDB inclusion after PRC2 disruption"
+     "type": "zenodo",
+     "label": "Zenodo",
+     "row": "Preprint on Zenodo",
+     "url": "https://zenodo.org/records/25255463",
+     "aria": "Open the Zenodo record: Fn1 EDB inclusion after PRC2 disruption"
     }
    ]
   },
@@ -592,13 +623,14 @@
    "authors": "Robin Gounder, Samuel Schmidt",
    "authorsShort": "Gounder, R. & Schmidt, S.",
    "shortTitle": "CpG measurements and exon-inclusion prediction",
-   "abstract": "Can a change in DNA methylation predict which of two developing tissues changes more in cassette-exon inclusion? In 654 contrasts from 97 genes, earlier RNA gave a mean absolute error of 7.260 percentage points in a second fetal RNA series. Adding target-interval methylation gave 7.322. Training on adjacent changes that reused a specimen favored reversal. With four middle-age specimens per organ in an independent atlas, using different specimens reduced subsequent error from 2.865 to 2.017 points across 1,771 genes. Predicting equal changes gave 1.842. We then selected CpGs and exons using only E11.5–E12.5 data. In 223 later contrasts from 105 genes, only two selected sites lay within 1 kb of the cassette. Adding earlier CpG to fitted RNA reduced error by 0.170 points, of which 0.163 came from reweighting RNA. Carrying earlier RNA forward at full strength gave the lowest error, 6.297. In an independent mouse lens series, the frozen CpG estimates gave 10.859 points of error across 38 genes, versus 4.328 for equal changes. Specimen reuse altered temporal calibration across projects. The single-CpG rules tested here gave little improvement over the RNA and equal-change benchmarks.",
-   "abstractSource": "pdf",
+   "abstract": "Can a change in DNA methylation predict which of two developing tissues changes more in cassette-exon inclusion? In 654 contrasts from 97 genes, earlier RNA gave a mean absolute error of 7.260 percentage points in a second fetal RNA series. Adding target-interval methylation gave 7.322, a change of +0.062 points (95% interval with refitting, −0.043 to +0.254). Training on adjacent changes that reused a specimen favored reversal. With four middle-age specimens per organ in an independent atlas, using different specimens reduced subsequent error from 2.865 to 2.017 points across 1,771 genes. Predicting equal changes gave 1.842. We then selected CpGs and exons using only E11.5–E12.5 data. In 223 later contrasts from 105 genes, only two selected sites lay within 1 kb of the cassette. Adding earlier CpG to fitted RNA reduced error by 0.170 points, of which 0.163 came from reweighting RNA. Carrying earlier RNA forward at full strength gave the lowest error, 6.297. In an independent mouse lens series, the frozen CpG estimates gave 10.859 points of error across 38 genes, versus 4.328 for equal changes. Specimen reuse altered temporal calibration across projects. The single-CpG rules tested here gave little improvement over the RNA and equal-change benchmarks.",
+   "abstractSource": "zenodo",
    "categories": [
     "preprint",
-    "datascience"
+    "datascience",
+    "biology"
    ],
-   "statusNote": "Preprint on SSRN; manuscript dated 10 December 2026. Computational analysis of public sequencing data; data and code are in the linked repository.",
+   "statusNote": "Preprint on Zenodo (v1, 13 December 2026, CC BY 4.0); not peer-reviewed. Data and analysis code in the linked GitHub repository. The authors' statement on the use of AI tools is on the Zenodo record.",
    "pdf": "papers_pdfs/24/Do CpG Measurements Improve Developmental Exon-Inclusion Predictions beyond Earlier RNA.pdf",
    "figures": [
     {
@@ -630,6 +662,11 @@
      "file": "papers/paper-24/fig6.png",
      "caption": "Figure 6: Transfer from fetal calibration to independent lens DNA and RNA.",
      "page": 10
+    },
+    {
+     "file": "papers/paper-24/fig7.png",
+     "caption": "Figure 7: Influence of individual genes and attribution of prediction error.",
+     "page": 11
     }
    ],
    "thumb": 0,
@@ -642,11 +679,856 @@
      "aria": "Open developmental-cpg-exon-prediction on GitHub"
     },
     {
-     "type": "ssrn",
-     "label": "SSRN",
-     "row": "Preprint on SSRN",
-     "url": "https://www.ssrn.com/abstract=7808821",
-     "aria": "Open the SSRN preprint: CpG measurements and exon-inclusion prediction"
+     "type": "zenodo",
+     "label": "Zenodo",
+     "row": "Preprint on Zenodo",
+     "url": "https://zenodo.org/records/25255452",
+     "aria": "Open the Zenodo record: CpG measurements and exon-inclusion prediction"
+    }
+   ]
+  },
+  {
+   "id": "paper-25",
+   "legacyNumber": 25,
+   "title": "Early redistribution of Dlk1 splice junctions and later enrichment of distal RNA during adipogenesis",
+   "authors": "Robin Gounder, Samuel Schmidt",
+   "authorsShort": "Gounder, R. & Schmidt, S.",
+   "shortTitle": "Dlk1 splice junctions during adipogenesis",
+   "abstract": "Changes in the composition of Dlk1 RNA can precede or outlast the decline in gene expression during adipogenesis. We compared four acceptors at a common donor with coverage beyond the short transcript end in mouse 3T3-L1 cells. In four studies the proximal junction share rose by 8.0–21.6 percentage points within four hours, while two upstream junction signals exceeded baseline. Across eight studies the median gain reached 35.4 points by 48 hours. In four time courses the proximal share subsequently fell while distal coverage relative to shared exon coverage rose. Across six late comparisons the median increase in this ratio was 2.37-fold. In the deepest series it rose 1.876-fold, exceeding the 1.195-fold maximum predicted by any fixed nonnegative coverage yields for the four measured junction classes. A held-out series showed a 2.49-fold rise by day 7 despite a decline in depth-normalized read signal in both regions. These results separate an early redistribution of splice junctions from the relative persistence of downstream sequence. The measurements do not identify a mature distal RNA species or establish its rate of decay.",
+   "abstractSource": "zenodo",
+   "categories": [
+    "preprint",
+    "datascience",
+    "biology"
+   ],
+   "statusNote": "Preprint on Zenodo (v1, 12 December 2026, CC BY 4.0); not peer-reviewed. Data and analysis code in the linked GitHub repository. The authors' statement on the use of AI tools is on the Zenodo record.",
+   "pdf": "papers_pdfs/25/Early redistribution of Dlk1 splice junctions and later enrichment of distal RNA during adipogenesis.pdf",
+   "figures": [
+    {
+     "file": "papers/paper-25/fig1.png",
+     "caption": "Figure 1: The proximal pair gains share in every series.",
+     "page": 3
+    },
+    {
+     "file": "papers/paper-25/fig2.png",
+     "caption": "Figure 2: Early redistribution and later recovery of Dlk1 RNA.",
+     "page": 5
+    },
+    {
+     "file": "papers/paper-25/fig3.png",
+     "caption": "Figure 3: Testing the pair model against alternative groupings and other donors.",
+     "page": 6
+    },
+    {
+     "file": "papers/paper-25/fig4.png",
+     "caption": "Figure 4: The shift between pairs dominates the change in composition.",
+     "page": 7
+    },
+    {
+     "file": "papers/paper-25/fig5.png",
+     "caption": "Figure 5: The largest changes in coverage coincide with the donor and both proximal acceptors.",
+     "page": 9
+    },
+    {
+     "file": "papers/paper-25/fig6.png",
+     "caption": "Figure 6: Local DNA protection and distal junction use.",
+     "page": 11
+    },
+    {
+     "file": "papers/paper-25/fig7.png",
+     "caption": "Figure 7: Exon 5 protection across samples and the recovery of distal usage.",
+     "page": 12
+    },
+    {
+     "file": "papers/paper-25/fig8.png",
+     "caption": "Figure 8: Splice proportions and regional coverage diverge after day 2.",
+     "page": 13
+    },
+    {
+     "file": "papers/paper-25/fig9.png",
+     "caption": "Figure 9: Limits of a fixed mixture of splice routes.",
+     "page": 15
+    },
+    {
+     "file": "papers/paper-25/fig10.png",
+     "caption": "Figure 10: Held-out measurements in GSE297349.",
+     "page": 16
+    },
+    {
+     "file": "papers/paper-25/fig11.png",
+     "caption": "Figure 11: Local continuity and coverage context in GSE174132.",
+     "page": 18
+    },
+    {
+     "file": "papers/paper-25/fig12.png",
+     "caption": "Figure 12: Structural availability and small RNA detection.",
+     "page": 19
+    }
+   ],
+   "thumb": 0,
+   "links": [
+    {
+     "type": "code",
+     "label": "GitHub",
+     "row": "Data and analysis code (GitHub)",
+     "url": "https://github.com/Kohze/dlk1-adipocyte-rna",
+     "aria": "Open dlk1-adipocyte-rna on GitHub"
+    },
+    {
+     "type": "zenodo",
+     "label": "Zenodo",
+     "row": "Preprint on Zenodo",
+     "url": "https://zenodo.org/records/25255500",
+     "aria": "Open the Zenodo record: Dlk1 splice junctions during adipogenesis"
+    }
+   ]
+  },
+  {
+   "id": "paper-26",
+   "legacyNumber": 26,
+   "title": "Developmental redistribution of RNA dosage after maternal IG-TRE deletion at the mouse Dlk1–Dio3 domain",
+   "authors": "Robin Gounder, Samuel Schmidt",
+   "authorsShort": "Gounder, R. & Schmidt, S.",
+   "shortTitle": "RNA dosage after maternal IG-TRE deletion",
+   "abstract": "The maternal intergenic transcriptional regulatory element (IG-TRE) controls reciprocally imprinted genes at the mouse Dlk1–Dio3 domain. Its deletion has different effects in embryonic and adult brain. We asked how these effects combine when coding and noncoding RNAs are measured relative to one another. We reanalysed published expression and allelic measurements after maternal transmission of a 550-base-pair deletion. At embryonic day 15.5, Dlk1 expression was 2.31 times wild type and the geometric mean of Gtl2, Rian and Mirg expression was 0.84 of wild type. At nine weeks the corresponding estimates were 1.19 and 0.44. The ratio of Dlk1 to this noncoding RNA index rose 2.75-fold and 2.71-fold, respectively. Their quotient was 1.01 (95% bootstrap interval 0.56–1.80), leaving substantial uncertainty about age differences. Relative to the inferred maternal contribution to the index, maternal Dlk1 rose 7.08-fold and 6.49-fold, and paternal Dlk1 rose 2.41-fold and 2.44-fold. For a change in tissue composition alone to reproduce the observed arithmetic means with fixed expression profiles, the RNA contribution of the most enriched population would have to rise at least 8.06-fold and 7.23-fold relative to the most depleted population. These requirements depend on the allelic estimates. Higher embryonic Dlk1 and lower adult noncoding RNA can yield similar relative imbalances, even though the underlying cellular responses remain unresolved.",
+   "abstractSource": "zenodo",
+   "categories": [
+    "preprint",
+    "datascience",
+    "biology"
+   ],
+   "statusNote": "Preprint on Zenodo (v1, 12 December 2026, CC BY 4.0); not peer-reviewed. Data and analysis code in the linked GitHub repository. The authors' statement on the use of AI tools is on the Zenodo record.",
+   "pdf": "papers_pdfs/26/Developmental redistribution of RNA dosage after maternal IG-TRE deletion at the mouse Dlk1-Dio3 domain.pdf",
+   "figures": [
+    {
+     "file": "papers/paper-26/fig1.png",
+     "caption": "Figure 1: Contributions to relative brain RNA expression.",
+     "page": 3
+    },
+    {
+     "file": "papers/paper-26/fig2.png",
+     "caption": "Figure 2: Transmission controls and parental contributions.",
+     "page": 5
+    },
+    {
+     "file": "papers/paper-26/fig3.png",
+     "caption": "Figure 3: Parental signals relative to maternal noncoding RNA.",
+     "page": 7
+    },
+    {
+     "file": "papers/paper-26/fig4.png",
+     "caption": "Figure 4: Constraints on tissue composition.",
+     "page": 8
+    },
+    {
+     "file": "papers/paper-26/fig5.png",
+     "caption": "Figure 5: Relative expression in two rescue designs.",
+     "page": 9
+    }
+   ],
+   "thumb": 0,
+   "links": [
+    {
+     "type": "code",
+     "label": "GitHub",
+     "row": "Data and analysis code (GitHub)",
+     "url": "https://github.com/Kohze/dlk1-domain-dosage",
+     "aria": "Open dlk1-domain-dosage on GitHub"
+    },
+    {
+     "type": "zenodo",
+     "label": "Zenodo",
+     "row": "Preprint on Zenodo",
+     "url": "https://zenodo.org/records/25255502",
+     "aria": "Open the Zenodo record: RNA dosage after maternal IG-TRE deletion"
+    }
+   ]
+  },
+  {
+   "id": "paper-27",
+   "legacyNumber": 27,
+   "title": "Can peptide measurements distinguish mouse DLK1 splice products that differ at the ACVR2B interface?",
+   "authors": "Robin Gounder, Samuel Schmidt",
+   "authorsShort": "Gounder, R. & Schmidt, S.",
+   "shortTitle": "Peptide evidence for DLK1 splice products",
+   "abstract": "Alternative splicing changes the extracellular sequence of mouse DLK1. We asked whether peptide measurements distinguish the resulting products at positions implicated in receptor recognition. We mapped 19 contact positions from both copies of the human DLK1–ACVR2B complex onto ten mouse coding models. At a 4.5 Å cutoff, the unexcised model retained 19 positions, five C-donor models retained 18 and four D-donor models retained 15. All retained the seven closest contacts at 3.5 Å. Six peptides identified during adipogenesis occurred in all ten products. Of 123 conventional tryptic sequences generated by the models, 99 occurred in the search database. The retained set gave identical profiles for C042, D042 and D045, obscuring a difference in the reference contact map. With complete measurement and calibrated yields, adding one of six omitted C042 sequences would distinguish all three structural classes. Starting with the measured peptides required at least five additional membership patterns. A targeted screen of deposited spectra provided no convincing support for the missing junctions. Thus a peptide spanning receptor-contact residues can report DLK1 without identifying which contact pattern is present. The map describes retained sequence and does not predict binding affinity.",
+   "abstractSource": "zenodo",
+   "categories": [
+    "preprint",
+    "datascience",
+    "biology"
+   ],
+   "statusNote": "Preprint on Zenodo (v1, 12 December 2026, CC BY 4.0); not peer-reviewed. Data and analysis code in the linked GitHub repository. The authors' statement on the use of AI tools is on the Zenodo record.",
+   "pdf": "papers_pdfs/27/Can peptide measurements distinguish mouse DLK1 splice products that differ at the ACVR2B interface.pdf",
+   "figures": [
+    {
+     "file": "papers/paper-27/fig1.png",
+     "caption": "Figure 1: Sequence representation and conventional peptide length select different junctions.",
+     "page": 3
+    },
+    {
+     "file": "papers/paper-27/fig2.png",
+     "caption": "Figure 2: The search database removes every sequence that distinguishes three deletion products.",
+     "page": 6
+    },
+    {
+     "file": "papers/paper-27/fig3.png",
+     "caption": "Figure 3: Structural classes and information in the peptide measurements.",
+     "page": 8
+    }
+   ],
+   "thumb": 0,
+   "links": [
+    {
+     "type": "code",
+     "label": "GitHub",
+     "row": "Data and analysis code (GitHub)",
+     "url": "https://github.com/Kohze/dlk1-protein-inference",
+     "aria": "Open dlk1-protein-inference on GitHub"
+    },
+    {
+     "type": "zenodo",
+     "label": "Zenodo",
+     "row": "Preprint on Zenodo",
+     "url": "https://zenodo.org/records/25255506",
+     "aria": "Open the Zenodo record: Peptide evidence for DLK1 splice products"
+    }
+   ]
+  },
+  {
+   "id": "paper-28",
+   "legacyNumber": 28,
+   "title": "Developmental transcript redistribution beneath a stable leading isoform in the mouse brain",
+   "authors": "Robin Gounder, Samuel Schmidt",
+   "authorsShort": "Gounder, R. & Schmidt, S.",
+   "shortTitle": "Transcript redistribution beneath a stable leading isoform",
+   "abstract": "How much developmental RNA redistribution occurs among the alternatives to a gene's leading transcript? We used four mouse ENCODE biosamples per brain region to classify the leader and four others to score change from embryonic day (E)10.5 to E16.5. Among genes with a consistent leader at classification, redistribution among alternatives accounted for about 60% of replicate-adjusted squared Hellinger distance in forebrain, midbrain and hindbrain. Pooling transcripts below 10% abundance into one category reduced the estimate to 43–44%. In 12 independent telencephala, quantifying the same reads as pairs or combining counts after quantifying the mates separately gave 57.2% and 67.7%, respectively, in 8,597 genes. Changing the assumed mean fragment length for first mates affected both components of displacement but changed their relative contribution by just 0.15 percentage points. At E11.5 and E14.5, changing which study selected abundant transcripts shifted the between-study difference by 27.6 and 27.9 points in two overlapping comparisons under common single-end settings. Pooling excluded transcripts reduced these shifts to 6.8 and 6.7 points. Among 22 well-covered, margin-selected junction pairs bypassing the reference leader, 19 agreed in direction in both external cohorts. A stable leader can coexist with substantial developmental redistribution. Its measured partition depends on how reads are assigned and which transcripts are retained.",
+   "abstractSource": "zenodo",
+   "categories": [
+    "preprint",
+    "datascience",
+    "biology"
+   ],
+   "statusNote": "Preprint on Zenodo (v1, 13 December 2026, CC BY 4.0); not peer-reviewed. Data and analysis code in the linked GitHub repository. The authors' statement on the use of AI tools is on the Zenodo record.",
+   "pdf": "papers_pdfs/28/Developmental transcript redistribution beneath a stable leading isoform in the mouse brain.pdf",
+   "figures": [
+    {
+     "file": "papers/paper-28/fig1.png",
+     "caption": "Figure 1: Two denominators for developmental change.",
+     "page": 3
+    },
+    {
+     "file": "papers/paper-28/fig2.png",
+     "caption": "Figure 2: Dependence of the remainder share on transcript resolution.",
+     "page": 5
+    },
+    {
+     "file": "papers/paper-28/fig3.png",
+     "caption": "Figure 3: Sensitivity of the remainder share to fragment information.",
+     "page": 8
+    },
+    {
+     "file": "papers/paper-28/fig4.png",
+     "caption": "Figure 4: Transcript selection and the measured share of redistribution.",
+     "page": 10
+    },
+    {
+     "file": "papers/paper-28/fig5.png",
+     "caption": "Figure 5: Developmental direction within the minor transcript pool.",
+     "page": 11
+    },
+    {
+     "file": "papers/paper-28/fig6.png",
+     "caption": "Figure 6: Evl usage depends on the denominator.",
+     "page": 16
+    }
+   ],
+   "thumb": 0,
+   "links": [
+    {
+     "type": "code",
+     "label": "GitHub",
+     "row": "Data and analysis code (GitHub)",
+     "url": "https://github.com/Kohze/dtu-below-the-leading-transcript",
+     "aria": "Open dtu-below-the-leading-transcript on GitHub"
+    },
+    {
+     "type": "zenodo",
+     "label": "Zenodo",
+     "row": "Preprint on Zenodo",
+     "url": "https://zenodo.org/records/25255465",
+     "aria": "Open the Zenodo record: Transcript redistribution beneath a stable leading isoform"
+    }
+   ]
+  },
+  {
+   "id": "paper-29",
+   "legacyNumber": 29,
+   "title": "Testing first-exon and cassette coupling against original read sequences in mouse cortex",
+   "authors": "Robin Gounder, Samuel Schmidt",
+   "authorsShort": "Gounder, R. & Schmidt, S.",
+   "shortTitle": "First-exon and cassette coupling in mouse cortex",
+   "abstract": "At Mia2, corrected long reads from mouse visual cortex indicated that first-exon choice and downstream cassette inclusion were associated within cells (odds ratio 1.59, 95% interval 1.03–2.47). Yet the original read sequences favored skipping for 12 of 23 corrected inclusions in an initial audit and 45 of 84 in a disjoint 20-million-read window. No original sequence favored inclusion among 234 corrected skips. The discordance persisted across both tested flank lengths and all four mice. This case emerged from a screen of 1,227 cassette events in 550 genes: we selected events and directions in younger visual cortex and tested them in older samples. Only three genes had enough cells informative for both choices. At Mia2, the second sequence audit contained no doubly informative cell from which to estimate a corrected within-cell association. At Asph, eight informative cells and 25 molecules supported an asymmetry, and eight independent hybrid-brain reads confirmed the rarer combination. Requiring identical downstream splice chains left one informative stratum. At Pantr1, 257 informative cells gave little evidence for the selected direction. Together these cases show why evaluating exon coupling requires checking the sequence calls driving an association and counting the within-cell comparisons that survive those checks.",
+   "abstractSource": "zenodo",
+   "categories": [
+    "preprint",
+    "datascience",
+    "biology"
+   ],
+   "statusNote": "Preprint on Zenodo (v1, 13 December 2026, CC BY 4.0); not peer-reviewed. Data and analysis code in the linked GitHub repository. The authors' statement on the use of AI tools is on the Zenodo record.",
+   "pdf": "papers_pdfs/29/Testing first-exon and cassette coupling against original read sequences in mouse cortex.pdf",
+   "figures": [
+    {
+     "file": "papers/paper-29/fig1.png",
+     "caption": "Figure 1: Conditional phase estimates and their sequence support.",
+     "page": 6
+    },
+    {
+     "file": "papers/paper-29/fig2.png",
+     "caption": "Figure 2: Original sequence support by corrected call and mouse.",
+     "page": 7
+    }
+   ],
+   "thumb": 0,
+   "links": [
+    {
+     "type": "code",
+     "label": "GitHub",
+     "row": "Data and analysis code (GitHub)",
+     "url": "https://github.com/Kohze/dtu-first-exon-and-cassette-phase",
+     "aria": "Open dtu-first-exon-and-cassette-phase on GitHub"
+    },
+    {
+     "type": "zenodo",
+     "label": "Zenodo",
+     "row": "Preprint on Zenodo",
+     "url": "https://zenodo.org/records/25255490",
+     "aria": "Open the Zenodo record: First-exon and cassette coupling in mouse cortex"
+    }
+   ]
+  },
+  {
+   "id": "paper-30",
+   "legacyNumber": 30,
+   "title": "When does a first-exon junction identify a changing promoter in the developing mouse brain?",
+   "authors": "Robin Gounder, Samuel Schmidt",
+   "authorsShort": "Gounder, R. & Schmidt, S.",
+   "shortTitle": "First-exon junctions and changing promoters",
+   "abstract": "A first-exon junction can occur in RNA initiated locally or farther upstream. How confidently can a developmental change in its abundance be assigned to a promoter? At mouse Evl, bisulfite protection near start B fell by 16–19 percentage points in three fetal brain regions from E11.5 to E16.5. Protection at start A changed by less than one point. Capped tags at B increased in cerebellum. In fetal dorsal forebrain, 29 of 57 qualifying long reads carrying junction B also carried a splice from exon A, while 25 retained continuous sequence across the intervening acceptor. Both configurations occurred at E14.5 and E18.5. Continuous sequence alone cannot identify a capped start. Among 697 postnatal B molecules, 54 continued from upstream, 458 had local start support and 185 remained unresolved, bounding the upstream share in this sample at 7.7–34.3%. We then compared junctions that could also be internal with those annotated exclusively as first junctions in the same genes. Upstream continuation was more frequent on the former arm in 30 of 55 genes within shared postnatal barcodes, with 25 ties. The distinction persisted in two fetal libraries. At Smg7, a single upstream donor can generate both apparent first junctions through cassette splicing. Developmental changes in junction abundance can therefore be tested against specific upstream routes even when the fraction attributable to local initiation remains unknown.",
+   "abstractSource": "zenodo",
+   "categories": [
+    "preprint",
+    "datascience",
+    "biology"
+   ],
+   "statusNote": "Preprint on Zenodo (v1, 13 December 2026, CC BY 4.0); not peer-reviewed. Data and analysis code in the linked GitHub repository. The authors' statement on the use of AI tools is on the Zenodo record.",
+   "pdf": "papers_pdfs/30/When does a first-exon junction identify a changing promoter in the developing mouse brain.pdf",
+   "figures": [
+    {
+     "file": "papers/paper-30/fig1.png",
+     "caption": "Figure 1: Developmental measurements and postnatal origins at Evl.",
+     "page": 4
+    },
+    {
+     "file": "papers/paper-30/fig2.png",
+     "caption": "Figure 2: Detecting upstream use of first junctions.",
+     "page": 7
+    },
+    {
+     "file": "papers/paper-30/fig3.png",
+     "caption": "Figure 3: Sampling depth and evidence of an upstream origin.",
+     "page": 8
+    },
+    {
+     "file": "papers/paper-30/fig4.png",
+     "caption": "Figure 4: Junction role within shared samples and the two origins of Evl B.",
+     "page": 9
+    },
+    {
+     "file": "papers/paper-30/fig5.png",
+     "caption": "Figure 5: Fetal splice paths and sequence evidence at Evl.",
+     "page": 11
+    }
+   ],
+   "thumb": 0,
+   "links": [
+    {
+     "type": "code",
+     "label": "GitHub",
+     "row": "Data and analysis code (GitHub)",
+     "url": "https://github.com/Kohze/dtu-paired-promoters-and-chromatin",
+     "aria": "Open dtu-paired-promoters-and-chromatin on GitHub"
+    },
+    {
+     "type": "zenodo",
+     "label": "Zenodo",
+     "row": "Preprint on Zenodo",
+     "url": "https://zenodo.org/records/25255492",
+     "aria": "Open the Zenodo record: First-exon junctions and changing promoters"
+    }
+   ]
+  },
+  {
+   "id": "paper-31",
+   "legacyNumber": 31,
+   "title": "UPF2 loss increases the relative abundance of predicted decay-sensitive splice routes in developing mouse cortex",
+   "authors": "Robin Gounder, Samuel Schmidt",
+   "authorsShort": "Gounder, R. & Schmidt, S.",
+   "shortTitle": "UPF2 loss and decay-sensitive splice routes",
+   "abstract": "Loss of UPF2 in developing mouse cortex increased the relative abundance of minor splice routes predicted to undergo nonsense-mediated decay. We selected junction pairs before examining the knockout and matched control genes on fetal route usage and read depth. Of 316 candidate pairs, 132 passed both junction-probe and coverage criteria across eight E18.5 cortices. The predicted sensitive arm gained 7.68 percentage points on average, compared with 0.40 points in matched controls (excess 7.28 points, 95% gene-bootstrap interval 4.33–10.29; two-sided whole-mouse permutation P = 2/70). Omitting one mouse per genotype gave excesses of 6.77–7.69 points across all 16 combinations. In an independent mouse stem-cell experiment, the excess after SMG6 loss was 4.92 points among 26 covered matches, with two libraries per genotype. In a separate stem-cell study, the cortical response across 26 susceptible branches correlated most strongly with the response to SMG5 loss (rₛ = 0.88). Matched controls also showed cross-system concordance, especially for UPF1. Separate neural datasets illustrate why a mature junction ratio alone cannot identify a decay rate. The correlation between bisulfite protection and H3K27 acetylation after TET loss weakened from −0.235 to −0.096 after accounting for the embryonic stem-cell baseline. Junction ratios also differed reproducibly between chromatin and cytoplasm for 11 of 43 progenitor pairs and nine of 36 neuronal pairs. The cortical perturbation thus identifies a surveillance-sensitive component of splice-route abundance; the relative contributions of synthesis, processing and decay to individual responses remain unresolved.",
+   "abstractSource": "zenodo",
+   "categories": [
+    "preprint",
+    "datascience",
+    "biology"
+   ],
+   "statusNote": "Preprint on Zenodo (v1, 13 December 2026, CC BY 4.0); not peer-reviewed. Data and analysis code in the linked GitHub repository. The authors' statement on the use of AI tools is on the Zenodo record.",
+   "pdf": "papers_pdfs/31/UPF2 loss increases the relative abundance of predicted decay-sensitive splice routes in developing mouse cortex.pdf",
+   "figures": [
+    {
+     "file": "papers/paper-31/fig1.png",
+     "caption": "Figure 1: Joint sensitivity to specimen and gene selection.",
+     "page": 4
+    },
+    {
+     "file": "papers/paper-31/fig2.png",
+     "caption": "Figure 2: Effects of cortical Upf2 loss on predetermined minor splice routes.",
+     "page": 5
+    },
+    {
+     "file": "papers/paper-31/fig3.png",
+     "caption": "Figure 3: Response of the same junction-defined branches to cortical UPF2 loss and three stem-cell perturbations.",
+     "page": 6
+    },
+    {
+     "file": "papers/paper-31/fig4.png",
+     "caption": "Figure 4: Protection and acetylation across genetically perturbed promoter neighborhoods.",
+     "page": 9
+    }
+   ],
+   "thumb": 0,
+   "links": [
+    {
+     "type": "code",
+     "label": "GitHub",
+     "row": "Data and analysis code (GitHub)",
+     "url": "https://github.com/Kohze/dtu-neural-compartments-and-surveillance",
+     "aria": "Open dtu-neural-compartments-and-surveillance on GitHub"
+    },
+    {
+     "type": "zenodo",
+     "label": "Zenodo",
+     "row": "Preprint on Zenodo",
+     "url": "https://zenodo.org/records/25255494",
+     "aria": "Open the Zenodo record: UPF2 loss and decay-sensitive splice routes"
+    }
+   ]
+  },
+  {
+   "id": "paper-32",
+   "legacyNumber": 32,
+   "title": "NOVA2-sensitive splice routes and coordinated use of two INTS10 exons in mouse brain",
+   "authors": "Robin Gounder, Samuel Schmidt",
+   "authorsShort": "Gounder, R. & Schmidt, S.",
+   "shortTitle": "NOVA2-sensitive splice routes and INTS10 exons",
+   "abstract": "Does NOVA2 regulate inclusion of a downstream Ints10 exon, or its preferential pairing with an upstream exon? All four splice forms had appeared in earlier mouse cerebellar data. Across 4,034 molecules in 22 postnatal brain libraries, downstream inclusion was 94.2% when the upstream exon was present and 34.3% when it was skipped (library-conditioned odds ratio 25.3, 95% interval 18.0–36.4). The odds ratio was 20.7 after conditioning jointly on library and annotated population. Only nine cells were individually informative for pairing. Among molecules lacking the upstream exon, inclusion was higher in neurons than glia in all 17 adequately covered libraries (median difference 48.3 percentage points), with the same direction in independent purified cortical preparations. Deleting Nova2 reduced downstream inclusion from both donors in two sorted neuronal populations and a separate whole-cortex experiment. Two NOVA2 binding clusters lay immediately downstream of the exon in embryonic cortex. In whole cortex the decline from the common donor was 52.0 percentage points after Nova2 loss and 1.4 points after Nova1 loss, each relative to its own wild type. The estimated change in pairing strength varied in sign across experiments and with the handling of zero counts. These observations support NOVA2 regulation of downstream inclusion while leaving the cause of preferential pairing open. At the homologous human cassette, the upstream RNA sequence changes the predicted coding and stop-junction consequences. The functional effects of the individual splice forms remain unresolved.",
+   "abstractSource": "zenodo",
+   "categories": [
+    "preprint",
+    "datascience",
+    "biology"
+   ],
+   "statusNote": "Preprint on Zenodo (v1, 13 December 2026, CC BY 4.0); not peer-reviewed. Data and analysis code in the linked GitHub repository. The authors' statement on the use of AI tools is on the Zenodo record.",
+   "pdf": "papers_pdfs/32/NOVA2-sensitive splice routes and coordinated use of two INTS10 exons in mouse brain.pdf",
+   "figures": [
+    {
+     "file": "papers/paper-32/fig1.png",
+     "caption": "Figure 1: Mouse exon pairing and the NOVA2 perturbation.",
+     "page": 3
+    },
+    {
+     "file": "papers/paper-32/fig2.png",
+     "caption": "Figure 2: Cell class and downstream exon usage when X is skipped.",
+     "page": 4
+    },
+    {
+     "file": "papers/paper-32/fig3.png",
+     "caption": "Figure 3: Donor-specific use of Y and sensitivity of the interaction.",
+     "page": 5
+    },
+    {
+     "file": "papers/paper-32/fig4.png",
+     "caption": "Figure 4: Neuronal population differences and genetic effects at fixed splice branches.",
+     "page": 8
+    },
+    {
+     "file": "papers/paper-32/fig5.png",
+     "caption": "Figure 5: The Ints10 developmental and genetic comparisons have different denominators.",
+     "page": 11
+    },
+    {
+     "file": "papers/paper-32/fig6.png",
+     "caption": "Figure 6: Neighboring splice choices in mouse and human forebrain.",
+     "page": 13
+    },
+    {
+     "file": "papers/paper-32/fig7.png",
+     "caption": "Figure 7: Conditional stop geometry and human junction counts.",
+     "page": 18
+    },
+    {
+     "file": "papers/paper-32/fig8.png",
+     "caption": "Figure 8: The developmental splice choice and the INTS14-proximal tail of INTS10.",
+     "page": 19
+    }
+   ],
+   "thumb": 0,
+   "links": [
+    {
+     "type": "code",
+     "label": "GitHub",
+     "row": "Data and analysis code (GitHub)",
+     "url": "https://github.com/Kohze/dtu-ints10-and-nova2",
+     "aria": "Open dtu-ints10-and-nova2 on GitHub"
+    },
+    {
+     "type": "zenodo",
+     "label": "Zenodo",
+     "row": "Preprint on Zenodo",
+     "url": "https://zenodo.org/records/25255498",
+     "aria": "Open the Zenodo record: NOVA2-sensitive splice routes and INTS10 exons"
+    }
+   ]
+  },
+  {
+   "id": "paper-33",
+   "legacyNumber": 33,
+   "title": "A human DPH5 exon responds differently to RNA surveillance inhibition on two splice backgrounds",
+   "authors": "Robin Gounder, Samuel Schmidt",
+   "authorsShort": "Gounder, R. & Schmidt, S.",
+   "shortTitle": "DPH5 exon response to RNA surveillance inhibition",
+   "abstract": "Does a small change in exon inclusion imply that the exon responds weakly to RNA surveillance? In an exploratory analysis of human long-read RNA data, we identified four DPH5 transcripts in which an upstream splice acceptor places the same 104-nucleotide cassette either within the predicted coding sequence or downstream of an early stop. In primary lung cells from seven donors, cassette inclusion across these four transcripts rose by 4.9 percentage points during SMG1 inhibition. Among early-stop transcripts it rose from 16.1% to 76.2%, compared with 79.1% to 81.6% among later-stop transcripts. The difference between changes was 57.6 points (95% donor bootstrap interval 51.0–63.7). It was positive in every donor and fell to 30.0 points when we included all 36 models with the same local splice paths. The early-stop forms became more abundant relative to the later-stop forms, partly offsetting the rise in inclusion. PacBio and direct RNA estimates in HCT116 cells showed a similar contrast after UPF1 depletion. Direct counts of reads spanning both sites gave positive association shifts in HCT116 and NCI-H838, with both intervals spanning zero. Sparse HeLa reads shifted in the opposite direction. Both early-stop forms meet the positional rule for nonsense-mediated decay. A model fitted to other genes distinguished the two forms by downstream junction count but underestimated the shift in every lung donor. The contributions of altered production and differential decay remain unresolved.",
+   "abstractSource": "zenodo",
+   "categories": [
+    "preprint",
+    "datascience",
+    "biology"
+   ],
+   "statusNote": "Preprint on Zenodo (v1, 14 December 2026, CC BY 4.0); not peer-reviewed. Data and analysis code in the linked GitHub repository. The authors' statement on the use of AI tools is on the Zenodo record.",
+   "pdf": "papers_pdfs/33/A human DPH5 exon responds differently to RNA surveillance inhibition on two splice backgrounds.pdf",
+   "figures": [
+    {
+     "file": "papers/paper-33/fig1.png",
+     "caption": "Figure 1. Four DPH5 transcripts separate cassette inclusion from its coding consequence.",
+     "page": 3
+    },
+    {
+     "file": "papers/paper-33/fig2.png",
+     "caption": "Figure 2. A change in the mixture of splice backgrounds masks part of the inclusion response.",
+     "page": 5
+    },
+    {
+     "file": "papers/paper-33/fig3.png",
+     "caption": "Figure 3. Read-level support varies among cellular systems.",
+     "page": 7
+    },
+    {
+     "file": "papers/paper-33/fig4.png",
+     "caption": "Figure 4. A junction-count model identifies splice combinations that a binary classification treats as neutral.",
+     "page": 9
+    }
+   ],
+   "thumb": 0,
+   "links": [
+    {
+     "type": "code",
+     "label": "GitHub",
+     "row": "Data and analysis code (GitHub)",
+     "url": "https://github.com/Kohze/dph5-rna-surveillance",
+     "aria": "Open dph5-rna-surveillance on GitHub"
+    },
+    {
+     "type": "zenodo",
+     "label": "Zenodo",
+     "row": "Preprint on Zenodo",
+     "url": "https://zenodo.org/records/25255443",
+     "aria": "Open the Zenodo record: DPH5 exon response to RNA surveillance inhibition"
+    }
+   ]
+  },
+  {
+   "id": "paper-34",
+   "legacyNumber": 34,
+   "title": "Cell-line signals in predictions of paralog synthetic lethality are shared across partners",
+   "authors": "Robin Gounder, Samuel Schmidt",
+   "authorsShort": "Gounder, R. & Schmidt, S.",
+   "shortTitle": "Cell-line signals in paralog synthetic lethality",
+   "abstract": "When a model identifies a cell line from the predicted effects of losing pairs of related genes, does it also identify which partner matters? We compared two published classifiers of paralog synthetic lethality with experimental profiles from two studies. Within disease groups, the classifiers matched 14 of 17 and 11 of 17 cell lines to their measured interaction profiles across 568 gene pairs. Four matches were expected by chance. For 272 of the 568 pairs, the pattern of assayed partners allowed us to reconstruct a target score from other pairs. On this subset, removing additive gene terms from both profiles reduced the match counts from ten and nine to four and three. In a separate screen measuring double depletion, both classifiers matched all 17 additional lines across 2,726 informative pairs, even when we reconstructed each prediction from other pairs alone. Removing gene terms reduced the match counts to seven and six, with five expected by chance. Agreement between predicted and measured ranks fell from 0.192 to 0.010 and from 0.143 to 0.001. In simulations, the compact screen design alone produced a mean correlation of 0.367 between the magnitudes of independent noise profiles. Accurate cell identification can therefore reflect patterns shared across partners. Evidence for individual partner effects was limited by measurement reproducibility and low sensitivity to rare changes.",
+   "abstractSource": "zenodo",
+   "categories": [
+    "preprint",
+    "datascience",
+    "biology"
+   ],
+   "statusNote": "Preprint on Zenodo (version 2026-12-15, 15 December 2026, CC BY 4.0); not peer-reviewed. Data and analysis code in the linked GitHub repository; the Zenodo record also holds a supplement. The authors' statement on the use of AI tools is on the Zenodo record.",
+   "pdf": "papers_pdfs/34/Cell-line signals in predictions of paralog synthetic lethality are shared across partners.pdf",
+   "figures": [
+    {
+     "file": "papers/paper-34/fig1.png",
+     "caption": "Figure 1. Predicting cell-line identity within diseases.",
+     "page": 3
+    },
+    {
+     "file": "papers/paper-34/fig2.png",
+     "caption": "Figure 2. Changing the outcome with predictions held fixed.",
+     "page": 5
+    },
+    {
+     "file": "papers/paper-34/fig3.png",
+     "caption": "Figure 3. Separating contributions shared across partners.",
+     "page": 7
+    },
+    {
+     "file": "papers/paper-34/fig4.png",
+     "caption": "Figure 4. Partner comparisons and sensitivity to simulated effects.",
+     "page": 9
+    },
+    {
+     "file": "papers/paper-34/fig5.png",
+     "caption": "Figure 5. A shared pair design can correlate the magnitudes of independent profiles.",
+     "page": 11
+    }
+   ],
+   "thumb": 0,
+   "links": [
+    {
+     "type": "code",
+     "label": "GitHub",
+     "row": "Data and analysis code (GitHub)",
+     "url": "https://github.com/Kohze/paralog-context",
+     "aria": "Open paralog-context on GitHub"
+    },
+    {
+     "type": "zenodo",
+     "label": "Zenodo",
+     "row": "Preprint on Zenodo",
+     "url": "https://zenodo.org/records/25255420",
+     "aria": "Open the Zenodo record: Cell-line signals in paralog synthetic lethality"
+    }
+   ]
+  },
+  {
+   "id": "paper-35",
+   "legacyNumber": 35,
+   "title": "Polynomial relations among marginal entropies of finite Gibbs fields",
+   "authors": "Robin Gounder, Samuel Schmidt",
+   "authorsShort": "Gounder, R. & Schmidt, S.",
+   "shortTitle": "Marginal entropies of finite Gibbs fields",
+   "abstract": "We study polynomial relations among the two marginal entropies and the joint entropy of two interacting binary spins as a common scale varies. For a family of biquadratic energy ratios, the first dependence occurs at 16 inverse temperatures in exactly two configurations up to scaling. Among samples of size N, the minimum transcendence degree is 2N + (9/2)^(1/3) N^(2/3) + O(N^(1/3)). We determine the exact minimum at each tetrahedral size binom(m + 3, 3) and for up to ⌊m/3⌋ fewer temperatures. Nearly minimizing samples are close to multiplicative simplices. For energies 0, √2, √3, √2 + √3 + √5, the two extremal equations have degrees at least 164,670 and 114,254. The first sample size allowing unbounded minimum degree is 22. At that size the number of distinct nonzero ideals of relations with minimum degree at most X grows as Θ(X⁴) up to relabelling. We also obtain sharp measurement counts for probability recovery and a graph bound for finite pairwise models. The functional results are unconditional. Under the real Schanuel hypothesis, the same ideals describe numerical relations at prescribed positive algebraic scales for algebraic data.",
+   "abstractSource": "zenodo",
+   "categories": [
+    "preprint",
+    "datascience",
+    "mathematics"
+   ],
+   "statusNote": "Preprint on Zenodo (v1.0.0, 13 December 2026, CC BY 4.0); not peer-reviewed. Supporting material in the linked GitHub repository. The authors' statement on the use of AI tools is on the Zenodo record.",
+   "pdf": "papers_pdfs/35/Polynomial relations among marginal entropies of finite Gibbs fields.pdf",
+   "figures": [
+    {
+     "file": "papers/paper-35/fig1.png",
+     "caption": "Figure 1: The two components with positive excess.",
+     "page": 16
+    },
+    {
+     "file": "papers/paper-35/fig2.png",
+     "caption": "Figure 2: Scales at which deleting a row makes the Jacobian singular.",
+     "page": 39
+    }
+   ],
+   "thumb": 0,
+   "links": [
+    {
+     "type": "code",
+     "label": "GitHub",
+     "row": "Supporting material (GitHub)",
+     "url": "https://github.com/Kohze/gibbs-entropy",
+     "aria": "Open gibbs-entropy on GitHub"
+    },
+    {
+     "type": "zenodo",
+     "label": "Zenodo",
+     "row": "Preprint on Zenodo",
+     "url": "https://zenodo.org/records/25255449",
+     "aria": "Open the Zenodo record: Marginal entropies of finite Gibbs fields"
+    }
+   ]
+  },
+  {
+   "id": "paper-36",
+   "legacyNumber": 36,
+   "title": "Regular polygons minimize the entropy of random cuts for sufficiently many vertices",
+   "authors": "Robin Gounder, Samuel Schmidt",
+   "authorsShort": "Gounder, R. & Schmidt, S.",
+   "shortTitle": "Regular polygons and the entropy of random cuts",
+   "abstract": "For a probability law on a convex polygon, we integrate the binary entropy of its half-plane probabilities against invariant line measure and maximize over all laws on the polygon. At fixed perimeter, for all sufficiently large k, the regular k-gon uniquely minimizes this maximum among convex hulls of at most k points, up to congruence. A uniform stability inequality controls both exterior angles and vertex positions. We determine the sharp leading cost of losing vertices when the number lost is small compared with k. The proof identifies a universal cubic correction from short chords and compares perturbations of the normal intervals on a common parameter space. For the law obtained by exposing a point with a uniform outer normal, we determine the sharp limiting stability coefficient near the disk and show that the same coefficient fails in every fixed neighborhood of the disk. The proof gives no explicit threshold for k.",
+   "abstractSource": "zenodo",
+   "categories": [
+    "preprint",
+    "datascience",
+    "mathematics"
+   ],
+   "statusNote": "Preprint on Zenodo (v1.0.0, 13 December 2026, CC BY 4.0); not peer-reviewed. Supporting material in the linked GitHub repository. The authors' statement on the use of AI tools is on the Zenodo record.",
+   "pdf": "papers_pdfs/36/Regular polygons minimize the entropy of random cuts for sufficiently many vertices.pdf",
+   "figures": [
+    {
+     "file": "papers/paper-36/fig0.png",
+     "caption": "First page of the manuscript (the paper has no figures).",
+     "page": 1
+    }
+   ],
+   "thumb": 0,
+   "links": [
+    {
+     "type": "code",
+     "label": "GitHub",
+     "row": "Supporting material (GitHub)",
+     "url": "https://github.com/Kohze/regular-polygons-entropy",
+     "aria": "Open regular-polygons-entropy on GitHub"
+    },
+    {
+     "type": "zenodo",
+     "label": "Zenodo",
+     "row": "Preprint on Zenodo",
+     "url": "https://zenodo.org/records/25255447",
+     "aria": "Open the Zenodo record: Regular polygons and the entropy of random cuts"
+    }
+   ]
+  },
+  {
+   "id": "paper-37",
+   "legacyNumber": 37,
+   "title": "The joint spectrum of uniform intermediate exponents",
+   "authors": "Robin Gounder, Samuel Schmidt",
+   "authorsShort": "Gounder, R. & Schmidt, S.",
+   "shortTitle": "Joint spectrum of uniform intermediate exponents",
+   "abstract": "We determine the joint spectrum of the uniform intermediate exponents of a point in arbitrary dimension. After normalization, the conditions involve only consecutive triples and take linearly many arithmetic operations to check. We also determine exactly how many ordinary intermediate exponents can be infinite at a given uniform tuple. The proof compares a system of successive minima with the result of removing and reinserting its moving entry. We then construct systems realizing the required extrema. As an application we exhibit a one-parameter family for which every classical intermediate exponent is fixed and finite, yet the least uniform exponent after adjoining one coordinate varies over an interval.",
+   "abstractSource": "zenodo",
+   "categories": [
+    "preprint",
+    "datascience",
+    "mathematics"
+   ],
+   "statusNote": "Preprint on Zenodo (v1.0.0, 14 December 2026, CC BY 4.0); not peer-reviewed. Supporting material in the linked GitHub repository. The authors' statement on the use of AI tools is on the Zenodo record.",
+   "pdf": "papers_pdfs/37/The joint spectrum of uniform intermediate exponents.pdf",
+   "figures": [
+    {
+     "file": "papers/paper-37/fig0.png",
+     "caption": "First page of the manuscript (the paper has no figures).",
+     "page": 1
+    }
+   ],
+   "thumb": 0,
+   "links": [
+    {
+     "type": "code",
+     "label": "GitHub",
+     "row": "Supporting material (GitHub)",
+     "url": "https://github.com/Kohze/uniform-intermediate-exponents",
+     "aria": "Open uniform-intermediate-exponents on GitHub"
+    },
+    {
+     "type": "zenodo",
+     "label": "Zenodo",
+     "row": "Preprint on Zenodo",
+     "url": "https://zenodo.org/records/25255441",
+     "aria": "Open the Zenodo record: Joint spectrum of uniform intermediate exponents"
+    }
+   ]
+  },
+  {
+   "id": "paper-38",
+   "legacyNumber": 38,
+   "title": "Ordinary and mixed approximation exponents differ on a set of full dimension",
+   "authors": "Robin Gounder, Samuel Schmidt",
+   "authorsShort": "Gounder, R. & Schmidt, S.",
+   "shortTitle": "Ordinary and mixed approximation exponents",
+   "abstract": "For each prime p, we prove that the real numbers with mixed approximation exponent strictly larger than their ordinary exponent form a set of Hausdorff dimension one. This proves a prediction of Bugeaud, Haynes and Velani. We compress intervals toward a sparse sequence of nested grids of prime-power denominator. Counting the possible determinants of a grid point and an ordinary rational approximation bounds the exceptional set in the original parameter interval. The proof is formalized in Lean 4.",
+   "abstractSource": "zenodo",
+   "categories": [
+    "preprint",
+    "datascience",
+    "mathematics"
+   ],
+   "statusNote": "Preprint on Zenodo (v1.0.2, 14 December 2026, CC BY 4.0); not peer-reviewed. Supporting material in the linked GitHub repository. The authors' statement on the use of AI tools is on the Zenodo record.",
+   "pdf": "papers_pdfs/38/Ordinary and mixed approximation exponents differ on a set of full dimension.pdf",
+   "figures": [
+    {
+     "file": "papers/paper-38/fig0.png",
+     "caption": "First page of the manuscript (the paper has no figures).",
+     "page": 1
+    }
+   ],
+   "thumb": 0,
+   "links": [
+    {
+     "type": "code",
+     "label": "GitHub",
+     "row": "Supporting material (GitHub)",
+     "url": "https://github.com/Kohze/bhv-direct",
+     "aria": "Open bhv-direct on GitHub"
+    },
+    {
+     "type": "zenodo",
+     "label": "Zenodo",
+     "row": "Preprint on Zenodo",
+     "url": "https://zenodo.org/records/25255445",
+     "aria": "Open the Zenodo record: Ordinary and mixed approximation exponents"
+    }
+   ]
+  },
+  {
+   "id": "paper-39",
+   "legacyNumber": 39,
+   "title": "The spectrum of approximation by two-planes in dimension five",
+   "authors": "Robin Gounder, Samuel Schmidt",
+   "authorsShort": "Gounder, R. & Schmidt, S.",
+   "shortTitle": "Approximation by two-planes in dimension five",
+   "abstract": "We determine the joint spectrum of the uniform and ordinary exponents for approximation by rational two-dimensional vector subspaces of ℝ⁵. Its lower boundary consists of four algebraic arcs. The first two exchange optimality at 0.867674…, where the slope decreases. The other corners occur at 1 and 2. We classify the dilations of self-similar 5-systems on the boundary. The first open arc forces geometric motion, while on the next two arcs every positive integral power of the optimal scale can be a least dilation. At the first corner two multiplicatively independent dilations occur, and from 2 onwards no finite dilation is possible. We determine the exact gap above the square law for every sufficiently large prescribed dilation. When the minimum ratio is 9/10, the least possible peak drops discontinuously at the unique dilation in (1.40, 1.41) satisfying 10r³ + 91r² − 90r − 81 = 0. Lean verifies the discontinuity and the path classification. The transfer to rational approximation uses the published correspondence of Rivard-Cooke and Roy.",
+   "abstractSource": "zenodo",
+   "categories": [
+    "preprint",
+    "datascience",
+    "mathematics"
+   ],
+   "statusNote": "Preprint on Zenodo (v1.0.1, 15 December 2026, CC BY 4.0); not peer-reviewed. Supporting material in the linked GitHub repository. The authors' statement on the use of AI tools is on the Zenodo record.",
+   "pdf": "papers_pdfs/39/The spectrum of approximation by two-planes in dimension five.pdf",
+   "figures": [
+    {
+     "file": "papers/paper-39/fig1.png",
+     "caption": "Figure 1. Two optimal systems at 𝑎= 𝑎c.",
+     "page": 8
+    },
+    {
+     "file": "papers/paper-39/fig2.png",
+     "caption": "Figure 2. The new motion becomes legal at a tie.",
+     "page": 11
+    }
+   ],
+   "thumb": 0,
+   "links": [
+    {
+     "type": "code",
+     "label": "GitHub",
+     "row": "Supporting material (GitHub)",
+     "url": "https://github.com/Kohze/two-planes-dimension-five",
+     "aria": "Open two-planes-dimension-five on GitHub"
+    },
+    {
+     "type": "zenodo",
+     "label": "Zenodo",
+     "row": "Preprint on Zenodo",
+     "url": "https://zenodo.org/records/25255437",
+     "aria": "Open the Zenodo record: Approximation by two-planes in dimension five"
     }
    ]
   }

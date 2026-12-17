@@ -25,6 +25,21 @@ Since 25 Nov 2026 the redesign is on GitHub in repository `ciroyo/GlycosearchHP`
 
 **Live since 26 Nov 2026:** https://glycosearch.com/ serves the build of commit `8334471` (same site output as `master` at `3a39451`). It was uploaded by hand over SFTP from a clean clone into the web root `/sam/glycosearch` on `ssh.strato.de`; all 862 files of `dist/` were then downloaded from the live domain and are byte-identical. The upload only added and overwrote files (26 overwritten, nothing deleted); a full copy of the previous web root is kept outside the repository. The host allows SFTP only (no shell, no rsync). Since 2 Dec 2026 the web root has a one-line `.htaccess` (`ErrorDocument 404 /404.html`), uploaded by hand and not part of `dist/`: unknown addresses answer with status 404 and the site's own page. Not set up: automatic deployment from GitHub, the 301 rules of `htaccess.example`, and the `/api/ask` endpoint (static hosting; Ask Glycosearch uses the built-in website search).
 
+## Zenodo preprints, new categories, publications.bib (17 Dec 2026)
+
+Owner request. The 20 joint preprints of Robin Gounder and Samuel Schmidt on Zenodo are `paper-20` to `paper-39`.
+- `paper-20` to `paper-24` were SSRN entries; PDF, abstract, date, DOI and link are now those of the Zenodo record (addresses
+  of the pages unchanged; `paper-22` has a new title there). `paper-18` and `paper-19` stay on SSRN. New: ten biology papers
+  (25 to 34) and five mathematics papers (35 to 39). The other two Zenodo hits for "Schmidt, Samuel" are by other people.
+- PDFs as downloaded, md5 verified; list with sha256 in `check-data/zenodo-manifest-2026-12-17.json`. Page images as palette
+  PNGs: `python3 scripts/render-pages.py --palette 20 21 …`.
+- Categories Biology (17 papers) and Mathematics (5) next to Datascience (22); filters combine with AND. Research areas
+  "Data Science – Biology" (`#datascience`) and "Data Science – Mathematics" (`#datascience-mathematics`).
+- `dist/publications.bib`: 39 publications and the patent, written by `build.mjs`. Reference data of papers 1 to 19 in
+  `content/references.json` (Crossref), of the Zenodo preprints in `additions.json` and `bibliography.json`. A new paper
+  that is not on Zenodo needs an entry in `references.json`, otherwise the build stops. Keys do not change when papers are added.
+- About: Google Scholar after ResearchGate. CV regenerated: 37 works, mathematics as its own heading.
+
 ## Five more SSRN preprints (11 Dec 2026)
 
 Owner request: the five data science preprints that were new on the SSRN author page (entries 3 to 7 there) are on the site
@@ -48,7 +63,7 @@ node scripts/check-links.mjs   # external link status -> content/link-status.jso
 
 `check-data/` holds unchanged copies of the two independent reference files (link inventory of the old live site of 24 Nov 2026, file manifest of the files supplied on 25 Nov 2026), so a fresh checkout can run the full check. `--url` needs the running preview server.
 
-`check.mjs` verifies (state 25 Nov 2026, fourth round: 4595 checks without the optional arguments, 4731 with inventory, manifest and URL): 24 papers (14 from the live site, 10 added) and 4 projects,
+`check.mjs` verifies (state 25 Nov 2026, fourth round: 4595 checks without the optional arguments, 4731 with inventory, manifest and URL): 39 papers (14 from the live site, 25 added) and 4 projects,
 every action of the 2026-11-24 link inventory, PDFs and images byte-identical to the originals and to the Brain
 manifest, old URLs redirecting, the seven navigation entries, the icon-link rules (name, tooltip, no written URLs,
 no archive notes), the Protein ORIGAMI attribution, the glycan data model and its rendering (every residue, bond and

@@ -125,6 +125,7 @@ main { display: block; }
 .page-head { padding-top: var(--s8); padding-bottom: var(--s7); }
 .page-head h1 { max-width: 22ch; }
 .page-head .lead { margin-top: var(--s4); }
+.page-head.with-action { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: var(--s4) var(--s5); }
 .crumbs { font: 400 0.8rem var(--mono); color: var(--muted); margin-bottom: var(--s5); }
 .crumbs a { color: var(--muted); }
 

@@ -69,7 +69,7 @@ const I = {
 };
 // Browser tab icon: the same sugar ring as the brand mark; adapts to a dark browser UI.
 const FAVICON = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><rect width="24" height="24" rx="5.4" fill="#f96627"/><g transform="translate(12 12) scale(.8) translate(-12 -12)"><path d="M12 2.5l8.2 4.75v9.5L12 21.5l-8.2-4.75v-9.5z" fill="none" stroke="#fff" stroke-width="2.7" stroke-linejoin="round"/><circle cx="12" cy="12" r="3.6" fill="#fff"/></g></svg>'; // white ring on the brand orange; the PNG and ICO sizes come from scripts/make-icons.py
-I.preprint = I.wiki; I.ssrn = I.wiki;
+I.preprint = I.wiki; I.ssrn = I.wiki; I.zenodo = I.wiki;
 // Mouse pointer: small version of the Glycosearch sugar-ring logo. The ring is turned so that one corner
 // points up-left; that corner (3,3) is the hotspot and carries a solid tip.
 const CURSOR = '<svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 26 26"><g transform="translate(-2.6 -2.4) rotate(-45 12 12)"><path d="M12 3.200l7.600 4.400v8.800L12 20.800l-7.600-4.400V7.600z" fill="#fff" fill-opacity=".92" stroke="#fff" stroke-width="3.400" stroke-linejoin="round"/><path d="M12 3.200l7.600 4.400v8.800L12 20.800l-7.600-4.400V7.600z" fill="none" stroke="#1b1e23" stroke-width="1.500" stroke-linejoin="round"/><circle cx="12" cy="12" r="2.700" fill="#f96627"/></g><circle cx="3.2" cy="3.4" r="2.2" fill="#1b1e23" stroke="#fff" stroke-width="1"/></svg>';
@@ -239,7 +239,7 @@ const FAVICON_LINKS = `<link rel="icon" href="/favicon.ico?v=${ICON_V}" sizes="4
 const THEME_BOOT = `<script>(function(){var t=null;try{t=localStorage.getItem("gs-theme")}catch(e){}if(t!=="light"&&t!=="dark")t=window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.setAttribute("data-theme",t)})()</script>`;
 function layout({ url, title, description, body, current, head = "" }) {
   const full = title ? `${title} · Glycosearch` : `Glycosearch — ${C.site.tagline}`;
-  const cfg = { support: C.support, ask: C.ask, email: C.site.email, icons: Object.fromEntries(["pdf", "download", "app", "code", "manual", "press", "institution", "wiki", "gsoc", "link", "doi", "preprint", "ssrn", "patent", "soundOn", "soundOff", "play", "pause", "replay"].map((k) => [k, I[k]])) };
+  const cfg = { support: C.support, ask: C.ask, email: C.site.email, icons: Object.fromEntries(["pdf", "download", "app", "code", "manual", "press", "institution", "wiki", "gsoc", "link", "doi", "preprint", "ssrn", "zenodo", "patent", "soundOn", "soundOff", "play", "pause", "replay"].map((k) => [k, I[k]])) };
   const coffee = `<a class="icon-btn quiet coffee" href="${C.site.supportLink.url}" target="_blank" rel="noopener noreferrer" aria-label="${esc(C.site.supportLink.label)}" data-tip="${esc(C.site.supportLink.label)}">${I.coffee}</a>`;
   return `<!doctype html>
 <html lang="en">
@@ -453,12 +453,50 @@ page("/research/", {
 </div></section>`,
 });
 
+// publications.bib: every publication and the patent as BibTeX, written from the same data as the pages.
+// Older publications: content/references.json (Crossref); Zenodo preprints: additions.json + bibliography.json.
+const refs = rj(path.join(SITE, "content/references.json"));
+const bibEsc = (t) => String(t).replace(/[‐‑]/g, "-").replace(/–/g, "--").replace(/[‘’]/g, "'").replace(/([&%$#_])/g, "\\$1");
+// Styles may lowercase titles: protect names and abbreviations. In a Title Case title only words with inner capitals or digits.
+function bibTitle(t) {
+  const words = t.split(" "), cap = words.slice(1).filter((w) => /^\p{Lu}/u.test(w)).length, titleCase = cap > (words.length - 1) * 0.5;
+  return words.map((w, i) => {
+    const e = bibEsc(w), inner = w.split("-").some((x) => /^.+\p{Lu}/u.test(x)) || (/\d/.test(w) && /\p{L}/u.test(w));
+    return inner || (!titleCase && i > 0 && /^\p{Lu}/u.test(w)) ? `{${e}}` : e;
+  }).join(" ");
+}
+const MONTHS = ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"];
+function bibRecord(type, key, fields) {
+  return `@${type}{${key},\n${fields.filter(([, v]) => v !== undefined && v !== null && v !== "").map(([k, v]) => `  ${k.padEnd(12)} = ${k === "month" ? v : `{${v}}`}`).join(",\n")}\n}`;
+}
+const bibKeys = new Set(); // keys are given in publication order, so a new paper never changes an existing key
+function bibKey(author, year, title) {
+  const plain = (x) => x.normalize("NFKD").replace(/[^A-Za-z0-9]/g, "");
+  const word = title.split(/[\s\-–]+/).map(plain).find((w) => w.length > 3 && !/^(When|Does|Testing|With|From|Their|Readily)$/i.test(w)) || "entry";
+  const base = `${plain(author.split(",")[0])}${year || ""}${word}`; let k = base, i = 98;
+  while (bibKeys.has(k.toLowerCase())) k = base + String.fromCharCode(i++);
+  bibKeys.add(k.toLowerCase()); return k;
+}
+function bibOf(p) {
+  const r = refs[p.id], url = C.site.origin + p.url;
+  if (r) return bibRecord(r.type, bibKey(r.authors[0], r.year, r.title), [["author", r.authors.map(bibEsc).join(" and ")], ["title", bibTitle(r.title)], ["journal", r.journal && bibEsc(r.journal)], ["booktitle", r.booktitle], ["editor", r.editors?.join(" and ")], ["edition", r.edition], ["series", r.series], ["howpublished", r.howpublished || (r.type === "misc" ? `\\url{${url}}` : "")], ["volume", r.volume], ["number", r.number], ["pages", r.pages], ["publisher", r.publisher], ["address", r.address], ["year", r.year], ["doi", r.doi], ["url", r.doi ? "https://doi.org/" + r.doi : url], ["note", r.note]]);
+  const b = p.bib;
+  if (b.journal !== "Zenodo") throw new Error("no reference data for " + p.id);
+  return bibRecord("misc", bibKey("Gounder", b.year, p.title), [["author", "Gounder, Robin and Schmidt, Samuel"], ["title", bibTitle(p.title)], ["howpublished", "Zenodo preprint"], ["publisher", "Zenodo"], ["version", b.version], ["year", b.year], ["month", MONTHS[+b.dateIso.split("-")[1] - 1]], ["doi", b.doi], ["url", "https://doi.org/" + b.doi]]);
+}
+const bibPatent = (p) => bibRecord("misc", bibKey(p.inventors[0].split(" ").pop(), p.year, p.title), [["author", p.inventors.map((n) => { const w = n.split(" "); return `${w.pop()}, ${w.join(" ")}`; }).join(" and ")], ["title", bibTitle(p.title)], ["howpublished", `European Patent ${p.number}`], ["year", p.year], ["month", MONTHS[+p.granted.iso.split("-")[1] - 1]], ["url", C.site.origin + p.url], ["note", `Proprietor: ${bibEsc(p.proprietor)}`]]);
+const bibtex = `% Publications of Dr. Samuel Schmidt, ${C.site.origin}/publications/\n% ${papers.length} publications and ${patents.length} patent, UTF-8. Preprints are not peer-reviewed.\n\n${[...papers].sort((a, b) => a.n - b.n).map(bibOf).reverse().join("\n\n")}\n\n${patents.map(bibPatent).join("\n\n")}\n`;
+
 // Publications
 const chipGroup = (name, legend, map) => `<fieldset class="fg-${name}"><legend>${legend}</legend><div class="chips">${Object.entries(map).map(([k, l]) => `<button type="button" class="chip" aria-pressed="false" data-filter="${name}" data-value="${k}">${esc(l)}</button>`).join("")}</div></fieldset>`;
 page("/publications/", {
   title: "Publications", current: "/publications/",
   description: `All ${papers.length} publications and ${patents.length} patent on Glycosearch with PDF downloads, web apps and source code.`,
-  body: `${head1("Publications", `${papers.length} publications and ${patents.length} patent`)}
+  body: `<div class="wrap page-head with-action">
+  <div><p class="kicker">Publications</p>
+  <h1>${papers.length} publications and ${patents.length} patent</h1></div>
+  <a class="btn ghost bib" href="/publications.bib" download="publications.bib" aria-label="Download all ${papers.length} publications and ${patents.length} patent as BibTeX (publications.bib)" data-tip="All references: publications.bib"><span>BibTeX</span>${I.download}</a>
+</div>
 <div class="wrap">
   <form class="toolbar" id="pub-filter" role="search" aria-label="Filter publications">
     <div class="search-field">${I.search}<label class="sr" for="pub-q">Search publications</label><input id="pub-q" name="q" type="search" placeholder="Search — e.g. heparan sulfate, GFP, Frapbot, CRISPR" autocomplete="off"></div>
@@ -712,6 +750,7 @@ for (const [id, t] of Object.entries(fulltextSrc)) if (byId[id]) fulltext[id] = 
 fs.rmSync(DIST, { recursive: true, force: true });
 fs.mkdirSync(DIST, { recursive: true });
 const out = (rel, data) => { const f = path.join(DIST, rel); fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, data); };
+out("publications.bib", bibtex);
 const copied = [];
 function copyTree(rel, from = LEGACY) {
   const src = path.join(from, rel);

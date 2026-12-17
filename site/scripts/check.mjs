@@ -28,11 +28,12 @@ const rj = (rel) => JSON.parse(fs.readFileSync(path.join(SITE, rel), "utf8"));
 const legacy = rj("content/legacy-extract.json"), C = rj("content/site.json"), additions = rj("content/additions.json"), G = rj("content/glycans.json"), notes = rj("content/link-notes.json");
 const inv = arg("inventory") ? JSON.parse(fs.readFileSync(arg("inventory"), "utf8")) : null;
 const manifest = arg("manifest") ? JSON.parse(fs.readFileSync(arg("manifest"), "utf8")) : null;
-// the five SSRN preprints of 2026-12-11 have their own manifest in the repository (file name, SSRN id, sha256 of the download)
-if (manifest) manifest.files.push(...JSON.parse(fs.readFileSync(path.join(SITE, "check-data/ssrn-manifest-2026-12-11.json"), "utf8")).files);
+// the 20 Zenodo preprints (2026-12-17) have their own manifest in the repository (file name, record, sha256 of the download)
+const ZEN = JSON.parse(fs.readFileSync(path.join(SITE, "check-data/zenodo-manifest-2026-12-17.json"), "utf8")).files;
+if (manifest) manifest.files.push(...ZEN);
 
 const pagesMeta = JSON.parse(fs.readFileSync(path.join(ADD, "pages/pages.json"), "utf8"));
-const EXPECTED_PAGES = { "paper-15": 37, "paper-16": 13, "paper-17": 18, "paper-18": 28, "paper-19": 26, "paper-20": 55, "paper-21": 16, "paper-22": 22, "paper-23": 42, "paper-24": 15 }; // owner order, checked against the PDFs
+const EXPECTED_PAGES = { "paper-15": 37, "paper-16": 13, "paper-17": 18, "paper-18": 28, "paper-19": 26, ...Object.fromEntries(ZEN.map((f, k) => ["paper-" + (20 + k), f.pages])) }; // owner order, checked against the PDFs
 let pass = 0; const fails = [];
 const ok = (cond, name, detail = "") => { if (cond) pass++; else fails.push(name + (detail ? " — " + detail : "")); };
 const read = (rel) => fs.readFileSync(path.join(DIST, rel), "utf8");
@@ -55,9 +56,9 @@ const added = additions.papers;
 const biblio = rj("content/bibliography.json");
 const items = [...legacy.papers.map((p) => ["paper", p, C.papers[p.id], "/publications/", true]), ...added.map((p) => ["paper", p, C.papers[p.id], "/publications/", false]), ...legacy.projects.map((p) => ["project", p, C.projects[p.id], "/projects/", true])];
 ok(legacy.papers.length === 14, "14 papers preserved from the live site", String(legacy.papers.length));
-ok(added.length === 10, "10 added papers (5 on 2026-11-25, 5 SSRN preprints on 2026-12-11)", String(added.length));
+ok(added.length === 25, "25 added papers (5 on 2026-11-25, 20 Zenodo preprints on 2026-12-17)", String(added.length));
 ok(legacy.projects.length === 4, "4 projects in content base", String(legacy.projects.length));
-ok(new Set(items.map((i) => i[1].id)).size === 28 && new Set(items.map((i) => i[2].slug)).size === 28, "28 entries with unique ids and slugs");
+ok(new Set(items.map((i) => i[1].id)).size === 43 && new Set(items.map((i) => i[2].slug)).size === 43, "43 entries with unique ids and slugs");
 let actionCount = 0, projectActionCount = 0;
 const pages = {};
 for (const [kind, it, over, base, isLegacy] of items) {
@@ -126,7 +127,7 @@ if (manifest) for (const f of ["Glycome.jpg", "Glycomics.jpg", "Text nomenclatur
 }
 { // the two Datascience papers and the category
   const ds = added.filter((p) => p.categories.includes("datascience"));
-  ok(ds.length === 7 && ds.every((p) => p.authors === "Robin Gounder, Samuel Schmidt"), "seven Datascience papers, authors Robin Gounder and Samuel Schmidt");
+  ok(ds.length === 22 && ds.every((p) => p.authors === "Robin Gounder, Samuel Schmidt"), "22 Datascience papers, authors Robin Gounder and Samuel Schmidt");
   ok(ds.some((p) => p.links.some((l) => l.url === "https://github.com/Kohze/norf-guide-selection") && /^Guide selection/.test(p.title)) && ds.some((p) => p.links.some((l) => l.url === "https://github.com/Kohze/microprotein-score-transfer") && /^Experimental context/.test(p.title)), "each Datascience paper carries its own repository");
 }
 
@@ -175,9 +176,22 @@ section("Overview pages and navigation");
 const pubs = read("publications/index.html"), soft = read("software/index.html"), proj = read("projects/index.html"), learn = read("learning/index.html"), home = read("index.html"), about = read("about/index.html"), research = read("research/index.html");
 for (const p of [...legacy.papers, ...added]) ok(pubs.includes(esc(p.title)), `publications lists ${p.id}`);
 { const list = pubs.slice(pubs.indexOf('id="pubs"'), pubs.indexOf('id="patents"')), pat = pubs.slice(pubs.indexOf('id="patents"'));
-  ok((list.match(/class="pub"/g) || []).length === 24 && (pat.match(/class="pub"/g) || []).length === 1, "publications: 24 scientific rows and, separately, 1 patent row"); }
-ok(pubs.includes('data-filter="topic" data-value="datascience">Datascience</button>') && (pubs.match(/data-cats="[^"]*\bdatascience\b/g) || []).length === 7, "Datascience is its own filter and matches seven rows");
-ok(pubs.includes('data-value="preprint">Preprint</button>') && (pubs.match(/data-cats="[^"]*\bpreprint\b/g) || []).length === 9, "Preprint filter matches the nine preprints");
+  ok((list.match(/class="pub"/g) || []).length === 39 && (pat.match(/class="pub"/g) || []).length === 1, "publications: 39 scientific rows and, separately, 1 patent row"); }
+ok(pubs.includes('data-filter="topic" data-value="datascience">Datascience</button>') && (pubs.match(/data-cats="[^"]*\bdatascience\b/g) || []).length === 22, "Datascience is its own filter and matches 22 rows");
+{ const rowsOf = (k) => (pubs.match(new RegExp(`data-cats="[^"]*\\b${k}\\b`, "g")) || []).length;
+  ok(/data-value="datascience">Datascience<\/button><button[^>]*data-filter="topic" data-value="biology">Biology<\/button><button[^>]*data-filter="topic" data-value="mathematics">Mathematics<\/button>/.test(pubs), "Category offers Biology and Mathematics next to Datascience");
+  ok(rowsOf("biology") === 17 && rowsOf("mathematics") === 5, "Biology matches 17 rows, Mathematics 5", rowsOf("biology") + "/" + rowsOf("mathematics")); }
+{ // Zenodo instead of SSRN, research areas, BibTeX (owner order of 2026-12-17)
+  const zen = added.filter((p) => +p.id.slice(6) >= 20), res = read("research/index.html");
+  ok(zen.length === 20 && zen.every((p, i) => p.links.some((l) => l.type === "zenodo" && l.url === "https://zenodo.org/records/" + ZEN[i].zenodo) && !p.links.some((l) => l.type === "ssrn") && biblio[p.id].doi === ZEN[i].doi && biblio[p.id].journal === "Zenodo"), "the 20 joint preprints link their Zenodo record and DOI, no SSRN link");
+  ok(zen.every((p, i) => sha(path.join(ADD, p.pdf)) === ZEN[i].sha256), "their PDFs are the Zenodo files (sha256)");
+  for (const [id, t, n] of [["datascience", "Data Science – Biology", 17], ["datascience-mathematics", "Data Science – Mathematics", 5]]) { const a = res.indexOf(`id="${id}"`), part = res.slice(a, res.indexOf("</ul>", a)); ok(a > 0 && part.includes(`>${t}</h2>`) && (part.match(/<li>/g) || []).length === n && read("index.html").includes(`<a href="/research/#${id}">${t}</a>`), `research area "${t}" with ${n} papers, also listed on Home`); }
+  const bib = read("publications.bib"), recs = bib.split(/\n(?=@)/).slice(1), keys = recs.map((r) => /^@\w+\{([^,]+),/.exec(r)?.[1]);
+  ok(recs.length === 40 && new Set(keys.map((k) => k.toLowerCase())).size === 40 && keys.every((k) => /^[A-Za-z][A-Za-z0-9]+$/.test(k)), "publications.bib: 39 publications and the patent, unique plain keys");
+  ok(recs.every((r) => (r.match(/(?<!\\)\{/g) || []).length === (r.match(/(?<!\\)\}/g) || []).length && /\n  author +=/.test(r) && /\n  title +=/.test(r) && !/undefined|null|\[object/.test(r)), "publications.bib: balanced braces, author and title in every record");
+  for (const p of items.filter((i) => i[1].id.startsWith("paper-")).map((i) => i[1])) if (biblio[p.id]?.doi) ok(recs.filter((r) => r.includes(`= {${biblio[p.id].doi}}`)).length === 1, `${p.id}: DOI once in publications.bib`);
+  ok(/<a class="btn ghost bib" href="\/publications\.bib" download="publications\.bib"/.test(pubs), "publications page offers publications.bib as a download"); }
+ok(pubs.includes('data-value="preprint">Preprint</button>') && (pubs.match(/data-cats="[^"]*\bpreprint\b/g) || []).length === 24, "Preprint filter matches the 24 preprints");
 for (const p of legacy.projects) { ok(proj.includes(esc(p.title)), `projects page lists ${p.id}`); for (const a of p.actions) ok(proj.includes(`href="${esc(a.url)}"`), `projects page: ${p.id} ${a.legacyLabel}`); ok(proj.includes(`href="${fileUrl(p.pdf.path)}"`), `projects page: ${p.id} PDF`); ok(!soft.includes(esc(p.title) + "</a></h3>"), `software page has no project card for ${p.id}`); }
 for (const u of ["http://frapbot.kohze.com", "https://github.com/Kohze/Frapbot", "https://frapbotbeta.shinyapps.io/peptify/", "https://github.com/Kohze/Peptify.git", "https://github.com/Kohze/norf-guide-selection", "https://github.com/Kohze/microprotein-score-transfer"]) ok(soft.includes(`href="${esc(u)}"`), "software page: " + u);
 for (const [f, t] of [["papers.html", "/publications/"], ["projects.html", "/projects/"], ["about.html", "/about/"], ["links.html", "/learning/"], ["presentations.html", "/publications/"], ["resources/index.html", "/learning/"]]) ok(read(f).includes("url=" + t), `old page /${f} redirects to ${t}`);
@@ -209,7 +223,7 @@ ok(learn.includes(esc(C.nomenclatureText.combined)) && /^Examples of symbol nome
 ok(learn.includes('data-zoom="/media/home-figure.jpg"'), "in vivo image visible on Learning");
 ok((learn.match(/class="nomen-map"/g) || []).length === 1 && (learn.match(/data-rgb=/g) || []).length === 18, "symbol chart: 18 interactive symbols");
 ok(learn.includes('href="https://web.archive.org/web/20200214171222/http://www.functionalglycomics.org:80/static/consortium/Nomenclature.shtml"'), "nomenclature reference links the archived page as a normal link");
-{ const d = learn.slice(learn.indexOf('id="downloads"')); ok((d.match(/ download /g) || []).length === 30, "downloads: 28 entry PDFs + manual + CV", String((d.match(/ download /g) || []).length)); }
+{ const d = learn.slice(learn.indexOf('id="downloads"')); ok((d.match(/ download /g) || []).length === 45, "downloads: 43 entry PDFs + manual + CV", String((d.match(/ download /g) || []).length)); }
 
 // 6. Glycan model and its rendering
 section("N-/O-glycan model");
@@ -400,7 +414,7 @@ for (const [q, want, acts] of Q) {
 { const r = search(index, "ETH Zurich FRAP and FLIP resource"); const kinds = r.hits.map((h) => byId[h.id].kind); ok(kinds.includes("resource") && kinds.includes("paper"), "ETH question distinguishes reference from paper", kinds.join(",")); }
 { const r = search(index, "curriculum vitae contact"); ok(r.hits[0]?.id === "page-about", "CV/contact → about page", r.hits[0]?.id); ok(/samuel@vaionex\.com/.test(byId["page-about"].keywords) && !JSON.stringify(idx).includes("samuel@glycosearch.com"), "index carries the current contact address only"); }
 for (const e of idx.entries) { ok(["paper", "project", "resource", "profile", "tool", "patent"].includes(e.kind), "index kind valid " + e.id); for (const a of [...e.actions, ...((e.applied && e.applied.actions) || [])]) ok(typeof a.aria === "string" && a.aria.length > 8 && !/web\.archive\.org|https?:/.test(a.aria + a.label), `index action named without URL text: ${e.id} ${a.type}`); }
-ok(idx.entries.filter((e) => e.kind === "paper").length === 24 && idx.entries.filter((e) => e.kind === "project").length === 4 && idx.entries.filter((e) => e.kind === "tool").length === 1, "index has 24 papers + 4 projects + 1 applied application");
+ok(idx.entries.filter((e) => e.kind === "paper").length === 39 && idx.entries.filter((e) => e.kind === "project").length === 4 && idx.entries.filter((e) => e.kind === "tool").length === 1, "index has 39 papers + 4 projects + 1 applied application");
 ok(Object.keys(ft).filter((k) => /^paper-1[5-9]$/.test(k)).length === 5, "full text of the five new papers is searchable");
 ok(!/Tegment|Relysia|Satolearn|TimeSeal|respora\.com/i.test(JSON.stringify(idx)), "index free of excluded products and of the Respora link");
 
@@ -430,7 +444,7 @@ section("Round 2: home video, footer, brand, patent, chapter, CV, profile, filte
   ok(/const ended = st === 0;/.test(js) && /classList\.toggle\("ended", ended\)/.test(js) && /seekTo\(0, true\)/.test(js) && /\.video-frame\.yt\.ended iframe \{ visibility: hidden; \}/.test(read("assets/site/styles.css")) && hero.includes('class="yt-poster"'), "home video: after the end the player is taken out of view, a poster with Replay is shown; replay only on request");
   ok(!/loop: 1|setInterval\([^)]*playVideo/.test(js), "home video script: no forced restart");
   const facts = home.slice(home.indexOf('class="facts"'), home.indexOf("</div>", home.indexOf('class="facts"')));
-  ok(/<a href="\/publications\/ep3360891b1-cell-penetrating-peptides-of-human-origin\/"><b>1<\/b><span>patent<\/span><\/a>/.test(facts) && !/glycan symbols/.test(facts) && /<b>24<\/b><span>publications/.test(facts), "home facts: '1 patent' links to the patent entry; 24 publications counted separately; '18 glycan symbols' gone");
+  ok(/<a href="\/publications\/ep3360891b1-cell-penetrating-peptides-of-human-origin\/"><b>1<\/b><span>patent<\/span><\/a>/.test(facts) && !/glycan symbols/.test(facts) && /<b>39<\/b><span>publications/.test(facts), "home facts: '1 patent' links to the patent entry; 39 publications counted separately; '18 glycan symbols' gone");
   ok((home.match(/data-rgb=/g) || []).length === 18, "home playground keeps all 18 symbols of the chart");
 }
 { // footer, brand, favicon, theme on every page
@@ -488,7 +502,7 @@ section("Round 2: home video, footer, brand, patent, chapter, CV, profile, filte
   ok(ph.includes("<h1>Cell penetrating peptides of human origin</h1>") && t.includes("EP 3 360 891 B1") && t.includes("Karlsruher Institut für Technologie") && t.includes("18156770.2") && t.includes("14 February 2017 (EP 17156097)") && t.includes("14 February 2018") && t.includes("30 March 2022 (Bulletin 2022/13)"), "patent page: number, title, proprietor, application, priority, filing and grant dates");
   ok(t.includes("The patent describes dermcidin-derived cell-penetrating peptides of human origin for transporting cargo molecules into cells.") && t.includes("no statement about the current legal status") && !/sole owner|in force|safe|effective treatment|clinical/i.test(t), "patent page: factual description, no legal-status, efficacy or safety claim");
   ok(ph.includes('href="https://worldwide.espacenet.com/patent/search/family/058056980/publication/EP3360891B1?q=EP3360891B1"') && ph.includes('aria-label="Open patent EP3360891B1 on Espacenet"') && ph.includes('href="https://patentimages.storage.googleapis.com/f2/42/a6/014998e9fedb1a/EP3360891B1.pdf"'), "patent page: Espacenet and specification as icon links");
-  ok(pubs.includes('id="patents"') && pubs.includes(">Patents</h2>") && pubs.includes('data-cats="patent"') && pubs.includes(`href="/publications/${P1.slug}/"`) && /24 publications and 1 patent/.test(text(pubs)), "publications page: own Patents list, counted apart from the 24 publications");
+  ok(pubs.includes('id="patents"') && pubs.includes(">Patents</h2>") && pubs.includes('data-cats="patent"') && pubs.includes(`href="/publications/${P1.slug}/"`) && /39 publications and 1 patent/.test(text(pubs)), "publications page: own Patents list, counted apart from the 39 publications");
   ok(idx.entries.filter((e) => e.kind === "patent").length === 1 && !idx.entries.some((e) => e.kind === "paper" && /EP3360891/.test(JSON.stringify(e))), "search index: one patent entry, not counted as a paper");
   for (const q of ["patent", "EP3360891B1", "dermcidin cell-penetrating peptides patent", "espacenet"]) { const r = search(index, q); ok(r.hits[0]?.id === "patent-01", `"${q}" → patent-01`, r.hits[0]?.id || "no hit"); }
   { const r = search(index, "patent"), d = describe(r, byId); ok(/the patent “Cell penetrating peptides of human origin”/.test(d.say), "research chat names it as a patent", d.say); }
@@ -512,10 +526,10 @@ section("Round 2: home video, footer, brand, patent, chapter, CV, profile, filte
 { // profile round 2
   const side = about.slice(about.indexOf('class="portrait"'), about.indexOf('class="prose"'));
   ok(!side.includes("data-support-open") && !/Support chat/.test(text(side)) && about.includes("data-support-open"), "portrait: no support-chat button; the global support access remains");
-  const WANT = [["Publons", "https://publons.com/researcher/1750018/dr-samuel-schmidt/"], ["ORCID", "https://orcid.org/0000-0001-9001-7970"], ["ResearchGate", "https://www.researchgate.net/profile/Samuel-Schmidt-4"], ["SSRN", "https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=13836088"], ["LinkedIn", "https://www.linkedin.com/in/samuel-schmidt/"], ["GitHub", "https://github.com/ciroyo"], ["Bluesky", "https://bsky.app/profile/glycomics.bsky.social"], ["X", "https://x.com/glycosylation"], ["Reddit", "https://www.reddit.com/user/Glycomics"], ["YouTube", "https://www.youtube.com/channel/UCZqqeWlCJnn1w35Ndttlu4Q"], ["Twetch", "https://twetch.app/u/14002"], ["Linktree", "https://linktr.ee/glycomics"]];
+  const WANT = [["Publons", "https://publons.com/researcher/1750018/dr-samuel-schmidt/"], ["ORCID", "https://orcid.org/0000-0001-9001-7970"], ["ResearchGate", "https://www.researchgate.net/profile/Samuel-Schmidt-4"], ["Google Scholar", "https://scholar.google.com/citations?hl=en&user=YrCkojYAAAAJ"], ["SSRN", "https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=13836088"], ["LinkedIn", "https://www.linkedin.com/in/samuel-schmidt/"], ["GitHub", "https://github.com/ciroyo"], ["Bluesky", "https://bsky.app/profile/glycomics.bsky.social"], ["X", "https://x.com/glycosylation"], ["Reddit", "https://www.reddit.com/user/Glycomics"], ["YouTube", "https://www.youtube.com/channel/UCZqqeWlCJnn1w35Ndttlu4Q"], ["Twetch", "https://twetch.app/u/14002"], ["Linktree", "https://linktr.ee/glycomics"]];
   const got = [...side.slice(side.indexOf('class="profiles"')).matchAll(/<li><a href="([^"]+)" target="_blank" rel="noopener noreferrer">([^<]+)<\/a><\/li>/g)].map((m) => [m[2], m[1].replace(/&amp;/g, "&")]);
   ok(JSON.stringify(got) === JSON.stringify(WANT), "profile links: the twelve targets in the owner's order", got.map((g) => g[0]).join(", "));
-  ok(!/>Twitter</.test(about) && got[7]?.[0] === "X" && !/twitter\.com/.test(about), "X instead of Twitter, same account");
+  ok(!/>Twitter</.test(about) && got[8]?.[0] === "X" && !/twitter\.com/.test(about), "X instead of Twitter, same account");
   // Round 3: image marks only, one variant per theme, no plate (was: Cornell wordmark logo, Radboudumc wordmark, Vaionex wordmark on plates)
   const L = C.profile.logos, tl = about.slice(about.indexOf('class="timeline"'));
   const rows = [...tl.matchAll(/<li><div class="when"><span>([^<]+)<\/span>(?:<span class="org-logo" style="--h:(\d+)px"><img class="on-light" src="\/assets\/site\/logos\/([^"]+)" width="\d+" height="\d+" alt="([^"]+)"[^>]*><img class="on-dark" src="\/assets\/site\/logos\/([^"]+)" width="\d+" height="\d+" alt="[^"]+"[^>]*><\/span>)?<\/div><div><h3>([^<]+)<\/h3>/g)].map((m) => ({ when: m[1], light: m[3], dark: m[5], alt: m[4], role: m[6] }));
@@ -578,8 +592,8 @@ section("Round 2: home video, footer, brand, patent, chapter, CV, profile, filte
   const cv = rj("content/cv.json");
   for (const [name, t] of [["PDF source", src], ["DOCX", docx]]) {
     ok(t.includes("an AI and blockchain development and data science company") && t.includes("Co-Founder, CFO, Product Lead and Data Scientist") && t.includes("2020 – present") && t.includes("samuel@vaionex.com") && !/biotech|cornell\.edu|Datascience and biotech/i.test(t), `CV ${name}: Vaionex description, roles, period and contact are current`);
-    for (const k of ["journal", "chapter", "preprints", "datascience"]) for (const e of cv.publications[k].items) ok(t.includes(e.title.replace(/\.$/, "")) && (e.doi ? t.includes(e.doi) : !t.includes("doi:undefined")), `CV ${name}: ${e.id} listed with DOI under "${cv.publications[k].heading}"`);
-    const pos = (h) => t.indexOf(h), J = pos("Peer-reviewed journal articles"), B = pos("Book chapter"), Pp = pos("Preprints (not peer-reviewed)"), D = pos("Data science preprints (not peer-reviewed)"), Pa = Math.max(t.indexOf("PATENT"), t.indexOf("Patent\n"), t.lastIndexOf("Patent "));
+    for (const k of ["journal", "chapter", "preprints", "datascience", "mathematics"]) for (const e of cv.publications[k].items) ok(t.includes(e.title.replace(/\.$/, "")) && (e.doi ? t.includes(e.doi) : !t.includes("doi:undefined")), `CV ${name}: ${e.id} listed with DOI under "${cv.publications[k].heading}"`);
+    const pos = (h) => t.indexOf(h), J = pos("Peer-reviewed journal articles"), B = pos("Book chapter"), Pp = pos("Preprints (not peer-reviewed)"), D = pos("Data science preprints: biology (not peer-reviewed)"), Pa = Math.max(t.indexOf("PATENT"), t.indexOf("Patent\n"), t.lastIndexOf("Patent "));
     const within = (title, a, b) => { const i = t.indexOf(title); return i > a && (b < 0 || i < b); };
     ok(J > -1 && B > J && Pp > B && D > Pp, `CV ${name}: rubrics journal articles, book chapter, preprints, data science preprints in this order`);
     ok(within("The surface stress of biomedical silicones", J, B) && within("Methods to Study the Role of the Glycocalyx", B, Pp) && within("Glycocalyx-mediated Cell Adhesion and Migration", Pp, D) && within("Recombinant manufacturing of multispecies biolubricants", Pp, D) && within("Guide Selection Transfers Depletion Effects", D, -1) && within("Experimental Context Limits Transfer", D, -1), `CV ${name}: the five new works sit in the right rubrics; preprints are not labelled journal articles`);
@@ -589,8 +603,8 @@ section("Round 2: home video, footer, brand, patent, chapter, CV, profile, filte
     ok(!/in preparation|submitted/i.test(t) && (t.match(/Glycocalyx-mediated Cell Adhesion and Migration/g) || []).length === 1, `CV ${name}: the former 'submitted' manuscript appears once, as the bioRxiv preprint`);
     ok(t.includes("German (native), English (professional), Swedish (basic)") && t.includes("KIC Postdoctoral Fellow") && t.includes("2018 – 2022"), `CV ${name}: languages and KIC fellowship 2018–2022`);
   }
-  const n = ["journal", "chapter", "preprints", "datascience"].reduce((a, k) => a + cv.publications[k].items.length, 0);
-  ok(n === 22 && new Set(["journal", "chapter", "preprints", "datascience"].flatMap((k) => cv.publications[k].items.map((e) => e.id))).size === 22, "CV lists 22 works once each (of the website entries, minus the Synfacts highlight, cited under its paper, and the abstract without bibliographic data)");
+  const n = ["journal", "chapter", "preprints", "datascience", "mathematics"].reduce((a, k) => a + cv.publications[k].items.length, 0);
+  ok(n === 37 && new Set(["journal", "chapter", "preprints", "datascience", "mathematics"].flatMap((k) => cv.publications[k].items.map((e) => e.id))).size === 37, "CV lists 37 works once each (of the website entries, minus the Synfacts highlight, cited under its paper, and the abstract without bibliographic data)");
   ok(about.includes('href="/assets/CV.pdf"') && learn.includes('href="/assets/CV.pdf"'), "CV button and downloads list point to the updated file");
 }
 { // Thr/Ser on the general core button, everywhere the widget is used
@@ -705,14 +719,14 @@ section("Round 4: SPAAC sources, quiet buttons, centred marks, profile wording, 
   for (const [k, [t, list]] of Object.entries(need)) { const miss = list.filter((x) => !t.includes(x)); ok(miss.length === 0, `profile content kept after the edit: ${k} (${list.length} items)`, miss.join(" | ")); }
   ok(P4.career.every((p) => about.includes(`<p>${esc(p)}</p>`)) && P4.experience.every((x) => about.includes(`<p>${esc(x.text)}</p>`)), "profile: the page shows exactly the edited wording");
   ok(!/biotech|consult/i.test(P4.career.join(" ") + P4.experience.map((x) => x.text).join(" ")) && !/Tegment|Relysia|Satolearn|TimeSeal/.test(about), "profile: no biotech wording, excluded products stay excluded");
-  // E. all 18 symbols on the home card, all twelve profile links
+  // E. all 18 symbols on the home card, all thirteen profile links
   { const card = /<span class="mini-chart">([\s\S]*?)<\/span>\s*<\/span>/.exec(home)?.[1] ?? /<span class="mini-chart">([\s\S]*?)<\/span>/.exec(home)[1];
     const n = (home.slice(home.indexOf('class="mini-chart"')).split("</a>")[0].match(/<svg class="sym"/g) || []).length;
     ok(n === 18 && G4.chart.symbols.length === 18, "home card Symbol nomenclature renders all 18 symbols", String(n));
     ok(/\.mini-chart \{[^}]*repeat\(6, 1fr\)/.test(css), "home card: 6 x 3 grid like the chart on Learning");
     ok(!/18 glycan symbols/.test(text(home)) && /1\s*patent/i.test(text(home)), "home: no '18 glycan symbols' figure, '1 patent' stays"); void card; }
   { const links = [...(/<ul class="profiles"[^>]*>([\s\S]*?)<\/ul>/.exec(about)[1]).matchAll(/<a href="([^"]+)"[^>]*>([^<]+)<\/a>/g)].map((m) => m[2]);
-    ok(links.join(",") === "Publons,ORCID,ResearchGate,SSRN,LinkedIn,GitHub,Bluesky,X,Reddit,YouTube,Twetch,Linktree", "all twelve profile links, in the given order", links.join(",")); }
+    ok(links.join(",") === "Publons,ORCID,ResearchGate,Google Scholar,SSRN,LinkedIn,GitHub,Bluesky,X,Reddit,YouTube,Twetch,Linktree", "all thirteen profile links, in the given order", links.join(",")); }
   // F. one compact chat entry on every page; no dock, no wide header button
   for (const f of htmlFiles) { const h = read(f); if (!h.includes('id="ask"')) continue;
     const toggles = (h.match(/data-chat-toggle/g) || []).length, menu = /<div class="chat-menu" id="chat-menu" role="menu"[^>]*hidden>([\s\S]*?)<\/div>/.exec(h)?.[1] || "";

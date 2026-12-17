@@ -651,9 +651,9 @@
  },
  "paper-20": {
   "pdf": "papers_pdfs/20/Transcript-End Annotation Can Reverse the Inferred Ranking of Two Splice Acceptors at Mouse Dlk1.pdf",
-  "pdfSha256": "3ca0f96f4f469de69267775fd67cf1593f755b7d8df7a74b809cc33e96712481",
+  "pdfSha256": "1deafdc3ec366f5d5c9858e35847e13135940a3d7d0f65452ff91b1ad9aa896e",
   "dpi": 160,
-  "count": 55,
+  "count": 59,
   "pages": [
    {
     "file": "pages/paper-20/p-001.png",
@@ -929,14 +929,34 @@
     "file": "pages/paper-20/p-055.png",
     "w": 1323,
     "h": 1871
+   },
+   {
+    "file": "pages/paper-20/p-056.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-20/p-057.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-20/p-058.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-20/p-059.png",
+    "w": 1323,
+    "h": 1871
    }
   ]
  },
  "paper-21": {
   "pdf": "papers_pdfs/21/Distinguishing Internal Splice Choice from RNA End Usage in Developmental Transcript Switching.pdf",
-  "pdfSha256": "be9c5a191a2b0e33359a8eaa1097fcadeffe17ee7264d610b8a99f4c2cff45c7",
+  "pdfSha256": "051faa3f5c055bf793cbf27e05cefe0d192d3ed8865a7ad1d748ef1304762c34",
   "dpi": 160,
-  "count": 16,
+  "count": 17,
   "pages": [
    {
     "file": "pages/paper-21/p-001.png",
@@ -1017,14 +1037,19 @@
     "file": "pages/paper-21/p-016.png",
     "w": 1323,
     "h": 1871
+   },
+   {
+    "file": "pages/paper-21/p-017.png",
+    "w": 1323,
+    "h": 1871
    }
   ]
  },
  "paper-22": {
-  "pdf": "papers_pdfs/22/The Upstream Dlk1 Splice Donor Preferentially Joins the Distal Acceptor Pair in Fetal Mouse Liver RNA.pdf",
-  "pdfSha256": "69745f7096d0165da8698ab53df3f797088f648d12d1499437d5323dcd155d24",
+  "pdf": "papers_pdfs/22/Donor choice predicts distal splice acceptor use within fetal liver cells and across mouse Dlk1 RNA datasets.pdf",
+  "pdfSha256": "7794a850421e988e411994d8cad7209aa4a1471c121f262d90d79b34798928e4",
   "dpi": 160,
-  "count": 22,
+  "count": 34,
   "pages": [
    {
     "file": "pages/paper-22/p-001.png",
@@ -1135,14 +1160,74 @@
     "file": "pages/paper-22/p-022.png",
     "w": 1323,
     "h": 1871
+   },
+   {
+    "file": "pages/paper-22/p-023.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-22/p-024.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-22/p-025.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-22/p-026.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-22/p-027.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-22/p-028.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-22/p-029.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-22/p-030.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-22/p-031.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-22/p-032.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-22/p-033.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-22/p-034.png",
+    "w": 1323,
+    "h": 1871
    }
   ]
  },
  "paper-23": {
   "pdf": "papers_pdfs/23/Fn1 EDB Inclusion Falls after PRC2 Disruption and Recovers after EZH2 Reconstitution in Mouse Embryonic Stem Cells.pdf",
-  "pdfSha256": "e3936712ac71864d3ba0db49401230bd21b3d1377d14e6b99fd2abf4777d879f",
+  "pdfSha256": "499341326dddfade492b5307eaa21342b169c83e8ead790cb739adb64dfdf5f3",
   "dpi": 160,
-  "count": 42,
+  "count": 43,
   "pages": [
    {
     "file": "pages/paper-23/p-001.png",
@@ -1353,14 +1438,19 @@
     "file": "pages/paper-23/p-042.png",
     "w": 1323,
     "h": 1871
+   },
+   {
+    "file": "pages/paper-23/p-043.png",
+    "w": 1323,
+    "h": 1871
    }
   ]
  },
  "paper-24": {
   "pdf": "papers_pdfs/24/Do CpG Measurements Improve Developmental Exon-Inclusion Predictions beyond Earlier RNA.pdf",
-  "pdfSha256": "f5fc93b80f2d476f2a233509d6c218b662799a5d2e3f2edd97827aa09b069d5c",
+  "pdfSha256": "2d82009152e0f9d68ca88d559f9827bc57a83b9de4c9c526a8f8601f36775d06",
   "dpi": 160,
-  "count": 15,
+  "count": 16,
   "pages": [
    {
     "file": "pages/paper-24/p-001.png",
@@ -1434,6 +1524,1611 @@
    },
    {
     "file": "pages/paper-24/p-015.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-24/p-016.png",
+    "w": 1323,
+    "h": 1871
+   }
+  ]
+ },
+ "paper-25": {
+  "pdf": "papers_pdfs/25/Early redistribution of Dlk1 splice junctions and later enrichment of distal RNA during adipogenesis.pdf",
+  "pdfSha256": "421507a906ffa4fbf3dc7711abdf66e2b8a5ae7375e3ea044db464b80102a949",
+  "dpi": 160,
+  "count": 34,
+  "pages": [
+   {
+    "file": "pages/paper-25/p-001.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-25/p-002.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-25/p-003.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-25/p-004.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-25/p-005.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-25/p-006.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-25/p-007.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-25/p-008.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-25/p-009.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-25/p-010.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-25/p-011.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-25/p-012.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-25/p-013.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-25/p-014.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-25/p-015.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-25/p-016.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-25/p-017.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-25/p-018.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-25/p-019.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-25/p-020.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-25/p-021.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-25/p-022.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-25/p-023.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-25/p-024.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-25/p-025.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-25/p-026.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-25/p-027.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-25/p-028.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-25/p-029.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-25/p-030.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-25/p-031.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-25/p-032.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-25/p-033.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-25/p-034.png",
+    "w": 1323,
+    "h": 1871
+   }
+  ]
+ },
+ "paper-26": {
+  "pdf": "papers_pdfs/26/Developmental redistribution of RNA dosage after maternal IG-TRE deletion at the mouse Dlk1-Dio3 domain.pdf",
+  "pdfSha256": "107b9d1126e980598913e2f1aca1d22d1a5360e889a19a4c5182cbfcf49d7e3d",
+  "dpi": 160,
+  "count": 20,
+  "pages": [
+   {
+    "file": "pages/paper-26/p-001.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-26/p-002.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-26/p-003.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-26/p-004.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-26/p-005.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-26/p-006.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-26/p-007.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-26/p-008.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-26/p-009.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-26/p-010.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-26/p-011.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-26/p-012.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-26/p-013.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-26/p-014.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-26/p-015.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-26/p-016.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-26/p-017.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-26/p-018.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-26/p-019.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-26/p-020.png",
+    "w": 1323,
+    "h": 1871
+   }
+  ]
+ },
+ "paper-27": {
+  "pdf": "papers_pdfs/27/Can peptide measurements distinguish mouse DLK1 splice products that differ at the ACVR2B interface.pdf",
+  "pdfSha256": "054bba6a773485b8049426a662c304b1104553084a085edbda8c6bd650cc4b6e",
+  "dpi": 160,
+  "count": 16,
+  "pages": [
+   {
+    "file": "pages/paper-27/p-001.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-27/p-002.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-27/p-003.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-27/p-004.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-27/p-005.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-27/p-006.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-27/p-007.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-27/p-008.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-27/p-009.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-27/p-010.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-27/p-011.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-27/p-012.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-27/p-013.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-27/p-014.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-27/p-015.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-27/p-016.png",
+    "w": 1323,
+    "h": 1871
+   }
+  ]
+ },
+ "paper-28": {
+  "pdf": "papers_pdfs/28/Developmental transcript redistribution beneath a stable leading isoform in the mouse brain.pdf",
+  "pdfSha256": "945a1544856ef3a9ebeee5406b24e4f9f263343c1fee6925f0e8013ca26dad93",
+  "dpi": 160,
+  "count": 20,
+  "pages": [
+   {
+    "file": "pages/paper-28/p-001.png",
+    "w": 1360,
+    "h": 1760
+   },
+   {
+    "file": "pages/paper-28/p-002.png",
+    "w": 1360,
+    "h": 1760
+   },
+   {
+    "file": "pages/paper-28/p-003.png",
+    "w": 1360,
+    "h": 1760
+   },
+   {
+    "file": "pages/paper-28/p-004.png",
+    "w": 1360,
+    "h": 1760
+   },
+   {
+    "file": "pages/paper-28/p-005.png",
+    "w": 1360,
+    "h": 1760
+   },
+   {
+    "file": "pages/paper-28/p-006.png",
+    "w": 1360,
+    "h": 1760
+   },
+   {
+    "file": "pages/paper-28/p-007.png",
+    "w": 1360,
+    "h": 1760
+   },
+   {
+    "file": "pages/paper-28/p-008.png",
+    "w": 1360,
+    "h": 1760
+   },
+   {
+    "file": "pages/paper-28/p-009.png",
+    "w": 1360,
+    "h": 1760
+   },
+   {
+    "file": "pages/paper-28/p-010.png",
+    "w": 1360,
+    "h": 1760
+   },
+   {
+    "file": "pages/paper-28/p-011.png",
+    "w": 1360,
+    "h": 1760
+   },
+   {
+    "file": "pages/paper-28/p-012.png",
+    "w": 1360,
+    "h": 1760
+   },
+   {
+    "file": "pages/paper-28/p-013.png",
+    "w": 1360,
+    "h": 1760
+   },
+   {
+    "file": "pages/paper-28/p-014.png",
+    "w": 1360,
+    "h": 1760
+   },
+   {
+    "file": "pages/paper-28/p-015.png",
+    "w": 1360,
+    "h": 1760
+   },
+   {
+    "file": "pages/paper-28/p-016.png",
+    "w": 1360,
+    "h": 1760
+   },
+   {
+    "file": "pages/paper-28/p-017.png",
+    "w": 1360,
+    "h": 1760
+   },
+   {
+    "file": "pages/paper-28/p-018.png",
+    "w": 1360,
+    "h": 1760
+   },
+   {
+    "file": "pages/paper-28/p-019.png",
+    "w": 1360,
+    "h": 1760
+   },
+   {
+    "file": "pages/paper-28/p-020.png",
+    "w": 1360,
+    "h": 1760
+   }
+  ]
+ },
+ "paper-29": {
+  "pdf": "papers_pdfs/29/Testing first-exon and cassette coupling against original read sequences in mouse cortex.pdf",
+  "pdfSha256": "656ace5718fc11bedfc65c5b72193ea164f1a2366b9186a38c964461cc69ea0d",
+  "dpi": 160,
+  "count": 12,
+  "pages": [
+   {
+    "file": "pages/paper-29/p-001.png",
+    "w": 1360,
+    "h": 1760
+   },
+   {
+    "file": "pages/paper-29/p-002.png",
+    "w": 1360,
+    "h": 1760
+   },
+   {
+    "file": "pages/paper-29/p-003.png",
+    "w": 1360,
+    "h": 1760
+   },
+   {
+    "file": "pages/paper-29/p-004.png",
+    "w": 1360,
+    "h": 1760
+   },
+   {
+    "file": "pages/paper-29/p-005.png",
+    "w": 1360,
+    "h": 1760
+   },
+   {
+    "file": "pages/paper-29/p-006.png",
+    "w": 1360,
+    "h": 1760
+   },
+   {
+    "file": "pages/paper-29/p-007.png",
+    "w": 1360,
+    "h": 1760
+   },
+   {
+    "file": "pages/paper-29/p-008.png",
+    "w": 1360,
+    "h": 1760
+   },
+   {
+    "file": "pages/paper-29/p-009.png",
+    "w": 1360,
+    "h": 1760
+   },
+   {
+    "file": "pages/paper-29/p-010.png",
+    "w": 1360,
+    "h": 1760
+   },
+   {
+    "file": "pages/paper-29/p-011.png",
+    "w": 1360,
+    "h": 1760
+   },
+   {
+    "file": "pages/paper-29/p-012.png",
+    "w": 1360,
+    "h": 1760
+   }
+  ]
+ },
+ "paper-30": {
+  "pdf": "papers_pdfs/30/When does a first-exon junction identify a changing promoter in the developing mouse brain.pdf",
+  "pdfSha256": "cb4ce5c2062920ceced9b18058d3d1f8fdd70e454a51dbb248d3549cc021a1ec",
+  "dpi": 160,
+  "count": 19,
+  "pages": [
+   {
+    "file": "pages/paper-30/p-001.png",
+    "w": 1360,
+    "h": 1760
+   },
+   {
+    "file": "pages/paper-30/p-002.png",
+    "w": 1360,
+    "h": 1760
+   },
+   {
+    "file": "pages/paper-30/p-003.png",
+    "w": 1360,
+    "h": 1760
+   },
+   {
+    "file": "pages/paper-30/p-004.png",
+    "w": 1360,
+    "h": 1760
+   },
+   {
+    "file": "pages/paper-30/p-005.png",
+    "w": 1360,
+    "h": 1760
+   },
+   {
+    "file": "pages/paper-30/p-006.png",
+    "w": 1360,
+    "h": 1760
+   },
+   {
+    "file": "pages/paper-30/p-007.png",
+    "w": 1360,
+    "h": 1760
+   },
+   {
+    "file": "pages/paper-30/p-008.png",
+    "w": 1360,
+    "h": 1760
+   },
+   {
+    "file": "pages/paper-30/p-009.png",
+    "w": 1360,
+    "h": 1760
+   },
+   {
+    "file": "pages/paper-30/p-010.png",
+    "w": 1360,
+    "h": 1760
+   },
+   {
+    "file": "pages/paper-30/p-011.png",
+    "w": 1360,
+    "h": 1760
+   },
+   {
+    "file": "pages/paper-30/p-012.png",
+    "w": 1360,
+    "h": 1760
+   },
+   {
+    "file": "pages/paper-30/p-013.png",
+    "w": 1360,
+    "h": 1760
+   },
+   {
+    "file": "pages/paper-30/p-014.png",
+    "w": 1360,
+    "h": 1760
+   },
+   {
+    "file": "pages/paper-30/p-015.png",
+    "w": 1360,
+    "h": 1760
+   },
+   {
+    "file": "pages/paper-30/p-016.png",
+    "w": 1360,
+    "h": 1760
+   },
+   {
+    "file": "pages/paper-30/p-017.png",
+    "w": 1360,
+    "h": 1760
+   },
+   {
+    "file": "pages/paper-30/p-018.png",
+    "w": 1360,
+    "h": 1760
+   },
+   {
+    "file": "pages/paper-30/p-019.png",
+    "w": 1360,
+    "h": 1760
+   }
+  ]
+ },
+ "paper-31": {
+  "pdf": "papers_pdfs/31/UPF2 loss increases the relative abundance of predicted decay-sensitive splice routes in developing mouse cortex.pdf",
+  "pdfSha256": "fae2f1ea04d466e156d4a261b01fa4dd70ac9128d2bdf899534fc4c9bca90c77",
+  "dpi": 160,
+  "count": 15,
+  "pages": [
+   {
+    "file": "pages/paper-31/p-001.png",
+    "w": 1360,
+    "h": 1760
+   },
+   {
+    "file": "pages/paper-31/p-002.png",
+    "w": 1360,
+    "h": 1760
+   },
+   {
+    "file": "pages/paper-31/p-003.png",
+    "w": 1360,
+    "h": 1760
+   },
+   {
+    "file": "pages/paper-31/p-004.png",
+    "w": 1360,
+    "h": 1760
+   },
+   {
+    "file": "pages/paper-31/p-005.png",
+    "w": 1360,
+    "h": 1760
+   },
+   {
+    "file": "pages/paper-31/p-006.png",
+    "w": 1360,
+    "h": 1760
+   },
+   {
+    "file": "pages/paper-31/p-007.png",
+    "w": 1360,
+    "h": 1760
+   },
+   {
+    "file": "pages/paper-31/p-008.png",
+    "w": 1360,
+    "h": 1760
+   },
+   {
+    "file": "pages/paper-31/p-009.png",
+    "w": 1360,
+    "h": 1760
+   },
+   {
+    "file": "pages/paper-31/p-010.png",
+    "w": 1360,
+    "h": 1760
+   },
+   {
+    "file": "pages/paper-31/p-011.png",
+    "w": 1360,
+    "h": 1760
+   },
+   {
+    "file": "pages/paper-31/p-012.png",
+    "w": 1360,
+    "h": 1760
+   },
+   {
+    "file": "pages/paper-31/p-013.png",
+    "w": 1360,
+    "h": 1760
+   },
+   {
+    "file": "pages/paper-31/p-014.png",
+    "w": 1360,
+    "h": 1760
+   },
+   {
+    "file": "pages/paper-31/p-015.png",
+    "w": 1360,
+    "h": 1760
+   }
+  ]
+ },
+ "paper-32": {
+  "pdf": "papers_pdfs/32/NOVA2-sensitive splice routes and coordinated use of two INTS10 exons in mouse brain.pdf",
+  "pdfSha256": "5508854beb255d10601df15cb7c3a1b7262ec4b580b03a7ef96ca8161fc8610a",
+  "dpi": 160,
+  "count": 21,
+  "pages": [
+   {
+    "file": "pages/paper-32/p-001.png",
+    "w": 1360,
+    "h": 1760
+   },
+   {
+    "file": "pages/paper-32/p-002.png",
+    "w": 1360,
+    "h": 1760
+   },
+   {
+    "file": "pages/paper-32/p-003.png",
+    "w": 1360,
+    "h": 1760
+   },
+   {
+    "file": "pages/paper-32/p-004.png",
+    "w": 1360,
+    "h": 1760
+   },
+   {
+    "file": "pages/paper-32/p-005.png",
+    "w": 1360,
+    "h": 1760
+   },
+   {
+    "file": "pages/paper-32/p-006.png",
+    "w": 1360,
+    "h": 1760
+   },
+   {
+    "file": "pages/paper-32/p-007.png",
+    "w": 1360,
+    "h": 1760
+   },
+   {
+    "file": "pages/paper-32/p-008.png",
+    "w": 1360,
+    "h": 1760
+   },
+   {
+    "file": "pages/paper-32/p-009.png",
+    "w": 1360,
+    "h": 1760
+   },
+   {
+    "file": "pages/paper-32/p-010.png",
+    "w": 1360,
+    "h": 1760
+   },
+   {
+    "file": "pages/paper-32/p-011.png",
+    "w": 1360,
+    "h": 1760
+   },
+   {
+    "file": "pages/paper-32/p-012.png",
+    "w": 1360,
+    "h": 1760
+   },
+   {
+    "file": "pages/paper-32/p-013.png",
+    "w": 1360,
+    "h": 1760
+   },
+   {
+    "file": "pages/paper-32/p-014.png",
+    "w": 1360,
+    "h": 1760
+   },
+   {
+    "file": "pages/paper-32/p-015.png",
+    "w": 1360,
+    "h": 1760
+   },
+   {
+    "file": "pages/paper-32/p-016.png",
+    "w": 1360,
+    "h": 1760
+   },
+   {
+    "file": "pages/paper-32/p-017.png",
+    "w": 1360,
+    "h": 1760
+   },
+   {
+    "file": "pages/paper-32/p-018.png",
+    "w": 1360,
+    "h": 1760
+   },
+   {
+    "file": "pages/paper-32/p-019.png",
+    "w": 1360,
+    "h": 1760
+   },
+   {
+    "file": "pages/paper-32/p-020.png",
+    "w": 1360,
+    "h": 1760
+   },
+   {
+    "file": "pages/paper-32/p-021.png",
+    "w": 1360,
+    "h": 1760
+   }
+  ]
+ },
+ "paper-33": {
+  "pdf": "papers_pdfs/33/A human DPH5 exon responds differently to RNA surveillance inhibition on two splice backgrounds.pdf",
+  "pdfSha256": "e663ee6fe8b647fbb19a881f0db40790a042bf68071eb7bb75574497fda5a6c4",
+  "dpi": 160,
+  "count": 20,
+  "pages": [
+   {
+    "file": "pages/paper-33/p-001.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-33/p-002.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-33/p-003.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-33/p-004.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-33/p-005.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-33/p-006.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-33/p-007.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-33/p-008.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-33/p-009.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-33/p-010.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-33/p-011.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-33/p-012.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-33/p-013.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-33/p-014.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-33/p-015.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-33/p-016.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-33/p-017.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-33/p-018.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-33/p-019.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-33/p-020.png",
+    "w": 1323,
+    "h": 1871
+   }
+  ]
+ },
+ "paper-34": {
+  "pdf": "papers_pdfs/34/Cell-line signals in predictions of paralog synthetic lethality are shared across partners.pdf",
+  "pdfSha256": "a83aa9de9b663b35706b306179d55522831ed9ad8be4623028c8f68b03fbcf61",
+  "dpi": 160,
+  "count": 20,
+  "pages": [
+   {
+    "file": "pages/paper-34/p-001.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-34/p-002.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-34/p-003.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-34/p-004.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-34/p-005.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-34/p-006.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-34/p-007.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-34/p-008.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-34/p-009.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-34/p-010.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-34/p-011.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-34/p-012.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-34/p-013.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-34/p-014.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-34/p-015.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-34/p-016.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-34/p-017.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-34/p-018.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-34/p-019.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-34/p-020.png",
+    "w": 1323,
+    "h": 1871
+   }
+  ]
+ },
+ "paper-35": {
+  "pdf": "papers_pdfs/35/Polynomial relations among marginal entropies of finite Gibbs fields.pdf",
+  "pdfSha256": "5eca1cf09edf7c36304e0257a022b1fb2d5c8d1cf24afbd1b8ad21019426b1b8",
+  "dpi": 160,
+  "count": 53,
+  "pages": [
+   {
+    "file": "pages/paper-35/p-001.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-35/p-002.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-35/p-003.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-35/p-004.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-35/p-005.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-35/p-006.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-35/p-007.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-35/p-008.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-35/p-009.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-35/p-010.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-35/p-011.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-35/p-012.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-35/p-013.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-35/p-014.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-35/p-015.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-35/p-016.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-35/p-017.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-35/p-018.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-35/p-019.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-35/p-020.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-35/p-021.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-35/p-022.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-35/p-023.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-35/p-024.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-35/p-025.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-35/p-026.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-35/p-027.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-35/p-028.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-35/p-029.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-35/p-030.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-35/p-031.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-35/p-032.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-35/p-033.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-35/p-034.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-35/p-035.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-35/p-036.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-35/p-037.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-35/p-038.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-35/p-039.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-35/p-040.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-35/p-041.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-35/p-042.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-35/p-043.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-35/p-044.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-35/p-045.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-35/p-046.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-35/p-047.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-35/p-048.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-35/p-049.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-35/p-050.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-35/p-051.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-35/p-052.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-35/p-053.png",
+    "w": 1323,
+    "h": 1871
+   }
+  ]
+ },
+ "paper-36": {
+  "pdf": "papers_pdfs/36/Regular polygons minimize the entropy of random cuts for sufficiently many vertices.pdf",
+  "pdfSha256": "8579c771013bf73dab46712cb309929f4da8f2e7804e206b2abaaa8b60c656b2",
+  "dpi": 160,
+  "count": 14,
+  "pages": [
+   {
+    "file": "pages/paper-36/p-001.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-36/p-002.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-36/p-003.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-36/p-004.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-36/p-005.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-36/p-006.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-36/p-007.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-36/p-008.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-36/p-009.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-36/p-010.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-36/p-011.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-36/p-012.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-36/p-013.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-36/p-014.png",
+    "w": 1323,
+    "h": 1871
+   }
+  ]
+ },
+ "paper-37": {
+  "pdf": "papers_pdfs/37/The joint spectrum of uniform intermediate exponents.pdf",
+  "pdfSha256": "40bc80d426bab262d8b0da3cf58610d398d9713fa79bc55dce1d939980b5a130",
+  "dpi": 160,
+  "count": 13,
+  "pages": [
+   {
+    "file": "pages/paper-37/p-001.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-37/p-002.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-37/p-003.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-37/p-004.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-37/p-005.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-37/p-006.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-37/p-007.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-37/p-008.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-37/p-009.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-37/p-010.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-37/p-011.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-37/p-012.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-37/p-013.png",
+    "w": 1323,
+    "h": 1871
+   }
+  ]
+ },
+ "paper-38": {
+  "pdf": "papers_pdfs/38/Ordinary and mixed approximation exponents differ on a set of full dimension.pdf",
+  "pdfSha256": "e7e5caa7c5e606d4680d35eb0c95df183bb024fe267804f9d597ba7e7ac0f4f9",
+  "dpi": 160,
+  "count": 4,
+  "pages": [
+   {
+    "file": "pages/paper-38/p-001.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-38/p-002.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-38/p-003.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-38/p-004.png",
+    "w": 1323,
+    "h": 1871
+   }
+  ]
+ },
+ "paper-39": {
+  "pdf": "papers_pdfs/39/The spectrum of approximation by two-planes in dimension five.pdf",
+  "pdfSha256": "d27d013c4f5a1d2ccae8342c979a127424443246f800d78893f4368925da6d91",
+  "dpi": 160,
+  "count": 15,
+  "pages": [
+   {
+    "file": "pages/paper-39/p-001.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-39/p-002.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-39/p-003.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-39/p-004.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-39/p-005.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-39/p-006.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-39/p-007.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-39/p-008.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-39/p-009.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-39/p-010.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-39/p-011.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-39/p-012.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-39/p-013.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-39/p-014.png",
+    "w": 1323,
+    "h": 1871
+   },
+   {
+    "file": "pages/paper-39/p-015.png",
     "w": 1323,
     "h": 1871
    }
