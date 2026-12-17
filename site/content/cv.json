@@ -9,7 +9,7 @@
   "www.glycosearch.com",
   "ORCID 0000-0001-9001-7970"
  ],
- "profile": "Biochemist and Co-Founder, CFO, Product Lead and Data Scientist of Vaionex Corporation, an AI and blockchain development and data science company. Scientific background in glycobiology, cell-penetrating peptides, bioorthogonal labeling and advanced microscopy; recent data-science work re-analyses published functional-genomics data on noncanonical open reading frames and microproteins.",
+ "profile": "Biochemist and Co-Founder, CFO, Product Lead and Data Scientist of Vaionex Corporation, an AI and blockchain development and data science company. Scientific background in glycobiology, cell-penetrating peptides, bioorthogonal labeling and advanced microscopy; recent data-science work re-analyses published functional-genomics data on noncanonical open reading frames, microproteins, alternative splicing and RNA biology; joint preprints in mathematics on Diophantine approximation and entropy.",
  "experience": [
   {
    "when": "2020 – present",
@@ -351,17 +351,84 @@
    ]
   },
   "datascience": {
-   "heading": "Data science preprints (not peer-reviewed)",
+   "heading": "Data science preprints: biology (not peer-reviewed)",
    "items": [
     {
-     "id": "paper-21",
+     "id": "paper-34",
      "authors": [
       "Gounder, R.",
       "Schmidt, S."
      ],
-     "title": "Distinguishing internal splice choice from RNA end usage in developmental transcript switching",
-     "venue": "SSRN preprint, 2026 (abstract 7808822); manuscript dated 10 December 2026.",
-     "code": "github.com/Kohze/developmental-terminal-exon-dtu"
+     "title": "Cell-line signals in predictions of paralog synthetic lethality are shared across partners",
+     "venue": "Zenodo preprint, 15 December 2026.",
+     "doi": "10.5281/zenodo.25255420",
+     "code": "github.com/Kohze/paralog-context"
+    },
+    {
+     "id": "paper-33",
+     "authors": [
+      "Gounder, R.",
+      "Schmidt, S."
+     ],
+     "title": "A human DPH5 exon responds differently to RNA surveillance inhibition on two splice backgrounds",
+     "venue": "Zenodo preprint, 14 December 2026.",
+     "doi": "10.5281/zenodo.25255443",
+     "code": "github.com/Kohze/dph5-rna-surveillance"
+    },
+    {
+     "id": "paper-32",
+     "authors": [
+      "Gounder, R.",
+      "Schmidt, S."
+     ],
+     "title": "NOVA2-sensitive splice routes and coordinated use of two INTS10 exons in mouse brain",
+     "venue": "Zenodo preprint, 13 December 2026.",
+     "doi": "10.5281/zenodo.25255498",
+     "code": "github.com/Kohze/dtu-ints10-and-nova2"
+    },
+    {
+     "id": "paper-31",
+     "authors": [
+      "Gounder, R.",
+      "Schmidt, S."
+     ],
+     "title": "UPF2 loss increases the relative abundance of predicted decay-sensitive splice routes in developing mouse cortex",
+     "venue": "Zenodo preprint, 13 December 2026.",
+     "doi": "10.5281/zenodo.25255494",
+     "code": "github.com/Kohze/dtu-neural-compartments-and-surveillance"
+    },
+    {
+     "id": "paper-30",
+     "authors": [
+      "Gounder, R.",
+      "Schmidt, S."
+     ],
+     "title": "When does a first-exon junction identify a changing promoter in the developing mouse brain?",
+     "venue": "Zenodo preprint, 13 December 2026.",
+     "doi": "10.5281/zenodo.25255492",
+     "code": "github.com/Kohze/dtu-paired-promoters-and-chromatin"
+    },
+    {
+     "id": "paper-29",
+     "authors": [
+      "Gounder, R.",
+      "Schmidt, S."
+     ],
+     "title": "Testing first-exon and cassette coupling against original read sequences in mouse cortex",
+     "venue": "Zenodo preprint, 13 December 2026.",
+     "doi": "10.5281/zenodo.25255490",
+     "code": "github.com/Kohze/dtu-first-exon-and-cassette-phase"
+    },
+    {
+     "id": "paper-28",
+     "authors": [
+      "Gounder, R.",
+      "Schmidt, S."
+     ],
+     "title": "Developmental transcript redistribution beneath a stable leading isoform in the mouse brain",
+     "venue": "Zenodo preprint, 13 December 2026.",
+     "doi": "10.5281/zenodo.25255465",
+     "code": "github.com/Kohze/dtu-below-the-leading-transcript"
     },
     {
      "id": "paper-24",
@@ -370,28 +437,9 @@
       "Schmidt, S."
      ],
      "title": "Do CpG measurements improve developmental exon-inclusion predictions beyond earlier RNA?",
-     "venue": "SSRN preprint, 2026 (abstract 7808821); manuscript dated 10 December 2026.",
+     "venue": "Zenodo preprint, 13 December 2026.",
+     "doi": "10.5281/zenodo.25255452",
      "code": "github.com/Kohze/developmental-cpg-exon-prediction"
-    },
-    {
-     "id": "paper-20",
-     "authors": [
-      "Gounder, R.",
-      "Schmidt, S."
-     ],
-     "title": "Transcript-end annotation can reverse the inferred ranking of two splice acceptors at mouse Dlk1",
-     "venue": "SSRN preprint, 2026 (abstract 7796899); manuscript dated 5 December 2026.",
-     "code": "github.com/Kohze/dlk1-transcript-ends"
-    },
-    {
-     "id": "paper-22",
-     "authors": [
-      "Gounder, R.",
-      "Schmidt, S."
-     ],
-     "title": "The upstream Dlk1 splice donor preferentially joins the distal acceptor pair in fetal mouse liver RNA",
-     "venue": "SSRN preprint, 2026 (abstract 7796866); manuscript dated 5 December 2026.",
-     "code": "github.com/Kohze/dlk1-donor-acceptor"
     },
     {
      "id": "paper-23",
@@ -400,8 +448,75 @@
       "Schmidt, S."
      ],
      "title": "Fn1 EDB inclusion falls after PRC2 disruption and recovers after EZH2 reconstitution in mouse embryonic stem cells",
-     "venue": "SSRN preprint, 2026 (abstract 7796900); manuscript dated 5 December 2026.",
+     "venue": "Zenodo preprint, 13 December 2026.",
+     "doi": "10.5281/zenodo.25255463",
      "code": "github.com/Kohze/fn1-edb-prc2"
+    },
+    {
+     "id": "paper-21",
+     "authors": [
+      "Gounder, R.",
+      "Schmidt, S."
+     ],
+     "title": "Distinguishing internal splice choice from RNA end usage in developmental transcript switching",
+     "venue": "Zenodo preprint, 13 December 2026.",
+     "doi": "10.5281/zenodo.25255457",
+     "code": "github.com/Kohze/developmental-terminal-exon-dtu"
+    },
+    {
+     "id": "paper-27",
+     "authors": [
+      "Gounder, R.",
+      "Schmidt, S."
+     ],
+     "title": "Can peptide measurements distinguish mouse DLK1 splice products that differ at the ACVR2B interface?",
+     "venue": "Zenodo preprint, 12 December 2026.",
+     "doi": "10.5281/zenodo.25255506",
+     "code": "github.com/Kohze/dlk1-protein-inference"
+    },
+    {
+     "id": "paper-26",
+     "authors": [
+      "Gounder, R.",
+      "Schmidt, S."
+     ],
+     "title": "Developmental redistribution of RNA dosage after maternal IG-TRE deletion at the mouse Dlk1–Dio3 domain",
+     "venue": "Zenodo preprint, 12 December 2026.",
+     "doi": "10.5281/zenodo.25255502",
+     "code": "github.com/Kohze/dlk1-domain-dosage"
+    },
+    {
+     "id": "paper-25",
+     "authors": [
+      "Gounder, R.",
+      "Schmidt, S."
+     ],
+     "title": "Early redistribution of Dlk1 splice junctions and later enrichment of distal RNA during adipogenesis",
+     "venue": "Zenodo preprint, 12 December 2026.",
+     "doi": "10.5281/zenodo.25255500",
+     "code": "github.com/Kohze/dlk1-adipocyte-rna"
+    },
+    {
+     "id": "paper-22",
+     "authors": [
+      "Gounder, R.",
+      "Schmidt, S."
+     ],
+     "title": "Donor choice predicts distal splice acceptor use within fetal liver cells and across mouse Dlk1 RNA datasets",
+     "venue": "Zenodo preprint, 12 December 2026.",
+     "doi": "10.5281/zenodo.25255508",
+     "code": "github.com/Kohze/dlk1-donor-acceptor"
+    },
+    {
+     "id": "paper-20",
+     "authors": [
+      "Gounder, R.",
+      "Schmidt, S."
+     ],
+     "title": "Transcript-end annotation can reverse the inferred ranking of two splice acceptors at mouse Dlk1",
+     "venue": "Zenodo preprint, 12 December 2026.",
+     "doi": "10.5281/zenodo.25255517",
+     "code": "github.com/Kohze/dlk1-transcript-ends"
     },
     {
      "id": "paper-19",
@@ -424,6 +539,66 @@
      "venue": "SSRN preprint, 2026; manuscript dated 29 October 2026.",
      "doi": "10.2139/ssrn.7686519",
      "code": "github.com/Kohze/norf-guide-selection"
+    }
+   ]
+  },
+  "mathematics": {
+   "heading": "Data science preprints: mathematics (not peer-reviewed)",
+   "items": [
+    {
+     "id": "paper-39",
+     "authors": [
+      "Gounder, R.",
+      "Schmidt, S."
+     ],
+     "title": "The spectrum of approximation by two-planes in dimension five",
+     "venue": "Zenodo preprint, 15 December 2026.",
+     "doi": "10.5281/zenodo.25255437",
+     "code": "github.com/Kohze/two-planes-dimension-five"
+    },
+    {
+     "id": "paper-38",
+     "authors": [
+      "Gounder, R.",
+      "Schmidt, S."
+     ],
+     "title": "Ordinary and mixed approximation exponents differ on a set of full dimension",
+     "venue": "Zenodo preprint, 14 December 2026.",
+     "doi": "10.5281/zenodo.25255445",
+     "code": "github.com/Kohze/bhv-direct"
+    },
+    {
+     "id": "paper-37",
+     "authors": [
+      "Gounder, R.",
+      "Schmidt, S."
+     ],
+     "title": "The joint spectrum of uniform intermediate exponents",
+     "venue": "Zenodo preprint, 14 December 2026.",
+     "doi": "10.5281/zenodo.25255441",
+     "code": "github.com/Kohze/uniform-intermediate-exponents"
+    },
+    {
+     "id": "paper-36",
+     "authors": [
+      "Gounder, R.",
+      "Schmidt, S."
+     ],
+     "title": "Regular polygons minimize the entropy of random cuts for sufficiently many vertices",
+     "venue": "Zenodo preprint, 13 December 2026.",
+     "doi": "10.5281/zenodo.25255447",
+     "code": "github.com/Kohze/regular-polygons-entropy"
+    },
+    {
+     "id": "paper-35",
+     "authors": [
+      "Gounder, R.",
+      "Schmidt, S."
+     ],
+     "title": "Polynomial relations among marginal entropies of finite Gibbs fields",
+     "venue": "Zenodo preprint, 13 December 2026.",
+     "doi": "10.5281/zenodo.25255449",
+     "code": "github.com/Kohze/gibbs-entropy"
     }
    ]
   }

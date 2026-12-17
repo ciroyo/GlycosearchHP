@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T06:54:24.143Z",
+ "generated": "2026-12-17T09:11:05.686Z",
  "source": "http://glycosearch.com/ (mirror 2026-11-24) + additions of 2026-11-25",
  "entries": [
   {
@@ -366,9 +366,9 @@
    "oldUrl": "(new entry, 2026-11-25)",
    "newUrl": "/publications/transcript-end-annotation-dlk1-splice-acceptors/",
    "pdf": "/papers_pdfs/20/Transcript-End Annotation Can Reverse the Inferred Ranking of Two Splice Acceptors at Mouse Dlk1.pdf",
-   "pdfBytes": 934485,
-   "pdfSha256": "3ca0f96f4f469de69267775fd67cf1593f755b7d8df7a74b809cc33e96712481",
-   "images": 55,
+   "pdfBytes": 1203315,
+   "pdfSha256": "1deafdc3ec366f5d5c9858e35847e13135940a3d7d0f65452ff91b1ad9aa896e",
+   "images": 59,
    "actions": [
     {
      "legacyLabel": "(new)",
@@ -378,8 +378,8 @@
     },
     {
      "legacyLabel": "(new)",
-     "newLabel": "Preprint on SSRN",
-     "url": "https://www.ssrn.com/abstract=7796899",
+     "newLabel": "Preprint on Zenodo",
+     "url": "https://zenodo.org/records/25255517",
      "check": null
     }
    ]
@@ -390,9 +390,9 @@
    "oldUrl": "(new entry, 2026-11-25)",
    "newUrl": "/publications/splice-choice-rna-end-usage-transcript-switching/",
    "pdf": "/papers_pdfs/21/Distinguishing Internal Splice Choice from RNA End Usage in Developmental Transcript Switching.pdf",
-   "pdfBytes": 384020,
-   "pdfSha256": "be9c5a191a2b0e33359a8eaa1097fcadeffe17ee7264d610b8a99f4c2cff45c7",
-   "images": 16,
+   "pdfBytes": 379430,
+   "pdfSha256": "051faa3f5c055bf793cbf27e05cefe0d192d3ed8865a7ad1d748ef1304762c34",
+   "images": 17,
    "actions": [
     {
      "legacyLabel": "(new)",
@@ -402,21 +402,21 @@
     },
     {
      "legacyLabel": "(new)",
-     "newLabel": "Preprint on SSRN",
-     "url": "https://www.ssrn.com/abstract=7808822",
+     "newLabel": "Preprint on Zenodo",
+     "url": "https://zenodo.org/records/25255457",
      "check": null
     }
    ]
   },
   {
    "id": "paper-22",
-   "title": "The upstream Dlk1 splice donor preferentially joins the distal acceptor pair in fetal mouse liver RNA",
+   "title": "Donor choice predicts distal splice acceptor use within fetal liver cells and across mouse Dlk1 RNA datasets",
    "oldUrl": "(new entry, 2026-11-25)",
    "newUrl": "/publications/dlk1-splice-donor-acceptor-pairing/",
-   "pdf": "/papers_pdfs/22/The Upstream Dlk1 Splice Donor Preferentially Joins the Distal Acceptor Pair in Fetal Mouse Liver RNA.pdf",
-   "pdfBytes": 472125,
-   "pdfSha256": "69745f7096d0165da8698ab53df3f797088f648d12d1499437d5323dcd155d24",
-   "images": 22,
+   "pdf": "/papers_pdfs/22/Donor choice predicts distal splice acceptor use within fetal liver cells and across mouse Dlk1 RNA datasets.pdf",
+   "pdfBytes": 833593,
+   "pdfSha256": "7794a850421e988e411994d8cad7209aa4a1471c121f262d90d79b34798928e4",
+   "images": 34,
    "actions": [
     {
      "legacyLabel": "(new)",
@@ -426,8 +426,8 @@
     },
     {
      "legacyLabel": "(new)",
-     "newLabel": "Preprint on SSRN",
-     "url": "https://www.ssrn.com/abstract=7796866",
+     "newLabel": "Preprint on Zenodo",
+     "url": "https://zenodo.org/records/25255508",
      "check": null
     }
    ]
@@ -438,9 +438,9 @@
    "oldUrl": "(new entry, 2026-11-25)",
    "newUrl": "/publications/fn1-edb-inclusion-prc2-disruption/",
    "pdf": "/papers_pdfs/23/Fn1 EDB Inclusion Falls after PRC2 Disruption and Recovers after EZH2 Reconstitution in Mouse Embryonic Stem Cells.pdf",
-   "pdfBytes": 766679,
-   "pdfSha256": "e3936712ac71864d3ba0db49401230bd21b3d1377d14e6b99fd2abf4777d879f",
-   "images": 42,
+   "pdfBytes": 642245,
+   "pdfSha256": "499341326dddfade492b5307eaa21342b169c83e8ead790cb739adb64dfdf5f3",
+   "images": 43,
    "actions": [
     {
      "legacyLabel": "(new)",
@@ -450,8 +450,8 @@
     },
     {
      "legacyLabel": "(new)",
-     "newLabel": "Preprint on SSRN",
-     "url": "https://www.ssrn.com/abstract=7796900",
+     "newLabel": "Preprint on Zenodo",
+     "url": "https://zenodo.org/records/25255463",
      "check": null
     }
    ]
@@ -462,9 +462,9 @@
    "oldUrl": "(new entry, 2026-11-25)",
    "newUrl": "/publications/cpg-measurements-exon-inclusion-prediction/",
    "pdf": "/papers_pdfs/24/Do CpG Measurements Improve Developmental Exon-Inclusion Predictions beyond Earlier RNA.pdf",
-   "pdfBytes": 362141,
-   "pdfSha256": "f5fc93b80f2d476f2a233509d6c218b662799a5d2e3f2edd97827aa09b069d5c",
-   "images": 15,
+   "pdfBytes": 357942,
+   "pdfSha256": "2d82009152e0f9d68ca88d559f9827bc57a83b9de4c9c526a8f8601f36775d06",
+   "images": 16,
    "actions": [
     {
      "legacyLabel": "(new)",
@@ -474,8 +474,368 @@
     },
     {
      "legacyLabel": "(new)",
-     "newLabel": "Preprint on SSRN",
-     "url": "https://www.ssrn.com/abstract=7808821",
+     "newLabel": "Preprint on Zenodo",
+     "url": "https://zenodo.org/records/25255452",
+     "check": null
+    }
+   ]
+  },
+  {
+   "id": "paper-25",
+   "title": "Early redistribution of Dlk1 splice junctions and later enrichment of distal RNA during adipogenesis",
+   "oldUrl": "(new entry, 2026-11-25)",
+   "newUrl": "/publications/dlk1-splice-junctions-adipogenesis/",
+   "pdf": "/papers_pdfs/25/Early redistribution of Dlk1 splice junctions and later enrichment of distal RNA during adipogenesis.pdf",
+   "pdfBytes": 1124150,
+   "pdfSha256": "421507a906ffa4fbf3dc7711abdf66e2b8a5ae7375e3ea044db464b80102a949",
+   "images": 34,
+   "actions": [
+    {
+     "legacyLabel": "(new)",
+     "newLabel": "Data and analysis code (GitHub)",
+     "url": "https://github.com/Kohze/dlk1-adipocyte-rna",
+     "check": null
+    },
+    {
+     "legacyLabel": "(new)",
+     "newLabel": "Preprint on Zenodo",
+     "url": "https://zenodo.org/records/25255500",
+     "check": null
+    }
+   ]
+  },
+  {
+   "id": "paper-26",
+   "title": "Developmental redistribution of RNA dosage after maternal IG-TRE deletion at the mouse Dlk1–Dio3 domain",
+   "oldUrl": "(new entry, 2026-11-25)",
+   "newUrl": "/publications/dlk1-dio3-rna-dosage-ig-tre-deletion/",
+   "pdf": "/papers_pdfs/26/Developmental redistribution of RNA dosage after maternal IG-TRE deletion at the mouse Dlk1-Dio3 domain.pdf",
+   "pdfBytes": 689226,
+   "pdfSha256": "107b9d1126e980598913e2f1aca1d22d1a5360e889a19a4c5182cbfcf49d7e3d",
+   "images": 20,
+   "actions": [
+    {
+     "legacyLabel": "(new)",
+     "newLabel": "Data and analysis code (GitHub)",
+     "url": "https://github.com/Kohze/dlk1-domain-dosage",
+     "check": null
+    },
+    {
+     "legacyLabel": "(new)",
+     "newLabel": "Preprint on Zenodo",
+     "url": "https://zenodo.org/records/25255502",
+     "check": null
+    }
+   ]
+  },
+  {
+   "id": "paper-27",
+   "title": "Can peptide measurements distinguish mouse DLK1 splice products that differ at the ACVR2B interface?",
+   "oldUrl": "(new entry, 2026-11-25)",
+   "newUrl": "/publications/dlk1-splice-products-peptide-measurements/",
+   "pdf": "/papers_pdfs/27/Can peptide measurements distinguish mouse DLK1 splice products that differ at the ACVR2B interface.pdf",
+   "pdfBytes": 430755,
+   "pdfSha256": "054bba6a773485b8049426a662c304b1104553084a085edbda8c6bd650cc4b6e",
+   "images": 16,
+   "actions": [
+    {
+     "legacyLabel": "(new)",
+     "newLabel": "Data and analysis code (GitHub)",
+     "url": "https://github.com/Kohze/dlk1-protein-inference",
+     "check": null
+    },
+    {
+     "legacyLabel": "(new)",
+     "newLabel": "Preprint on Zenodo",
+     "url": "https://zenodo.org/records/25255506",
+     "check": null
+    }
+   ]
+  },
+  {
+   "id": "paper-28",
+   "title": "Developmental transcript redistribution beneath a stable leading isoform in the mouse brain",
+   "oldUrl": "(new entry, 2026-11-25)",
+   "newUrl": "/publications/transcript-redistribution-stable-leading-isoform/",
+   "pdf": "/papers_pdfs/28/Developmental transcript redistribution beneath a stable leading isoform in the mouse brain.pdf",
+   "pdfBytes": 500449,
+   "pdfSha256": "945a1544856ef3a9ebeee5406b24e4f9f263343c1fee6925f0e8013ca26dad93",
+   "images": 20,
+   "actions": [
+    {
+     "legacyLabel": "(new)",
+     "newLabel": "Data and analysis code (GitHub)",
+     "url": "https://github.com/Kohze/dtu-below-the-leading-transcript",
+     "check": null
+    },
+    {
+     "legacyLabel": "(new)",
+     "newLabel": "Preprint on Zenodo",
+     "url": "https://zenodo.org/records/25255465",
+     "check": null
+    }
+   ]
+  },
+  {
+   "id": "paper-29",
+   "title": "Testing first-exon and cassette coupling against original read sequences in mouse cortex",
+   "oldUrl": "(new entry, 2026-11-25)",
+   "newUrl": "/publications/first-exon-cassette-coupling-mouse-cortex/",
+   "pdf": "/papers_pdfs/29/Testing first-exon and cassette coupling against original read sequences in mouse cortex.pdf",
+   "pdfBytes": 249030,
+   "pdfSha256": "656ace5718fc11bedfc65c5b72193ea164f1a2366b9186a38c964461cc69ea0d",
+   "images": 12,
+   "actions": [
+    {
+     "legacyLabel": "(new)",
+     "newLabel": "Data and analysis code (GitHub)",
+     "url": "https://github.com/Kohze/dtu-first-exon-and-cassette-phase",
+     "check": null
+    },
+    {
+     "legacyLabel": "(new)",
+     "newLabel": "Preprint on Zenodo",
+     "url": "https://zenodo.org/records/25255490",
+     "check": null
+    }
+   ]
+  },
+  {
+   "id": "paper-30",
+   "title": "When does a first-exon junction identify a changing promoter in the developing mouse brain?",
+   "oldUrl": "(new entry, 2026-11-25)",
+   "newUrl": "/publications/first-exon-junctions-changing-promoters/",
+   "pdf": "/papers_pdfs/30/When does a first-exon junction identify a changing promoter in the developing mouse brain.pdf",
+   "pdfBytes": 463939,
+   "pdfSha256": "cb4ce5c2062920ceced9b18058d3d1f8fdd70e454a51dbb248d3549cc021a1ec",
+   "images": 19,
+   "actions": [
+    {
+     "legacyLabel": "(new)",
+     "newLabel": "Data and analysis code (GitHub)",
+     "url": "https://github.com/Kohze/dtu-paired-promoters-and-chromatin",
+     "check": null
+    },
+    {
+     "legacyLabel": "(new)",
+     "newLabel": "Preprint on Zenodo",
+     "url": "https://zenodo.org/records/25255492",
+     "check": null
+    }
+   ]
+  },
+  {
+   "id": "paper-31",
+   "title": "UPF2 loss increases the relative abundance of predicted decay-sensitive splice routes in developing mouse cortex",
+   "oldUrl": "(new entry, 2026-11-25)",
+   "newUrl": "/publications/upf2-loss-decay-sensitive-splice-routes/",
+   "pdf": "/papers_pdfs/31/UPF2 loss increases the relative abundance of predicted decay-sensitive splice routes in developing mouse cortex.pdf",
+   "pdfBytes": 430000,
+   "pdfSha256": "fae2f1ea04d466e156d4a261b01fa4dd70ac9128d2bdf899534fc4c9bca90c77",
+   "images": 15,
+   "actions": [
+    {
+     "legacyLabel": "(new)",
+     "newLabel": "Data and analysis code (GitHub)",
+     "url": "https://github.com/Kohze/dtu-neural-compartments-and-surveillance",
+     "check": null
+    },
+    {
+     "legacyLabel": "(new)",
+     "newLabel": "Preprint on Zenodo",
+     "url": "https://zenodo.org/records/25255494",
+     "check": null
+    }
+   ]
+  },
+  {
+   "id": "paper-32",
+   "title": "NOVA2-sensitive splice routes and coordinated use of two INTS10 exons in mouse brain",
+   "oldUrl": "(new entry, 2026-11-25)",
+   "newUrl": "/publications/nova2-splice-routes-ints10-exons/",
+   "pdf": "/papers_pdfs/32/NOVA2-sensitive splice routes and coordinated use of two INTS10 exons in mouse brain.pdf",
+   "pdfBytes": 625537,
+   "pdfSha256": "5508854beb255d10601df15cb7c3a1b7262ec4b580b03a7ef96ca8161fc8610a",
+   "images": 21,
+   "actions": [
+    {
+     "legacyLabel": "(new)",
+     "newLabel": "Data and analysis code (GitHub)",
+     "url": "https://github.com/Kohze/dtu-ints10-and-nova2",
+     "check": null
+    },
+    {
+     "legacyLabel": "(new)",
+     "newLabel": "Preprint on Zenodo",
+     "url": "https://zenodo.org/records/25255498",
+     "check": null
+    }
+   ]
+  },
+  {
+   "id": "paper-33",
+   "title": "A human DPH5 exon responds differently to RNA surveillance inhibition on two splice backgrounds",
+   "oldUrl": "(new entry, 2026-11-25)",
+   "newUrl": "/publications/dph5-exon-rna-surveillance-inhibition/",
+   "pdf": "/papers_pdfs/33/A human DPH5 exon responds differently to RNA surveillance inhibition on two splice backgrounds.pdf",
+   "pdfBytes": 327970,
+   "pdfSha256": "e663ee6fe8b647fbb19a881f0db40790a042bf68071eb7bb75574497fda5a6c4",
+   "images": 20,
+   "actions": [
+    {
+     "legacyLabel": "(new)",
+     "newLabel": "Data and analysis code (GitHub)",
+     "url": "https://github.com/Kohze/dph5-rna-surveillance",
+     "check": null
+    },
+    {
+     "legacyLabel": "(new)",
+     "newLabel": "Preprint on Zenodo",
+     "url": "https://zenodo.org/records/25255443",
+     "check": null
+    }
+   ]
+  },
+  {
+   "id": "paper-34",
+   "title": "Cell-line signals in predictions of paralog synthetic lethality are shared across partners",
+   "oldUrl": "(new entry, 2026-11-25)",
+   "newUrl": "/publications/paralog-synthetic-lethality-cell-line-signals/",
+   "pdf": "/papers_pdfs/34/Cell-line signals in predictions of paralog synthetic lethality are shared across partners.pdf",
+   "pdfBytes": 662741,
+   "pdfSha256": "a83aa9de9b663b35706b306179d55522831ed9ad8be4623028c8f68b03fbcf61",
+   "images": 20,
+   "actions": [
+    {
+     "legacyLabel": "(new)",
+     "newLabel": "Data and analysis code (GitHub)",
+     "url": "https://github.com/Kohze/paralog-context",
+     "check": null
+    },
+    {
+     "legacyLabel": "(new)",
+     "newLabel": "Preprint on Zenodo",
+     "url": "https://zenodo.org/records/25255420",
+     "check": null
+    }
+   ]
+  },
+  {
+   "id": "paper-35",
+   "title": "Polynomial relations among marginal entropies of finite Gibbs fields",
+   "oldUrl": "(new entry, 2026-11-25)",
+   "newUrl": "/publications/marginal-entropies-finite-gibbs-fields/",
+   "pdf": "/papers_pdfs/35/Polynomial relations among marginal entropies of finite Gibbs fields.pdf",
+   "pdfBytes": 442327,
+   "pdfSha256": "5eca1cf09edf7c36304e0257a022b1fb2d5c8d1cf24afbd1b8ad21019426b1b8",
+   "images": 53,
+   "actions": [
+    {
+     "legacyLabel": "(new)",
+     "newLabel": "Supporting material (GitHub)",
+     "url": "https://github.com/Kohze/gibbs-entropy",
+     "check": null
+    },
+    {
+     "legacyLabel": "(new)",
+     "newLabel": "Preprint on Zenodo",
+     "url": "https://zenodo.org/records/25255449",
+     "check": null
+    }
+   ]
+  },
+  {
+   "id": "paper-36",
+   "title": "Regular polygons minimize the entropy of random cuts for sufficiently many vertices",
+   "oldUrl": "(new entry, 2026-11-25)",
+   "newUrl": "/publications/regular-polygons-entropy-random-cuts/",
+   "pdf": "/papers_pdfs/36/Regular polygons minimize the entropy of random cuts for sufficiently many vertices.pdf",
+   "pdfBytes": 209028,
+   "pdfSha256": "8579c771013bf73dab46712cb309929f4da8f2e7804e206b2abaaa8b60c656b2",
+   "images": 14,
+   "actions": [
+    {
+     "legacyLabel": "(new)",
+     "newLabel": "Supporting material (GitHub)",
+     "url": "https://github.com/Kohze/regular-polygons-entropy",
+     "check": null
+    },
+    {
+     "legacyLabel": "(new)",
+     "newLabel": "Preprint on Zenodo",
+     "url": "https://zenodo.org/records/25255447",
+     "check": null
+    }
+   ]
+  },
+  {
+   "id": "paper-37",
+   "title": "The joint spectrum of uniform intermediate exponents",
+   "oldUrl": "(new entry, 2026-11-25)",
+   "newUrl": "/publications/joint-spectrum-uniform-intermediate-exponents/",
+   "pdf": "/papers_pdfs/37/The joint spectrum of uniform intermediate exponents.pdf",
+   "pdfBytes": 199763,
+   "pdfSha256": "40bc80d426bab262d8b0da3cf58610d398d9713fa79bc55dce1d939980b5a130",
+   "images": 13,
+   "actions": [
+    {
+     "legacyLabel": "(new)",
+     "newLabel": "Supporting material (GitHub)",
+     "url": "https://github.com/Kohze/uniform-intermediate-exponents",
+     "check": null
+    },
+    {
+     "legacyLabel": "(new)",
+     "newLabel": "Preprint on Zenodo",
+     "url": "https://zenodo.org/records/25255441",
+     "check": null
+    }
+   ]
+  },
+  {
+   "id": "paper-38",
+   "title": "Ordinary and mixed approximation exponents differ on a set of full dimension",
+   "oldUrl": "(new entry, 2026-11-25)",
+   "newUrl": "/publications/ordinary-mixed-approximation-exponents/",
+   "pdf": "/papers_pdfs/38/Ordinary and mixed approximation exponents differ on a set of full dimension.pdf",
+   "pdfBytes": 131573,
+   "pdfSha256": "e7e5caa7c5e606d4680d35eb0c95df183bb024fe267804f9d597ba7e7ac0f4f9",
+   "images": 4,
+   "actions": [
+    {
+     "legacyLabel": "(new)",
+     "newLabel": "Supporting material (GitHub)",
+     "url": "https://github.com/Kohze/bhv-direct",
+     "check": null
+    },
+    {
+     "legacyLabel": "(new)",
+     "newLabel": "Preprint on Zenodo",
+     "url": "https://zenodo.org/records/25255445",
+     "check": null
+    }
+   ]
+  },
+  {
+   "id": "paper-39",
+   "title": "The spectrum of approximation by two-planes in dimension five",
+   "oldUrl": "(new entry, 2026-11-25)",
+   "newUrl": "/publications/approximation-two-planes-dimension-five/",
+   "pdf": "/papers_pdfs/39/The spectrum of approximation by two-planes in dimension five.pdf",
+   "pdfBytes": 206770,
+   "pdfSha256": "d27d013c4f5a1d2ccae8342c979a127424443246f800d78893f4368925da6d91",
+   "images": 15,
+   "actions": [
+    {
+     "legacyLabel": "(new)",
+     "newLabel": "Supporting material (GitHub)",
+     "url": "https://github.com/Kohze/two-planes-dimension-five",
+     "check": null
+    },
+    {
+     "legacyLabel": "(new)",
+     "newLabel": "Preprint on Zenodo",
+     "url": "https://zenodo.org/records/25255437",
      "check": null
     }
    ]

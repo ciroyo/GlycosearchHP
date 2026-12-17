@@ -103,8 +103,8 @@
   },
   {
    "id": "datascience",
-   "title": "Data science for functional genomics and transcriptomics",
-   "text": "Analyses of published data: how guide selection carries over between noncanonical ORF screens, when microprotein sequence scores transfer between assays, and how alternative splicing and transcript-end usage are estimated in mouse development (Dlk1, Fn1, G3bp2, CpG-based exon prediction).",
+   "title": "Data Science – Biology",
+   "text": "Computational analyses of published sequencing, screening and proteomics data: alternative splicing, transcript ends and RNA surveillance in development, the imprinted Dlk1 locus, noncanonical open reading frames and microproteins, and how far predictions carry over between experiments.",
    "items": [
     "paper-18",
     "paper-19",
@@ -112,7 +112,29 @@
     "paper-21",
     "paper-22",
     "paper-23",
-    "paper-24"
+    "paper-24",
+    "paper-25",
+    "paper-26",
+    "paper-27",
+    "paper-28",
+    "paper-29",
+    "paper-30",
+    "paper-31",
+    "paper-32",
+    "paper-33",
+    "paper-34"
+   ]
+  },
+  {
+   "id": "datascience-mathematics",
+   "title": "Data Science – Mathematics",
+   "text": "Mathematical preprints on Diophantine approximation (spectra of approximation exponents, mixed approximation) and on entropy (marginal entropies of finite Gibbs fields, random cuts of convex polygons).",
+   "items": [
+    "paper-35",
+    "paper-36",
+    "paper-37",
+    "paper-38",
+    "paper-39"
    ]
   },
   {
@@ -183,7 +205,7 @@
   "portrait": "assets/images/samuel.png",
   "career": [
    "I am a researcher in biochemistry and molecular biology and the Co-Founder, CFO, Product Lead and Data Scientist of Vaionex Corporation, an AI and blockchain development and data science company.",
-   "At Vaionex, I oversee the financial, legal and operational side of the company and contribute to product strategy, product development, and AI and data science solutions, including the contract platform Agreements.ai. In my recent data science work with Robin Gounder, I re-analyze published functional genomics data on noncanonical open reading frames and microproteins.",
+   "At Vaionex, I oversee the financial, legal and operational side of the company and contribute to product strategy, product development, and AI and data science solutions, including the contract platform Agreements.ai. In my recent data science work with Robin Gounder, I re-analyze published functional genomics data on noncanonical open reading frames and microproteins. Our joint preprints also cover alternative splicing and RNA biology and, in mathematics, Diophantine approximation and entropy.",
    "My scientific background is in glycobiology. I completed my experimental Ph.D. thesis in the group of Prof. Dr. Peter Friedl at the Department of Cell Biology, Radboud Institute for Molecular Life Sciences (RIMLS) in Nijmegen, The Netherlands. The thesis examined the impact of cell-surface glycosylation on tumor cell migration and invasion in vitro and in vivo, using multiphoton, confocal and scanning electron microscopy to visualize the complex nanotopography between cell membranes and collagen fibers.",
    "In 2013, I was awarded the Roche Postdoc Fellowship (RPF) by F. Hoffmann-La Roche Ltd, Basel, Switzerland. In the group of Prof. Dr. Roland Brock at the Department of Biochemistry, RIMLS, I developed a GFP complementation assay to study the transport of functional cell-penetrating peptides (CPPs) from the cell surface to the cytosol, with a focus on endosomal release. I also studied the influence of cell-surface glycosylation on the uptake of CPPs.",
    "In February 2017, I was awarded the KIC Postdoc Fellowship by the Kavli Institute at Cornell for Nanoscale Science, Cornell University, USA, where I was a KIC PostDoc Fellow from 2018 to 2022."
@@ -357,6 +379,10 @@
     "url": "https://www.researchgate.net/profile/Samuel-Schmidt-4"
    },
    {
+    "label": "Google Scholar",
+    "url": "https://scholar.google.com/citations?hl=en&user=YrCkojYAAAAJ"
+   },
+   {
     "label": "SSRN",
     "url": "https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=13836088"
    },
@@ -510,37 +536,112 @@
   "paper-18": {
    "slug": "guide-selection-noncanonical-orf-screens",
    "shortTitle": "Guide selection across noncanonical ORF screens",
-   "keywords": "datascience data science functional genomics microproteins CRISPR replication guide RNA nORF noncanonical open reading frames fitness screens SSRN preprint norf-guide-selection"
+   "keywords": "datascience data science biology functional genomics microproteins CRISPR replication guide RNA nORF noncanonical open reading frames fitness screens SSRN preprint norf-guide-selection"
   },
   "paper-19": {
    "slug": "microprotein-sequence-score-transfer",
    "shortTitle": "Transfer of microprotein sequence scores",
-   "keywords": "datascience data science microproteins noncanonical open reading frames protein stability sequence predictors reporter assays cross-assay transfer reproducibility SSRN preprint microprotein-score-transfer"
+   "keywords": "datascience data science biology microproteins noncanonical open reading frames protein stability sequence predictors reporter assays cross-assay transfer reproducibility SSRN preprint microprotein-score-transfer"
   },
   "paper-20": {
    "slug": "transcript-end-annotation-dlk1-splice-acceptors",
    "shortTitle": "Transcript-end annotation and Dlk1 splice acceptors",
-   "keywords": "datascience data science transcriptomics Dlk1 DLK1 alternative splicing splice acceptor transcript ends alternative polyadenylation transcript annotation GENCODE RNA-seq quantification RSEM long reads mouse development SSRN preprint dlk1-transcript-ends"
+   "keywords": "datascience data science biology DLK1 alternative splicing splice acceptor usage alternative polyadenylation transcript annotation RNA-seq quantification long-read sequencing transcriptomics GENCODE RSEM long reads mouse development Zenodo preprint dlk1-transcript-ends"
   },
   "paper-21": {
    "slug": "splice-choice-rna-end-usage-transcript-switching",
    "shortTitle": "Splice choice and RNA end usage in transcript switching",
-   "keywords": "datascience data science transcriptomics differential transcript usage DTU alternative splicing alternative polyadenylation terminal exon long-read RNA sequencing G3bp2 mouse development ENCODE GTEx SSRN preprint developmental-terminal-exon-dtu"
+   "keywords": "datascience data science biology differential transcript usage alternative splicing alternative polyadenylation long-read RNA sequencing mouse development G3bp2 transcriptomics DTU terminal exon ENCODE GTEx Zenodo preprint developmental-terminal-exon-dtu"
   },
   "paper-22": {
    "slug": "dlk1-splice-donor-acceptor-pairing",
    "shortTitle": "Dlk1 splice donor and acceptor pairing",
-   "keywords": "datascience data science transcriptomics Dlk1 DLK1 alternative splicing splice donor splice acceptor splice-site pairing fetal liver single-cell RNA sequencing ribosome footprints mouse development SSRN preprint dlk1-donor-acceptor"
+   "keywords": "datascience data science biology DLK1 alternative splicing splice-site pairing splice donor choice splice acceptor choice fetal liver development single-cell RNA sequencing transcriptomics Dlk1 fetal liver mouse development Zenodo preprint dlk1-donor-acceptor"
   },
   "paper-23": {
    "slug": "fn1-edb-inclusion-prc2-disruption",
    "shortTitle": "Fn1 EDB inclusion after PRC2 disruption",
-   "keywords": "datascience data science transcriptomics Fn1 FN1 fibronectin EDB EDA alternative splicing cassette exon PRC2 Polycomb EZH2 EZH1 SUZ12 Enah ENAH RBFOX2 embryonic stem cells SSRN preprint fn1-edb-prc2"
+   "keywords": "datascience data science biology FN1 fibronectin alternative splicing EZH2 Polycomb repressive complex 2 ENAH embryonic stem cells transcriptomics Fn1 EDB EDA cassette exon Polycomb EZH1 SUZ12 Enah RBFOX2 Zenodo preprint fn1-edb-prc2"
   },
   "paper-24": {
    "slug": "cpg-measurements-exon-inclusion-prediction",
    "shortTitle": "CpG measurements and exon-inclusion prediction",
-   "keywords": "datascience data science transcriptomics epigenomics DNA methylation CpG alternative splicing exon inclusion cassette exon prediction error mouse development ENCODE replicate sampling SSRN preprint developmental-cpg-exon-prediction"
+   "keywords": "datascience data science biology DNA methylation alternative splicing exon inclusion mouse development RNA sequencing prediction error replicate sampling transcriptomics epigenomics CpG cassette exon ENCODE Zenodo preprint developmental-cpg-exon-prediction"
+  },
+  "paper-25": {
+   "slug": "dlk1-splice-junctions-adipogenesis",
+   "shortTitle": "Dlk1 splice junctions during adipogenesis",
+   "keywords": "datascience data science biology DLK1 Pref-1 3T3-L1 adipogenesis alternative splicing RNA stability transcript ends DNA methylation transcriptomics Dlk1 adipocyte differentiation preadipocyte Zenodo preprint dlk1-adipocyte-rna"
+  },
+  "paper-26": {
+   "slug": "dlk1-dio3-rna-dosage-ig-tre-deletion",
+   "shortTitle": "RNA dosage after maternal IG-TRE deletion",
+   "keywords": "datascience data science biology genomic imprinting Dlk1 Gtl2 IG-TRE allelic expression brain development cell composition transcriptomics Dlk1 Dio3 Meg3 imprinted genes mouse brain Zenodo preprint dlk1-domain-dosage"
+  },
+  "paper-27": {
+   "slug": "dlk1-splice-products-peptide-measurements",
+   "shortTitle": "Peptide evidence for DLK1 splice products",
+   "keywords": "datascience data science biology DLK1 Pref-1 proteogenomics alternative splicing peptide inference ACVR2B receptor recognition proteomics mass spectrometry DLK1 isoforms Zenodo preprint dlk1-protein-inference"
+  },
+  "paper-28": {
+   "slug": "transcript-redistribution-stable-leading-isoform",
+   "shortTitle": "Transcript redistribution beneath a stable leading isoform",
+   "keywords": "datascience data science biology differential transcript usage dominant isoforms minor isoforms alternative splicing mouse brain development Hellinger distance transcriptomics DTU isoform switching ENCODE Zenodo preprint dtu-below-the-leading-transcript"
+  },
+  "paper-29": {
+   "slug": "first-exon-cassette-coupling-mouse-cortex",
+   "shortTitle": "First-exon and cassette coupling in mouse cortex",
+   "keywords": "datascience data science biology single-cell long-read RNA sequencing alternative first exons cassette exons mouse visual cortex exon coupling Mia2 Asph transcriptomics long reads phase coordinated splicing Zenodo preprint dtu-first-exon-and-cassette-phase"
+  },
+  "paper-30": {
+   "slug": "first-exon-junctions-changing-promoters",
+   "shortTitle": "First-exon junctions and changing promoters",
+   "keywords": "datascience data science biology alternative promoters transcription start sites first-exon usage DNA methylation H3K27ac mouse brain development Evl transcriptomics epigenomics chromatin promoter Zenodo preprint dtu-paired-promoters-and-chromatin"
+  },
+  "paper-31": {
+   "slug": "upf2-loss-decay-sensitive-splice-routes",
+   "shortTitle": "UPF2 loss and decay-sensitive splice routes",
+   "keywords": "datascience data science biology nonsense-mediated decay UPF2 alternative splicing RNA surveillance subcellular RNA localization mouse cortical development transcriptomics NMD mouse cortex knockout Zenodo preprint dtu-neural-compartments-and-surveillance"
+  },
+  "paper-32": {
+   "slug": "nova2-splice-routes-ints10-exons",
+   "shortTitle": "NOVA2-sensitive splice routes and INTS10 exons",
+   "keywords": "datascience data science biology NOVA2 INTS10 alternative splicing exon co-inclusion neurons and glia long-read RNA sequencing mouse brain transcriptomics Nova2 Ints10 exon pairing Zenodo preprint dtu-ints10-and-nova2"
+  },
+  "paper-33": {
+   "slug": "dph5-exon-rna-surveillance-inhibition",
+   "shortTitle": "DPH5 exon response to RNA surveillance inhibition",
+   "keywords": "datascience data science biology alternative splicing nonsense-mediated mRNA decay DPH5 exon junctions SMG1 UPF1 long-read RNA sequencing transcriptomics NMD human long reads Zenodo preprint dph5-rna-surveillance"
+  },
+  "paper-34": {
+   "slug": "paralog-synthetic-lethality-cell-line-signals",
+   "shortTitle": "Cell-line signals in paralog synthetic lethality",
+   "keywords": "datascience data science biology paralogs synthetic lethality genetic interaction cell-line specificity combinatorial screens model evaluation functional genomics CRISPR cancer cell lines prediction Zenodo preprint paralog-context"
+  },
+  "paper-35": {
+   "slug": "marginal-entropies-finite-gibbs-fields",
+   "shortTitle": "Marginal entropies of finite Gibbs fields",
+   "keywords": "datascience data science mathematics math Shannon entropy Gibbs fields algebraic independence real Schanuel hypothesis discrete isoperimetry information theory transcendence degree Ising spins Zenodo preprint gibbs-entropy"
+  },
+  "paper-36": {
+   "slug": "regular-polygons-entropy-random-cuts",
+   "shortTitle": "Regular polygons and the entropy of random cuts",
+   "keywords": "datascience data science mathematics math Convex polygons integral geometry cumulative paired entropy stability geometry extremal problem isoperimetric regular polygon Zenodo preprint regular-polygons-entropy"
+  },
+  "paper-37": {
+   "slug": "joint-spectrum-uniform-intermediate-exponents",
+   "shortTitle": "Joint spectrum of uniform intermediate exponents",
+   "keywords": "datascience data science mathematics math Diophantine approximation uniform intermediate exponents joint spectrum parametric geometry of numbers number theory Lean Zenodo preprint uniform-intermediate-exponents"
+  },
+  "paper-38": {
+   "slug": "ordinary-mixed-approximation-exponents",
+   "shortTitle": "Ordinary and mixed approximation exponents",
+   "keywords": "datascience data science mathematics math Diophantine approximation mixed approximation Hausdorff dimension Lean 4 number theory Bugeaud Haynes Velani formal proof Zenodo preprint bhv-direct"
+  },
+  "paper-39": {
+   "slug": "approximation-two-planes-dimension-five",
+   "shortTitle": "Approximation by two-planes in dimension five",
+   "keywords": "datascience data science mathematics math Diophantine approximation rational subspaces intermediate exponents joint spectrum parametric geometry of numbers self-similar systems number theory Rivard-Cooke Roy Lean Zenodo preprint two-planes-dimension-five"
   }
  },
  "projects": {
@@ -580,7 +681,9 @@
    "detection": "Detection",
    "protocols": "Protocols",
    "programming": "Programming",
-   "datascience": "Datascience"
+   "datascience": "Datascience",
+   "biology": "Biology",
+   "mathematics": "Mathematics"
   },
   "project": {
    "mentoring": "Mentoring",

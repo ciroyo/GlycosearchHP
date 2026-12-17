@@ -1,0 +1,186 @@
+{
+ "checked_on": "2026-12-17",
+ "source": "Zenodo API, creators 'Schmidt, Samuel' together with 'Gounder, Robin'; md5 of every file verified against the record",
+ "files": [
+  {
+   "name": "Transcript-End Annotation Can Reverse the Inferred Ranking of Two Splice Acceptors at Mouse Dlk1.pdf",
+   "zenodo": 25255517,
+   "doi": "10.5281/zenodo.25255517",
+   "version": "v1",
+   "bytes": 1203315,
+   "sha256": "1deafdc3ec366f5d5c9858e35847e13135940a3d7d0f65452ff91b1ad9aa896e",
+   "pages": 59
+  },
+  {
+   "name": "Distinguishing Internal Splice Choice from RNA End Usage in Developmental Transcript Switching.pdf",
+   "zenodo": 25255457,
+   "doi": "10.5281/zenodo.25255457",
+   "version": "v1",
+   "bytes": 379430,
+   "sha256": "051faa3f5c055bf793cbf27e05cefe0d192d3ed8865a7ad1d748ef1304762c34",
+   "pages": 17
+  },
+  {
+   "name": "Donor choice predicts distal splice acceptor use within fetal liver cells and across mouse Dlk1 RNA datasets.pdf",
+   "zenodo": 25255508,
+   "doi": "10.5281/zenodo.25255508",
+   "version": "v1",
+   "bytes": 833593,
+   "sha256": "7794a850421e988e411994d8cad7209aa4a1471c121f262d90d79b34798928e4",
+   "pages": 34
+  },
+  {
+   "name": "Fn1 EDB Inclusion Falls after PRC2 Disruption and Recovers after EZH2 Reconstitution in Mouse Embryonic Stem Cells.pdf",
+   "zenodo": 25255463,
+   "doi": "10.5281/zenodo.25255463",
+   "version": "v1",
+   "bytes": 642245,
+   "sha256": "499341326dddfade492b5307eaa21342b169c83e8ead790cb739adb64dfdf5f3",
+   "pages": 43
+  },
+  {
+   "name": "Do CpG Measurements Improve Developmental Exon-Inclusion Predictions beyond Earlier RNA.pdf",
+   "zenodo": 25255452,
+   "doi": "10.5281/zenodo.25255452",
+   "version": "v1",
+   "bytes": 357942,
+   "sha256": "2d82009152e0f9d68ca88d559f9827bc57a83b9de4c9c526a8f8601f36775d06",
+   "pages": 16
+  },
+  {
+   "name": "Early redistribution of Dlk1 splice junctions and later enrichment of distal RNA during adipogenesis.pdf",
+   "zenodo": 25255500,
+   "doi": "10.5281/zenodo.25255500",
+   "version": "v1",
+   "bytes": 1124150,
+   "sha256": "421507a906ffa4fbf3dc7711abdf66e2b8a5ae7375e3ea044db464b80102a949",
+   "pages": 34
+  },
+  {
+   "name": "Developmental redistribution of RNA dosage after maternal IG-TRE deletion at the mouse Dlk1-Dio3 domain.pdf",
+   "zenodo": 25255502,
+   "doi": "10.5281/zenodo.25255502",
+   "version": "v1",
+   "bytes": 689226,
+   "sha256": "107b9d1126e980598913e2f1aca1d22d1a5360e889a19a4c5182cbfcf49d7e3d",
+   "pages": 20
+  },
+  {
+   "name": "Can peptide measurements distinguish mouse DLK1 splice products that differ at the ACVR2B interface.pdf",
+   "zenodo": 25255506,
+   "doi": "10.5281/zenodo.25255506",
+   "version": "v1",
+   "bytes": 430755,
+   "sha256": "054bba6a773485b8049426a662c304b1104553084a085edbda8c6bd650cc4b6e",
+   "pages": 16
+  },
+  {
+   "name": "Developmental transcript redistribution beneath a stable leading isoform in the mouse brain.pdf",
+   "zenodo": 25255465,
+   "doi": "10.5281/zenodo.25255465",
+   "version": "v1",
+   "bytes": 500449,
+   "sha256": "945a1544856ef3a9ebeee5406b24e4f9f263343c1fee6925f0e8013ca26dad93",
+   "pages": 20
+  },
+  {
+   "name": "Testing first-exon and cassette coupling against original read sequences in mouse cortex.pdf",
+   "zenodo": 25255490,
+   "doi": "10.5281/zenodo.25255490",
+   "version": "v1",
+   "bytes": 249030,
+   "sha256": "656ace5718fc11bedfc65c5b72193ea164f1a2366b9186a38c964461cc69ea0d",
+   "pages": 12
+  },
+  {
+   "name": "When does a first-exon junction identify a changing promoter in the developing mouse brain.pdf",
+   "zenodo": 25255492,
+   "doi": "10.5281/zenodo.25255492",
+   "version": "v1",
+   "bytes": 463939,
+   "sha256": "cb4ce5c2062920ceced9b18058d3d1f8fdd70e454a51dbb248d3549cc021a1ec",
+   "pages": 19
+  },
+  {
+   "name": "UPF2 loss increases the relative abundance of predicted decay-sensitive splice routes in developing mouse cortex.pdf",
+   "zenodo": 25255494,
+   "doi": "10.5281/zenodo.25255494",
+   "version": "v1",
+   "bytes": 430000,
+   "sha256": "fae2f1ea04d466e156d4a261b01fa4dd70ac9128d2bdf899534fc4c9bca90c77",
+   "pages": 15
+  },
+  {
+   "name": "NOVA2-sensitive splice routes and coordinated use of two INTS10 exons in mouse brain.pdf",
+   "zenodo": 25255498,
+   "doi": "10.5281/zenodo.25255498",
+   "version": "v1",
+   "bytes": 625537,
+   "sha256": "5508854beb255d10601df15cb7c3a1b7262ec4b580b03a7ef96ca8161fc8610a",
+   "pages": 21
+  },
+  {
+   "name": "A human DPH5 exon responds differently to RNA surveillance inhibition on two splice backgrounds.pdf",
+   "zenodo": 25255443,
+   "doi": "10.5281/zenodo.25255443",
+   "version": "v1",
+   "bytes": 327970,
+   "sha256": "e663ee6fe8b647fbb19a881f0db40790a042bf68071eb7bb75574497fda5a6c4",
+   "pages": 20
+  },
+  {
+   "name": "Cell-line signals in predictions of paralog synthetic lethality are shared across partners.pdf",
+   "zenodo": 25255420,
+   "doi": "10.5281/zenodo.25255420",
+   "version": "2026-12-15",
+   "bytes": 662741,
+   "sha256": "a83aa9de9b663b35706b306179d55522831ed9ad8be4623028c8f68b03fbcf61",
+   "pages": 20
+  },
+  {
+   "name": "Polynomial relations among marginal entropies of finite Gibbs fields.pdf",
+   "zenodo": 25255449,
+   "doi": "10.5281/zenodo.25255449",
+   "version": "v1.0.0",
+   "bytes": 442327,
+   "sha256": "5eca1cf09edf7c36304e0257a022b1fb2d5c8d1cf24afbd1b8ad21019426b1b8",
+   "pages": 53
+  },
+  {
+   "name": "Regular polygons minimize the entropy of random cuts for sufficiently many vertices.pdf",
+   "zenodo": 25255447,
+   "doi": "10.5281/zenodo.25255447",
+   "version": "v1.0.0",
+   "bytes": 209028,
+   "sha256": "8579c771013bf73dab46712cb309929f4da8f2e7804e206b2abaaa8b60c656b2",
+   "pages": 14
+  },
+  {
+   "name": "The joint spectrum of uniform intermediate exponents.pdf",
+   "zenodo": 25255441,
+   "doi": "10.5281/zenodo.25255441",
+   "version": "v1.0.0",
+   "bytes": 199763,
+   "sha256": "40bc80d426bab262d8b0da3cf58610d398d9713fa79bc55dce1d939980b5a130",
+   "pages": 13
+  },
+  {
+   "name": "Ordinary and mixed approximation exponents differ on a set of full dimension.pdf",
+   "zenodo": 25255445,
+   "doi": "10.5281/zenodo.25255445",
+   "version": "v1.0.2",
+   "bytes": 131573,
+   "sha256": "e7e5caa7c5e606d4680d35eb0c95df183bb024fe267804f9d597ba7e7ac0f4f9",
+   "pages": 4
+  },
+  {
+   "name": "The spectrum of approximation by two-planes in dimension five.pdf",
+   "zenodo": 25255437,
+   "doi": "10.5281/zenodo.25255437",
+   "version": "v1.0.1",
+   "bytes": 206770,
+   "sha256": "d27d013c4f5a1d2ccae8342c979a127424443246f800d78893f4368925da6d91",
+   "pages": 15
+  }
+ ]
+}

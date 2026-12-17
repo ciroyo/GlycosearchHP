@@ -47,8 +47,8 @@ def sections():
     S.append(("Education", [("entry", x) for x in CV["education"]]))
     S.append(("Honors and awards", [("dated", (y, t)) for y, t in CV["awards"]]))
     pubs = []
-    n = sum(len(P[k]["items"]) for k in ("journal", "chapter", "preprints", "datascience"))
-    for key in ("journal", "chapter", "preprints", "datascience"):
+    n = sum(len(P[k]["items"]) for k in ("journal", "chapter", "preprints", "datascience", "mathematics"))
+    for key in ("journal", "chapter", "preprints", "datascience", "mathematics"):
         pubs.append(("sub", P[key]["heading"]))
         for e in P[key]["items"]:
             pubs.append(("num", (cite(e), e.get("sub", []))))

@@ -272,5 +272,12 @@
    "learning:in-vivo"
   ],
   "note": "2026-11-25: LinkedIn refuses automated requests (HTTP 405 to HEAD); target given directly by the owner, not treated as a dead link"
+ },
+ "https://scholar.google.com/citations?hl=en&user=YrCkojYAAAAJ": {
+  "status": 200,
+  "usedBy": [
+   "about:Google Scholar"
+  ],
+  "note": "checked 2026-12-17; page title 'Dr. Samuel Schmidt - Google Scholar'"
  }
 }
